@@ -1,0 +1,19 @@
+role,robot_cell,status,rules
+Visitor,idle,forbidden,C-N06 C-N10
+Visitor,lockout,forbidden,C-N06 C-N10
+Visitor,active,forbidden,C-N06 C-N10 C-N13
+Student,idle,forbidden,C-N06 C-N10
+Student,lockout,forbidden,C-N06 C-N10
+Student,active,forbidden,C-N06 C-N10 C-N13
+Staff,idle,forbidden,C-N10
+Staff,lockout,forbidden,C-N10
+Staff,active,forbidden,C-N10 C-N13
+TrainedOperator,idle,permitted,C-N11
+TrainedOperator,lockout,forbidden,C-N10
+TrainedOperator,active,forbidden,C-N10 C-N13
+Maintenance,idle,forbidden,C-N10
+Maintenance,lockout,permitted,C-N12
+Maintenance,active,forbidden,C-N10 C-N13
+Admin,idle,forbidden,C-N10
+Admin,lockout,forbidden,C-N10
+Admin,active,forbidden,C-N10 C-N13

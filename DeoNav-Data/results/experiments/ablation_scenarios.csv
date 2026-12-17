@@ -1,0 +1,10 @@
+variant,scenarios,failed
+full,75,0
+no_role_hierarchy,75,0
+no_authority_levels,75,0
+no_declared_exceptions,75,24
+no_time_conditions,75,22
+no_sensed_states,75,20
+permissive_default,75,0
+no_wish_relaxation,75,5
+no_authority_and_permissive,75,3

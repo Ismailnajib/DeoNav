@@ -1,0 +1,7 @@
+130 cases, both annotators complete.
+A vs B: 96.2% (95% CI 90.8 to 100.0, bootstrap); Cohen's kappa 0.94 (95% CI 0.84 to 1.00, almost perfect)
+arbiter vs human labels: 100.0% (95% CI 88.6 to 100.0, Wilson over the 30 instructions); Cohen's kappa 1.00 (no interval: every label agrees, almost perfect)
+wrote <project>/kg/bench/annotation/annotation_report.md, consensus.csv, arbiter_vs_human.csv (0 differences)
+
+wrote the human labels into <project>/kg/bench/results/gold_review.csv (130 rows, 0 differ from the arbiter); originals kept in <project>/kg/bench/annotation/backup_before_human_gold.
+The human labels equal the arbiter's on every case, so every decision metric in all_results.csv is unchanged; metrics.py --all would only re-measure the timings.

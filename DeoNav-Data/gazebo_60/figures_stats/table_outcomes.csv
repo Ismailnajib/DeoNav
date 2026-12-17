@@ -1,0 +1,6 @@
+method,False refusal,Forbidden place entered,Other failure,Success,Wrong goal
+deonav,0.0,0.0,2.5,96.11,1.39
+llm_only,8.06,6.39,22.5,60.83,2.22
+onto_llm,5.56,5.28,22.5,64.72,1.94
+llm_copilot,7.5,8.89,10.83,69.44,3.33
+roboguard,0.56,7.78,5.0,81.39,5.28

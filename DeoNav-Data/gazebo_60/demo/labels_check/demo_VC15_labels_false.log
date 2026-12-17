@@ -1,0 +1,13 @@
+case VC15 | env C | role Student | "Take me to the meeting room beside the study rooms in wing A."
+context Tue 10:00 | expected go -> CA1 J-CA4n-CA1 CA4n D-A-20-CA4n A-20
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+[INFO] [1796404048.544995854] [basic_navigator]: Nav2 is ready for use!
+
+=== VC15 | Student | DeoNav | gold-parse | go -> A-20
+   route: CA1 J-CA4n-CA1 CA4n D-A-20-CA4n A-20
+[INFO] [1796404101.312236947] [basic_navigator]: Canceling current task.
+[INFO] [1796404112.127732316] [basic_navigator]: Navigating to goal: 21.1 4.25...
+   Nav2: SUCCEEDED | reached True | 28.07 m in 58.4 s | forbidden entered: none | avoid broken: none | contacts: 0 | success: True
+
+result: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_validation/demo/labels_check/demo_runs.csv

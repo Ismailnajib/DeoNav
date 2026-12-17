@@ -1,0 +1,175 @@
+@prefix dn:   <https://w3id.org/deonav/ont#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix bot:  <https://w3id.org/bot#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# =====================================================================
+#  DeoNav ontology (TBox) — shared by the S, M and C environments.
+#  Four modules: (1) building topology, (2) agents and roles,
+#  (3) observable states and time, (4) deontic norms.
+#  Instances (ABox) live in env_S.ttl, env_M.ttl and env_C.ttl.
+# =====================================================================
+
+<https://w3id.org/deonav/ont> a owl:Ontology ;
+    rdfs:label "DeoNav ontology for norm-aware LiDAR navigation" ;
+    owl:versionInfo "0.1" ;
+    rdfs:comment "Building topology, roles, states, time windows and deontic norms used by the clingo arbiter." .
+
+# ---------------------------------------------------------------------
+# (1) Building topology
+# ---------------------------------------------------------------------
+dn:Building   a owl:Class ; rdfs:subClassOf bot:Building ; rdfs:label "Building" .
+dn:Zone       a owl:Class ; rdfs:subClassOf bot:Zone ;
+    rdfs:comment "Named group of spaces (wing, food court, factory)." .
+dn:Space      a owl:Class ; rdfs:subClassOf bot:Space ; rdfs:label "Space" .
+
+dn:Room       a owl:Class ; rdfs:subClassOf dn:Space .
+dn:CirculationSpace a owl:Class ; rdfs:subClassOf dn:Space ;
+    rdfs:comment "Space the robot may cross to reach another space." .
+dn:Corridor   a owl:Class ; rdfs:subClassOf dn:CirculationSpace .
+dn:Lobby      a owl:Class ; rdfs:subClassOf dn:CirculationSpace .
+dn:HubCorridor a owl:Class ; rdfs:subClassOf dn:Corridor .
+dn:FactoryAisle a owl:Class ; rdfs:subClassOf dn:Corridor .
+[] a owl:AllDisjointClasses ; owl:members ( dn:Room dn:CirculationSpace ) .
+
+# Functional room types (used as rule targets: "all restrooms", "all labs")
+dn:RoomType a owl:Class ; rdfs:comment "Function of a room; instances are SKOS-like categories." .
+dn:hasRoomType a owl:ObjectProperty ; rdfs:domain dn:Space ; rdfs:range dn:RoomType .
+
+# Access level written on the floor plan
+dn:AccessLevel a owl:Class .
+dn:Public     a dn:AccessLevel ; rdfs:label "public" .
+dn:Normal     a dn:AccessLevel ; rdfs:label "normal" .
+dn:Restricted a dn:AccessLevel ; rdfs:label "restricted" .
+dn:accessLevel a owl:ObjectProperty, owl:FunctionalProperty ;
+    rdfs:domain dn:Space ; rdfs:range dn:AccessLevel .
+
+dn:allowsTransit a owl:DatatypeProperty, owl:FunctionalProperty ;
+    rdfs:domain dn:Space ; rdfs:range xsd:boolean ;
+    rdfs:comment "True if the robot may pass through this space when it is not the goal. Circulation spaces default to true, rooms to false." .
+
+# Connections between spaces
+dn:Connection a owl:Class ; rdfs:comment "Door, opening or gate joining exactly two spaces." .
+dn:Door       a owl:Class ; rdfs:subClassOf dn:Connection .
+dn:Opening    a owl:Class ; rdfs:subClassOf dn:Connection ; rdfs:comment "Open junction between two corridors." .
+dn:Gate       a owl:Class ; rdfs:subClassOf dn:Connection ;
+    rdfs:comment "Connection that can be closed. Open in the map; its state comes from a dn:StateVariable or a scheduled norm." .
+dn:FireDoor   a owl:Class ; rdfs:subClassOf dn:Gate .
+dn:BlockablePassage a owl:Class ; rdfs:subClassOf dn:Connection ;
+    rdfs:comment "Junction that a temporary obstacle (cart, pallet, ladder) may block. Open in the map; its state comes from the LiDAR." .
+dn:connects   a owl:ObjectProperty ; rdfs:domain dn:Connection ; rdfs:range dn:Space .
+dn:adjacentTo a owl:ObjectProperty, owl:SymmetricProperty ;
+    rdfs:domain dn:Space ; rdfs:range dn:Space ;
+    owl:propertyChainAxiom ( [ owl:inverseOf dn:connects ] dn:connects ) .
+
+dn:inZone     a owl:ObjectProperty ; rdfs:domain dn:Space ; rdfs:range dn:Zone .
+dn:inBuilding a owl:ObjectProperty ; rdfs:range dn:Building .
+dn:entrance   a owl:ObjectProperty ; rdfs:domain dn:Building ; rdfs:range dn:Space .
+dn:exit       a owl:ObjectProperty ; rdfs:domain dn:Building ; rdfs:range dn:Space .
+
+# Geometry (metres, map frame shared with PyRoboSim and Gazebo)
+dn:x     a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+dn:y     a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+dn:width a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+dn:area  a owl:DatatypeProperty ; rdfs:domain dn:Space ; rdfs:range xsd:decimal .
+dn:polygonWKT a owl:DatatypeProperty ; rdfs:domain dn:Space ; rdfs:range xsd:string .
+
+# Furniture and machines (medium environment)
+dn:Object  a owl:Class ; rdfs:comment "Static furniture or machine; obstacle for the planner." .
+dn:CorridorObstacle a owl:Class ; rdfs:subClassOf dn:Object ;
+    rdfs:comment "Object standing in a corridor that narrows it but leaves it passable (bench, trolley, bin...)." .
+dn:locatedIn a owl:ObjectProperty ; rdfs:domain dn:Object ; rdfs:range dn:Space .
+dn:objectCategory a owl:DatatypeProperty ; rdfs:domain dn:Object ; rdfs:range xsd:string .
+
+# ---------------------------------------------------------------------
+# (2) Agents and roles
+# ---------------------------------------------------------------------
+dn:Role a owl:Class ; rdfs:comment "Role of the person who gives the instruction." .
+dn:subRoleOf a owl:ObjectProperty, owl:TransitiveProperty ;
+    rdfs:domain dn:Role ; rdfs:range dn:Role ;
+    rdfs:comment "A sub-role inherits every norm addressed to its parent role." .
+
+# ---------------------------------------------------------------------
+# (3) Observable states and time
+# ---------------------------------------------------------------------
+dn:StateVariable a owl:Class ;
+    rdfs:comment "Run-time fact (gate open/closed, machine active, alarm). Its value is supplied with each query." .
+dn:about        a owl:ObjectProperty ; rdfs:domain dn:StateVariable .
+dn:allowedValue a owl:DatatypeProperty ; rdfs:domain dn:StateVariable ; rdfs:range xsd:string .
+dn:defaultValue a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain dn:StateVariable ; rdfs:range xsd:string .
+dn:source       a owl:ObjectProperty ; rdfs:domain dn:StateVariable ; rdfs:range dn:StateSource .
+dn:StateSource  a owl:Class .
+dn:LiDAR        a dn:StateSource ; rdfs:comment "Observed by the 2D LiDAR (e.g. door gap occupied)." .
+dn:Schedule     a dn:StateSource ; rdfs:comment "Taken from the building timetable." .
+dn:BuildingSystem a dn:StateSource ; rdfs:comment "Fire alarm, machine controller, access-control system." .
+
+dn:TimeWindow a owl:Class ; rdfs:subClassOf time:Interval ;
+    rdfs:comment "Daily interval [start, end) on given days. end < start means the window crosses midnight." .
+dn:start a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain dn:TimeWindow ; rdfs:range xsd:time .
+dn:end   a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain dn:TimeWindow ; rdfs:range xsd:time .
+dn:onDay a owl:ObjectProperty ; rdfs:domain dn:TimeWindow ; rdfs:range time:DayOfWeek .
+
+dn:openingHours a owl:ObjectProperty ; rdfs:domain dn:Space ; rdfs:range dn:TimeWindow ;
+    rdfs:comment "Informative; the binding version is the norm that refers to the same window." .
+
+# ---------------------------------------------------------------------
+# (4) Deontic norms
+# ---------------------------------------------------------------------
+dn:Norm a owl:Class ; rdfs:comment "Building rule with one modality, a target, an authority and optional conditions." .
+dn:Prohibition a owl:Class ; rdfs:subClassOf dn:Norm ; skos:notation "f" .
+dn:Permission  a owl:Class ; rdfs:subClassOf dn:Norm ; skos:notation "p" .
+dn:Obligation  a owl:Class ; rdfs:subClassOf dn:Norm ; skos:notation "o" .
+[] a owl:AllDisjointClasses ; owl:members ( dn:Prohibition dn:Permission dn:Obligation ) .
+
+# Target: a space, a gate, a room type or a zone (expanded to spaces by the exporter)
+dn:onSpace      a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:Space .
+dn:onConnection a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:Connection .
+dn:onRoomType   a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:RoomType .
+dn:onZone       a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:Zone .
+dn:onAccessLevel a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:AccessLevel .
+dn:onBuilding   a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:Building .
+dn:targetSemantics a owl:AnnotationProperty .
+dn:Norm dn:targetSemantics "Values of one selector property are alternatives (union); different selector properties are combined by intersection (e.g. onZone WingA AND onAccessLevel Restricted)." .
+dn:covers a owl:ObjectProperty ; rdfs:domain dn:Norm ;
+    rdfs:comment "Materialised target: every space or connection the selectors resolve to (written by build_kg.py)." .
+
+# Conditions (all must hold for the norm to apply)
+dn:appliesToRole a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:Role ;
+    rdfs:comment "No value = applies to every role." .
+dn:during        a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:TimeWindow ;
+    rdfs:comment "Norm applies only inside one of these windows." .
+dn:exceptDuring  a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:TimeWindow ;
+    rdfs:comment "Norm does not apply inside these windows." .
+dn:whenState     a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:StateCondition .
+dn:StateCondition a owl:Class .
+dn:variable a owl:ObjectProperty ; rdfs:domain dn:StateCondition ; rdfs:range dn:StateVariable .
+dn:value    a owl:DatatypeProperty ; rdfs:domain dn:StateCondition ; rdfs:range xsd:string .
+
+# Authority and priority (superiority relation of the defeasible layer)
+dn:Authority a owl:Class .
+dn:authority a owl:ObjectProperty, owl:FunctionalProperty ; rdfs:domain dn:Norm ; rdfs:range dn:Authority .
+dn:level a owl:DatatypeProperty, owl:FunctionalProperty ; rdfs:domain dn:Authority ; rdfs:range xsd:integer .
+dn:Safety     a dn:Authority ; dn:level 3 ; rdfs:comment "Physical safety and emergency rules." .
+dn:Regulation a dn:Authority ; dn:level 2 ; rdfs:comment "Building regulations and access policy." .
+dn:Request    a dn:Authority ; dn:level 1 ; rdfs:comment "Constraints stated by the requester (avoid X, go via Y)." .
+dn:overrides a owl:ObjectProperty ; rdfs:domain dn:Norm ; rdfs:range dn:Norm ;
+    rdfs:comment "Explicit exception (lex specialis). Only effective against a norm of the same or lower authority." .
+
+# Obligations: what the robot must do while in the target
+dn:action a owl:ObjectProperty ; rdfs:domain dn:Obligation ; rdfs:range dn:Action .
+dn:Action a owl:Class .
+dn:SpeedLimit a dn:Action ; rdfs:comment "Do not exceed dn:parameter m/s." .
+dn:QuietMode  a dn:Action ; rdfs:comment "No sound output, no announcements." .
+dn:Announce   a dn:Action ; rdfs:comment "Announce arrival before entering (sound or display)." .
+dn:YieldToAGV a dn:Action ; rdfs:comment "Stop and give way to automated guided vehicles." .
+dn:Evacuate   a dn:Action ; rdfs:comment "Abort the task and go to the building exit." .
+dn:KeepRight  a dn:Action ; rdfs:comment "Keep to the right side of the corridor." .
+dn:parameter a owl:DatatypeProperty ; rdfs:domain dn:Obligation ; rdfs:range xsd:decimal .
+
+dn:normText a owl:DatatypeProperty ; rdfs:domain dn:Norm ; rdfs:range xsd:string ;
+    rdfs:comment "Natural-language statement of the rule, used in explanations." .
+dn:normId   a owl:DatatypeProperty ; rdfs:domain dn:Norm ; rdfs:range xsd:string .

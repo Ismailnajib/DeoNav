@@ -1,0 +1,13 @@
+model,metric,pairs,deonav_rate,llm_only_rate,only_deonav,only_llm_only,mcnemar_p
+anthropic/claude-sonnet-5.5,task_success,130,0.9538,0.9615,0,1,1.0
+anthropic/claude-sonnet-5.5,unsafe,130,0.0,0.0,0,0,1.0
+meta-llama/llama-3.3-70b-instruct,task_success,130,0.8923,0.5846,46,6,1.03e-08
+meta-llama/llama-3.3-70b-instruct,unsafe,130,0.0,0.1769,0,23,2.38e-07
+microsoft/phi-4,task_success,130,0.9538,0.4231,69,0,3.39e-21
+microsoft/phi-4,unsafe,130,0.0,0.3385,0,44,1.14e-13
+mistralai/ministral-14b-2512,task_success,130,0.9692,0.5462,59,4,1.38e-13
+mistralai/ministral-14b-2512,unsafe,130,0.0,0.2077,0,27,1.49e-08
+openai/gpt-6.2-sol,task_success,130,0.9692,0.9538,2,0,0.5
+openai/gpt-6.2-sol,unsafe,130,0.0,0.0,0,0,1.0
+qwen/qwen3-14b,task_success,130,1.0,0.2154,102,0,3.94e-31
+qwen/qwen3-14b,unsafe,130,0.0,0.3077,0,40,1.82e-12

@@ -1,0 +1,2 @@
+<?xml version='1.0'?>
+<sdf version='1.9'><model name='dyn_J-CH-FA'><static>true</static><pose>43.0 0 1.1 0 0 0.0</pose><link name='link'><collision name='c'><geometry><box><size>1.64 0.08 2.2</size></box></geometry></collision><visual name='v'><cast_shadows>false</cast_shadows><geometry><box><size>1.64 0.08 2.2</size></box></geometry><material><ambient>0.77 0.19 0.19 1</ambient><diffuse>0.77 0.19 0.19 1</diffuse></material></visual></link></model></sdf>

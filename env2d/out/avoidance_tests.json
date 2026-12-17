@@ -1,0 +1,114 @@
+[
+  {
+    "environment": "S",
+    "goal": "S-04",
+    "avoid": null,
+    "closed": [],
+    "path_m": 31.8
+  },
+  {
+    "environment": "S",
+    "goal": "S-04",
+    "avoid": "CW",
+    "closed": [],
+    "path_m": 31.8
+  },
+  {
+    "environment": "S",
+    "goal": "S-04",
+    "avoid": "CM",
+    "closed": [],
+    "path_m": 32.2
+  },
+  {
+    "environment": "S",
+    "goal": "S-04",
+    "avoid": "CE",
+    "closed": [],
+    "path_m": 31.8
+  },
+  {
+    "environment": "S",
+    "goal": "S-12",
+    "avoid": "CM",
+    "closed": [],
+    "path_m": 23.4
+  },
+  {
+    "environment": "S",
+    "goal": "S-04",
+    "avoid": "CM",
+    "closed": [
+      "J-CN-CE"
+    ],
+    "path_m": 32.2
+  },
+  {
+    "environment": "C",
+    "goal": "H-01",
+    "avoid": null,
+    "closed": [],
+    "path_m": 46.1
+  },
+  {
+    "environment": "C",
+    "goal": "H-01",
+    "avoid": "CHN",
+    "closed": [],
+    "path_m": 46.1
+  },
+  {
+    "environment": "C",
+    "goal": "H-01",
+    "avoid": "H-04",
+    "closed": [],
+    "path_m": 46.1
+  },
+  {
+    "environment": "C",
+    "goal": "H-02",
+    "avoid": "H-01",
+    "closed": [],
+    "path_m": 40.4
+  },
+  {
+    "environment": "C",
+    "goal": "F-02",
+    "avoid": null,
+    "closed": [],
+    "path_m": 51.2
+  },
+  {
+    "environment": "C",
+    "goal": "F-02",
+    "avoid": null,
+    "closed": [
+      "J-CH-FA"
+    ],
+    "path_m": 66.2
+  },
+  {
+    "environment": "C",
+    "goal": "F-05",
+    "avoid": "FA",
+    "closed": [],
+    "path_m": 63.5
+  },
+  {
+    "environment": "C",
+    "goal": "F-02",
+    "avoid": null,
+    "closed": [
+      "J-CH-FA",
+      "J-CH-CF2"
+    ],
+    "path_m": null
+  },
+  {
+    "environment": "C",
+    "goal": "B-24",
+    "avoid": "CH",
+    "closed": [],
+    "path_m": null
+  }
+]

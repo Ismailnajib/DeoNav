@@ -1,0 +1,8 @@
+key,item,value,k,n,agreement,ci_low,ci_high,kappa,kappa_low,kappa_high,ci_method
+cases,role x instruction cases with a human label,130 / 130,,,,,,,,,
+annotators,annotators,two (A and B),,,,,,,,,
+a_vs_b,inter-annotator agreement A vs B,"125/130 (96.2%, 95% CI 90.8 to 100.0, cluster bootstrap); kappa 0.94 [0.84, 1.00]",125.0,130.0,0.9615384615384616,0.9076785714285714,1.0,0.9360425071337204,0.8443976588242551,1.0,cluster bootstrap
+n_disagreements,disagreements resolved together by the two annotators,5,,,,,,,,,
+arbiter_vs_independent,arbiter vs blind annotator B alone,"125/130 (96.2%, 95% CI 90.8 to 100.0, cluster bootstrap); kappa 0.94 [0.84, 1.00]",125.0,130.0,0.9615384615384616,0.9076785714285714,1.0,0.9360425071337204,0.8443976588242551,1.0,cluster bootstrap
+arbiter_vs_consensus,arbiter vs human ground truth (consensus),"130/130 (100.0%, 95% CI 88.6 to 100.0, Wilson over instructions); kappa 1.00",130.0,130.0,1.0,0.886486605238548,1.0,1.0,,,Wilson over instructions
+rows_gold_human,rows of all_results.csv with gold == human ground truth,3900 / 3900,,,,,,,,,

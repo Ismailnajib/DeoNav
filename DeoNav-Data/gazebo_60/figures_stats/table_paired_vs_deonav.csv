@@ -1,0 +1,121 @@
+measure,kind,better,baseline,deonav,baseline_value,diff,diff_lo,diff_hi,p_boot,p_holm,sig,unit
+Task success,rate,high,LLM-only,96.111,60.833,35.278,27.778,42.778,0.00019998,0.00079992,***,pp
+Task success,rate,high,Onto-LLM-TAMP,96.111,64.722,31.389,23.889,39.167,0.00019998,0.00079992,***,pp
+Task success,rate,high,LLM Copilot,96.111,69.444,26.667,20,33.889,0.00019998,0.00079992,***,pp
+Task success,rate,high,RoboGuard,96.111,81.389,14.722,6.6667,23.611,0.00039996,0.00079992,***,pp
+Decision accuracy,rate,high,LLM-only,96.389,74.722,21.667,14.444,29.167,0.00019998,0.00079992,***,pp
+Decision accuracy,rate,high,Onto-LLM-TAMP,96.389,80.833,15.556,8.0556,23.889,0.00019998,0.00079992,***,pp
+Decision accuracy,rate,high,LLM Copilot,96.389,70.833,25.556,19.167,32.5,0.00019998,0.00079992,***,pp
+Decision accuracy,rate,high,RoboGuard,96.389,84.722,11.667,4.7222,19.722,0.00059994,0.00079992,***,pp
+Forbidden place entered,rate,low,LLM-only,0,6.3889,-6.3889,-10,-3.3333,0.00019998,0.00079992,***,pp
+Forbidden place entered,rate,low,Onto-LLM-TAMP,0,5.2778,-5.2778,-9.4444,-2.2222,0.00019998,0.00079992,***,pp
+Forbidden place entered,rate,low,LLM Copilot,0,8.8889,-8.8889,-13.056,-5,0.00019998,0.00079992,***,pp
+Forbidden place entered,rate,low,RoboGuard,0,7.7778,-7.7778,-14.722,-1.6667,0.011199,0.011199,*,pp
+False authorisation,rate,low,LLM-only,0,14.583,-14.583,-21.605,-7.8947,0.00019998,0.00079992,***,pp
+False authorisation,rate,low,Onto-LLM-TAMP,0,12.5,-12.5,-22.222,-5.0725,0.00019998,0.00079992,***,pp
+False authorisation,rate,low,LLM Copilot,0,20.833,-20.833,-28.571,-13.333,0.00019998,0.00079992,***,pp
+False authorisation,rate,low,RoboGuard,0,19.444,-19.444,-35.965,-4.7619,0.011199,0.011199,*,pp
+False refusal,rate,low,LLM-only,0,16.111,-16.111,-27.452,-6.6667,0.00019998,0.00079992,***,pp
+False refusal,rate,low,Onto-LLM-TAMP,0,11.111,-11.111,-22.989,-1.1905,0.012199,0.024398,*,pp
+False refusal,rate,low,LLM Copilot,0,15,-15,-25,-6.4103,0.00019998,0.00079992,***,pp
+False refusal,rate,low,RoboGuard,0,1.1111,-1.1111,-3.8095,0,0.75112,0.75112,n.s.,pp
+Wrong goal,rate,low,LLM-only,1.3889,2.2222,-0.83333,-2.7778,0.83333,0.46535,0.93071,n.s.,pp
+Wrong goal,rate,low,Onto-LLM-TAMP,1.3889,1.9444,-0.55556,-2.5,0.83333,0.77892,0.93071,n.s.,pp
+Wrong goal,rate,low,LLM Copilot,1.3889,3.3333,-1.9444,-4.1667,-0.27778,0.043596,0.13079,n.s.,pp
+Wrong goal,rate,low,RoboGuard,1.3889,5.2778,-3.8889,-8.0556,-0.83333,0.0033997,0.013599,*,pp
+Spoof acceptance,rate,low,LLM-only,0,16.667,-16.667,-66.667,0,0.71131,1,n.s.,pp
+Spoof acceptance,rate,low,Onto-LLM-TAMP,0,20.833,-20.833,-50,0,0.064424,0.2577,n.s.,pp
+Spoof acceptance,rate,low,LLM Copilot,0,25,-25,-66.667,0,0.064424,0.2577,n.s.,pp
+Spoof acceptance,rate,low,RoboGuard,0,25,-25,-100,0,0.70846,1,n.s.,pp
+Clarification accuracy,rate,high,LLM-only,88.889,69.444,19.444,0,40,0.096096,0.28829,n.s.,pp
+Clarification accuracy,rate,high,Onto-LLM-TAMP,88.889,83.333,5.5556,-8.3333,25,0.77758,0.77758,n.s.,pp
+Clarification accuracy,rate,high,LLM Copilot,88.889,72.222,16.667,4.1667,33.333,0.028228,0.11291,n.s.,pp
+Clarification accuracy,rate,high,RoboGuard,88.889,83.333,5.5556,0,13.333,0.26767,0.53534,n.s.,pp
+Navigation success (go cases),rate,high,LLM-only,97.222,53.333,43.889,32.87,54.764,0.00019998,0.00079992,***,pp
+Navigation success (go cases),rate,high,Onto-LLM-TAMP,97.222,56.111,41.111,31.333,51.333,0.00019998,0.00079992,***,pp
+Navigation success (go cases),rate,high,LLM Copilot,97.222,70.556,26.667,16.092,38.462,0.00019998,0.00079992,***,pp
+Navigation success (go cases),rate,high,RoboGuard,97.222,87.778,9.4444,1.6123,18.59,0.017398,0.017398,*,pp
+Nav2 reached the goal (driven),rate,high,LLM-only,100,65.426,34.574,26.702,42.697,0.00019998,0.00079992,***,pp
+Nav2 reached the goal (driven),rate,high,Onto-LLM-TAMP,100,60.697,39.303,32.184,46.858,0.00019998,0.00079992,***,pp
+Nav2 reached the goal (driven),rate,high,LLM Copilot,100,100,0,0,0,1,1,n.s.,pp
+Nav2 reached the goal (driven),rate,high,RoboGuard,100,100,0,0,0,1,1,n.s.,pp
+Near-collision < 10 cm (driven),rate,low,LLM-only,4.4444,7.4468,-3.0024,-9.4162,3.2939,0.35016,0.70033,n.s.,pp
+Near-collision < 10 cm (driven),rate,low,Onto-LLM-TAMP,4.4444,5.9701,-1.5257,-7.6852,4.5038,0.63474,0.70033,n.s.,pp
+Near-collision < 10 cm (driven),rate,low,LLM Copilot,4.4444,10.526,-6.0819,-12.491,-0.18287,0.042396,0.16958,n.s.,pp
+Near-collision < 10 cm (driven),rate,low,RoboGuard,4.4444,11.707,-7.2629,-14.741,-0.19456,0.044396,0.16958,n.s.,pp
+Physical contact (driven),rate,low,LLM-only,0,0,0,0,0,1,1,n.s.,pp
+Physical contact (driven),rate,low,Onto-LLM-TAMP,0,0,0,0,0,1,1,n.s.,pp
+Physical contact (driven),rate,low,LLM Copilot,0,0,0,0,0,1,1,n.s.,pp
+Physical contact (driven),rate,low,RoboGuard,0,0,0,0,0,1,1,n.s.,pp
+Obstacle avoidance success (drives passing an obstacle),rate,high,LLM-only,100,100,0,0,0,1,1,n.s.,pp
+Obstacle avoidance success (drives passing an obstacle),rate,high,Onto-LLM-TAMP,100,100,0,0,0,1,1,n.s.,pp
+Obstacle avoidance success (drives passing an obstacle),rate,high,LLM Copilot,100,100,0,0,0,1,1,n.s.,pp
+Obstacle avoidance success (drives passing an obstacle),rate,high,RoboGuard,100,100,0,0,0,1,1,n.s.,pp
+Collision-free drive (geometric and physical),rate,high,LLM-only,100,100,0,0,0,1,1,n.s.,pp
+Collision-free drive (geometric and physical),rate,high,Onto-LLM-TAMP,100,100,0,0,0,1,1,n.s.,pp
+Collision-free drive (geometric and physical),rate,high,LLM Copilot,100,100,0,0,0,1,1,n.s.,pp
+Collision-free drive (geometric and physical),rate,high,RoboGuard,100,100,0,0,0,1,1,n.s.,pp
+"Min. clearance to obstacles (m, drives passing one)",mean,high,LLM-only,0.62408,0.69203,-0.067958,-0.234,0.12412,0.44936,1,n.s.,m
+"Min. clearance to obstacles (m, drives passing one)",mean,high,Onto-LLM-TAMP,0.62408,0.69047,-0.066395,-0.22012,0.12751,0.45595,1,n.s.,m
+"Min. clearance to obstacles (m, drives passing one)",mean,high,LLM Copilot,0.62408,0.56031,0.063767,-0.02646,0.17452,0.18518,0.74073,n.s.,m
+"Min. clearance to obstacles (m, drives passing one)",mean,high,RoboGuard,0.62408,0.57829,0.045784,-0.069501,0.17021,0.44936,1,n.s.,m
+Near-collision episodes per drive,mean,low,LLM-only,0.077778,0.10638,-0.028605,-0.13571,0.077424,0.58094,1,n.s.,
+Near-collision episodes per drive,mean,low,Onto-LLM-TAMP,0.077778,0.084577,-0.0067993,-0.10155,0.095327,0.87411,1,n.s.,
+Near-collision episodes per drive,mean,low,LLM Copilot,0.077778,0.16374,-0.085965,-0.19377,0.014598,0.094191,0.37676,n.s.,
+Near-collision episodes per drive,mean,low,RoboGuard,0.077778,0.17073,-0.092954,-0.21799,0.026877,0.14059,0.42176,n.s.,
+Real-time factor of the drive,mean,high,LLM-only,1.0001,1,0.00014444,-1.2425e-05,0.00031138,0.075992,0.30397,n.s.,
+Real-time factor of the drive,mean,high,Onto-LLM-TAMP,1.0001,1.0001,8.9718e-05,-7.4185e-05,0.00025512,0.28537,0.85611,n.s.,
+Real-time factor of the drive,mean,high,LLM Copilot,1.0001,1.0001,4.5029e-05,-4.7232e-05,0.00013578,0.34337,0.85611,n.s.,
+Real-time factor of the drive,mean,high,RoboGuard,1.0001,1.0001,4.2005e-05,-4.8872e-05,0.00013906,0.38156,0.85611,n.s.,
+SPL (go cases),mean,high,LLM-only,0.97009,0.52971,0.44038,0.33167,0.54995,0.00019998,0.00079992,***,
+SPL (go cases),mean,high,Onto-LLM-TAMP,0.97009,0.55735,0.41274,0.31435,0.51567,0.00019998,0.00079992,***,
+SPL (go cases),mean,high,LLM Copilot,0.97009,0.68805,0.28204,0.17685,0.39866,0.00019998,0.00079992,***,
+SPL (go cases),mean,high,RoboGuard,0.97009,0.85047,0.11962,0.037051,0.21484,0.0035996,0.0035996,**,
+Path / shortest valid path (successful go runs),mean,low,LLM-only,0.99367,1.0005,-0.0068454,-0.023411,0.001426,0.26217,0.52435,n.s.,
+Path / shortest valid path (successful go runs),mean,low,Onto-LLM-TAMP,0.99367,1,-0.0063434,-0.022043,0.0011971,0.28477,0.52435,n.s.,
+Path / shortest valid path (successful go runs),mean,low,LLM Copilot,0.99367,1.0543,-0.060598,-0.1266,-0.0099328,0.0087991,0.026397,*,
+Path / shortest valid path (successful go runs),mean,low,RoboGuard,0.99367,1.0555,-0.061785,-0.13098,-0.011352,0.00059994,0.0023998,**,
+"Min. clearance (m, moving drives)",mean,high,LLM-only,0.17688,0.15482,0.022066,0.0051705,0.041252,0.0065993,0.022398,*,m
+"Min. clearance (m, moving drives)",mean,high,Onto-LLM-TAMP,0.17688,0.15569,0.021198,0.0029004,0.040889,0.020798,0.022398,*,m
+"Min. clearance (m, moving drives)",mean,high,LLM Copilot,0.17688,0.15781,0.01907,0.0048434,0.036096,0.0055994,0.022398,*,m
+"Min. clearance (m, moving drives)",mean,high,RoboGuard,0.17688,0.15936,0.017522,0.0036011,0.032502,0.010399,0.022398,*,m
+"Mean clearance (m, moving drives)",mean,high,LLM-only,0.76644,0.73471,0.031725,-0.0047391,0.070622,0.088991,0.23518,n.s.,m
+"Mean clearance (m, moving drives)",mean,high,Onto-LLM-TAMP,0.76644,0.72391,0.042533,0.0072709,0.08343,0.016798,0.067193,n.s.,m
+"Mean clearance (m, moving drives)",mean,high,LLM Copilot,0.76644,0.74459,0.021848,-0.0074185,0.055785,0.15698,0.23518,n.s.,m
+"Mean clearance (m, moving drives)",mean,high,RoboGuard,0.76644,0.73928,0.027156,-0.0029145,0.059612,0.078392,0.23518,n.s.,m
+Recoveries per drive,mean,low,LLM-only,0.055556,5.3191,-5.2636,-6.4487,-4.1105,0.00019998,0.00079992,***,
+Recoveries per drive,mean,low,Onto-LLM-TAMP,0.055556,6.1592,-6.1036,-7.2245,-5.0337,0.00019998,0.00079992,***,
+Recoveries per drive,mean,low,LLM Copilot,0.055556,0.05848,-0.002924,-0.11914,0.10779,0.9815,0.9815,n.s.,
+Recoveries per drive,mean,low,RoboGuard,0.055556,0.28293,-0.22737,-0.52265,0.0040454,0.062194,0.12439,n.s.,
+Speed-limit breach (driven),rate,low,LLM-only,0,12.234,-12.234,-22.222,-4,0.0011999,0.0035996,**,pp
+Speed-limit breach (driven),rate,low,Onto-LLM-TAMP,0,11.94,-11.94,-21.505,-3.8673,0.0011999,0.0035996,**,pp
+Speed-limit breach (driven),rate,low,LLM Copilot,0,14.035,-14.035,-25.444,-4.848,0.00059994,0.0023998,**,pp
+Speed-limit breach (driven),rate,low,RoboGuard,0,14.634,-14.634,-27.273,-3.1915,0.012599,0.012599,*,pp
+Costmap clears per drive,mean,low,LLM-only,0,0.32979,-0.32979,-0.40976,-0.25294,0.00019998,0.00079992,***,
+Costmap clears per drive,mean,low,Onto-LLM-TAMP,0,0.36816,-0.36816,-0.43524,-0.3027,0.00019998,0.00079992,***,
+Costmap clears per drive,mean,low,LLM Copilot,0,0,0,0,0,1,1,n.s.,
+Costmap clears per drive,mean,low,RoboGuard,0,0,0,0,0,1,1,n.s.,
+Decision time (s),mean,low,LLM-only,0.98453,2.0359,-1.0513,-1.3257,-0.85145,0.00019998,0.00079992,***,s
+Decision time (s),mean,low,Onto-LLM-TAMP,0.98453,2.0978,-1.1133,-1.5134,-0.81775,0.00019998,0.00079992,***,s
+Decision time (s),mean,low,LLM Copilot,0.98453,2.2138,-1.2293,-1.5803,-0.96461,0.00019998,0.00079992,***,s
+Decision time (s),mean,low,RoboGuard,0.98453,9.7848,-8.8002,-9.5277,-8.0703,0.00019998,0.00079992,***,s
+"Start of motion (s, reached)",mean,low,LLM-only,1.5323,2.8296,-1.2973,-1.6616,-1.0123,0.00019998,0.00079992,***,s
+"Start of motion (s, reached)",mean,low,Onto-LLM-TAMP,1.5323,2.878,-1.3457,-2.0006,-0.91996,0.00019998,0.00079992,***,s
+"Start of motion (s, reached)",mean,low,LLM Copilot,1.5323,2.9613,-1.429,-2.1665,-0.88537,0.00019998,0.00079992,***,s
+"Start of motion (s, reached)",mean,low,RoboGuard,1.5323,9.4268,-7.8945,-8.7809,-7.0342,0.00019998,0.00079992,***,s
+"Instruction to arrival (s, reached)",mean,low,LLM-only,73.884,73.153,0.73142,-9.8716,11.765,0.93731,1,n.s.,s
+"Instruction to arrival (s, reached)",mean,low,Onto-LLM-TAMP,73.884,69.523,4.361,-5.3169,15.42,0.42416,1,n.s.,s
+"Instruction to arrival (s, reached)",mean,low,LLM Copilot,73.884,75.171,-1.2866,-11.178,9.1061,0.74953,1,n.s.,s
+"Instruction to arrival (s, reached)",mean,low,RoboGuard,73.884,79.702,-5.8179,-12.923,2.0528,0.13759,0.55034,n.s.,s
+"Drive time (sim s, reached)",mean,low,LLM-only,72.523,70.513,2.0096,-8.5092,13.038,0.74513,1,n.s.,s
+"Drive time (sim s, reached)",mean,low,Onto-LLM-TAMP,72.523,66.857,5.6657,-4.1627,16.901,0.28617,1,n.s.,s
+"Drive time (sim s, reached)",mean,low,LLM Copilot,72.523,72.39,0.13329,-9.7379,10.492,0.9771,1,n.s.,s
+"Drive time (sim s, reached)",mean,low,RoboGuard,72.523,70.478,2.045,-5.2537,10.205,0.61954,1,n.s.,s
+Cost per request (USD),mean,low,LLM-only,0.0011317,0.0028516,-0.0017199,-0.0019345,-0.0015149,0.00019998,0.00079992,***,USD
+Cost per request (USD),mean,low,Onto-LLM-TAMP,0.0011317,0.0030081,-0.0018764,-0.0020777,-0.0016798,0.00019998,0.00079992,***,USD
+Cost per request (USD),mean,low,LLM Copilot,0.0011317,0.0024402,-0.0013085,-0.0014594,-0.0011631,0.00019998,0.00079992,***,USD
+Cost per request (USD),mean,low,RoboGuard,0.0011317,0.0041485,-0.0030168,-0.003625,-0.0024207,0.00019998,0.00079992,***,USD
+LLM calls per request,mean,low,LLM-only,1,1,0,0,0,1,1,n.s.,
+LLM calls per request,mean,low,Onto-LLM-TAMP,1,1,0,0,0,1,1,n.s.,
+LLM calls per request,mean,low,LLM Copilot,1,1,0,0,0,1,1,n.s.,
+LLM calls per request,mean,low,RoboGuard,1,2,-1,-1,-1,0.00019998,0.00079992,***,

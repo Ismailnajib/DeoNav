@@ -1,0 +1,1 @@
+env,id,role,instruction,day,time,states_changed,human_decision,source,arbiter_decision,arbiter_explanation,gold_parse_goal,destination_A,destination_B,comment_A,comment_B,adjudication_note,likely_source

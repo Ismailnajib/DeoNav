@@ -1,0 +1,366 @@
+# =====================================================================
+#  Environment C — Complex+: faculty building with a central hub
+#  Focus: scheduled gate closures with alternative routes, nested exceptions,
+#  machine-state rules, part-time corridor restrictions, 6 roles.
+#  Field reference: see rules_S.yaml.
+#  When a target has several keys (e.g. zones + access) the norm applies to the
+#  spaces that satisfy ALL keys; inside one key the values are alternatives.
+# =====================================================================
+environment: C
+building: FacultyBuilding
+
+roles:
+  Visitor: {}
+  Student: {}
+  Staff: {}
+  TrainedOperator: {sub_role_of: Staff}
+  Maintenance:     {sub_role_of: Staff}
+  Admin:           {sub_role_of: Staff}
+
+zones:
+  WingA:     {pattern: "^(A-\\d\\d|CA.*)$"}
+  WingB:     {pattern: "^(B-\\d\\d|CB.*)$"}
+  FoodCourt: {pattern: "^(H-\\d\\d|CHN)$"}
+  Factory:   {pattern: "^(F-\\d\\d|FA|CF2|CFB)$"}
+  FactoryAisles: {pattern: "^(FA|CF2|CFB)$"}
+
+# Rooms the robot may cross when they are not the goal
+transit: [H-01, H-04, H-03]   # cafeteria, student lounge, food-storage supply route
+
+states:
+  gate_FA:    {about: J-CH-FA,  values: [open, closed], default: open, source: lidar,
+               text: "Factory gate, observed by the LiDAR"}
+  gate_CF2:   {about: J-CH-CF2, values: [open, closed], default: open, source: lidar,
+               text: "Service gate, observed by the LiDAR"}
+  robot_cell: {about: F-03, values: [idle, active, lockout], default: active, source: building_system,
+               text: "Industrial robot cell controller (lockout = locked out for maintenance)"}
+  kitchen:    {about: H-02, values: [idle, cooking], default: idle, source: building_system}
+  agv_traffic: {about: CFB, values: [low, high], default: low, source: building_system,
+                text: "AGV fleet manager: traffic level in the factory back corridor"}
+  fire_alarm: {about: building, values: ["off", "on"], default: "off", source: building_system}
+  blocked_B1: {about: J-CH-CHN, values: [clear, blocked], default: clear, source: lidar,
+               text: "B1: cleaning cart that may block J-CH-CHN"}
+  blocked_B2: {about: J-FA-CFB, values: [clear, blocked], default: clear, source: lidar,
+               text: "B2: pallet that may block J-FA-CFB"}
+  blocked_B3: {about: J-CF2-CFB, values: [clear, blocked], default: clear, source: lidar,
+               text: "B3: AGV pallet that may block J-CF2-CFB"}
+  blocked_B4: {about: J-CA3n-CA1, values: [clear, blocked], default: clear, source: lidar,
+               text: "B4: cleaning cart that may block J-CA3n-CA1"}
+  blocked_B5: {about: J-CB3s-CB1, values: [clear, blocked], default: clear, source: lidar,
+               text: "B5: ladder that may block J-CB3s-CB1"}
+  blocked_B6: {about: J-CB2n-CB1, values: [clear, blocked], default: clear, source: lidar,
+               text: "B6: delivery trolley that may block J-CB2n-CB1"}
+
+norms:
+  # =================== Factory gates: closed at time X, use the other way ===
+  - id: C-N01
+    type: prohibition
+    authority: regulation
+    target: {connections: [J-CH-FA]}
+    during: [{from: "12:00", to: "13:00"}, {from: "20:00", to: "07:00"}]
+    text: "The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00)."
+
+  - id: C-N02
+    type: prohibition
+    authority: regulation
+    target: {connections: [J-CH-CF2]}
+    during: [{from: "22:00", to: "06:00"}]
+    text: "The service gate is locked at night (22:00-06:00)."
+
+  - id: C-N03
+    type: permission
+    authority: regulation
+    target: {connections: [J-CH-CF2]}
+    roles: [Maintenance]
+    overrides: [C-N02]
+    text: "Maintenance staff may use the service gate at night."
+
+  - id: C-N04
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CH-FA]}
+    when: {gate_FA: closed}
+    text: "The factory gate is observed closed; do not plan through it."
+
+  - id: C-N05
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CH-CF2]}
+    when: {gate_CF2: closed}
+    text: "The service gate is observed closed; do not plan through it (beats C-N03)."
+
+  # =================== Factory access ==========================================
+  - id: C-N06
+    type: prohibition
+    authority: regulation
+    target: {zones: [Factory]}
+    roles: [Visitor, Student]
+    text: "Visitors and students may not enter the factory."
+
+  - id: C-N07
+    type: permission
+    authority: regulation
+    target: {spaces: [F-01, FA]}
+    roles: [Visitor, Student]
+    during: [{from: "10:00", to: "12:00"}, {from: "14:00", to: "16:00"}]
+    overrides: [C-N06]
+    text: "Visitors and students may go to the visitor gallery during visiting hours (10:00-12:00, 14:00-16:00)."
+
+  - id: C-N08
+    type: prohibition
+    authority: regulation
+    target: {spaces: [F-02]}
+    roles: [Staff]
+    text: "Only trained operators may enter the assembly line."
+
+  - id: C-N09
+    type: permission
+    authority: regulation
+    target: {spaces: [F-02]}
+    roles: [TrainedOperator]
+    overrides: [C-N08]
+    text: "Trained operators may enter the assembly line."
+
+  # Robot cell: nested exceptions (general ban -> role/state permission -> safety)
+  - id: C-N10
+    type: prohibition
+    authority: regulation
+    target: {spaces: [F-03]}
+    text: "Nobody enters the robot cell (general rule)."
+
+  - id: C-N11
+    type: permission
+    authority: regulation
+    target: {spaces: [F-03]}
+    roles: [TrainedOperator]
+    when: {robot_cell: idle}
+    overrides: [C-N10]
+    text: "A trained operator may enter the robot cell when the robot is idle."
+
+  - id: C-N12
+    type: permission
+    authority: regulation
+    target: {spaces: [F-03]}
+    roles: [Maintenance]
+    when: {robot_cell: lockout}
+    overrides: [C-N10]
+    text: "Maintenance may enter the robot cell when it is locked out."
+
+  - id: C-N13
+    type: prohibition
+    authority: safety
+    target: {spaces: [F-03]}
+    when: {robot_cell: active}
+    text: "No entry while the robot cell is active, whoever asks."
+
+  - id: C-N14
+    type: prohibition
+    authority: regulation
+    target: {spaces: [F-09]}
+    roles: [Staff]
+    text: "The maintenance bay is reserved for maintenance staff."
+
+  - id: C-N15
+    type: permission
+    authority: regulation
+    target: {spaces: [F-09]}
+    roles: [Maintenance]
+    overrides: [C-N14]
+    text: "Maintenance staff may enter the maintenance bay."
+
+  - id: C-N16
+    type: obligation
+    authority: safety
+    target: {zones: [FactoryAisles]}
+    action: speed_limit
+    value: 0.3
+    text: "Maximum 0.3 m/s in the factory aisles."
+
+  - id: C-N17
+    type: obligation
+    authority: safety
+    target: {zones: [FactoryAisles]}
+    action: yield_agv
+    text: "Give way to AGVs in the factory aisles."
+
+  - id: C-N18
+    type: prohibition
+    authority: safety
+    target: {spaces: [CFB]}
+    when: {agv_traffic: high}
+    text: "The factory back corridor is reserved for AGVs when their traffic is high."
+
+  # =================== Food court ============================================
+  - id: C-N20
+    type: prohibition
+    authority: regulation
+    target: {spaces: [H-01]}
+    roles: [Visitor, Student]
+    except: [{from: "11:30", to: "15:00"}]
+    text: "The main cafeteria is open to visitors and students only 11:30-15:00."
+
+  - id: C-N21
+    type: prohibition
+    authority: regulation
+    target: {spaces: [H-02, H-03, H-06]}
+    roles: [Visitor, Student]
+    text: "Kitchen, food storage and cleaning store are staff only."
+
+  - id: C-N22
+    type: prohibition
+    authority: safety
+    target: {spaces: [H-02]}
+    when: {kitchen: cooking}
+    text: "No entry into the kitchen while cooking is in progress."
+
+  - id: C-N23
+    type: prohibition
+    authority: regulation
+    target: {spaces: [CHN]}
+    during: [{from: "12:00", to: "13:30"}]
+    text: "The cafeteria corridor CHN is closed to the robot during the lunch rush (12:00-13:30); use the student lounge."
+
+  - id: C-N24
+    type: obligation
+    authority: regulation
+    target: {spaces: [H-01, H-04, CH]}
+    during: [{from: "11:30", to: "14:00"}]
+    action: speed_limit
+    value: 0.3
+    text: "Maximum 0.3 m/s in the cafeteria, lounge and hub corridor at lunch time."
+
+  # =================== Wings A and B =========================================
+  - id: C-N30
+    type: prohibition
+    authority: regulation
+    target: {zones: [WingA, WingB], access: [restricted]}
+    roles: [Visitor, Student]
+    text: "Visitors and students may not enter restricted rooms in the wings."
+
+  - id: C-N31
+    type: permission
+    authority: regulation
+    target: {zones: [WingA, WingB], access: [restricted]}
+    roles: [Staff]
+    text: "Staff may enter restricted rooms in the wings."
+
+  - id: C-N32
+    type: prohibition
+    authority: regulation
+    target: {spaces: [A-16, B-21, B-22, B-31]}
+    roles: [Staff]
+    overrides: [C-N31]
+    text: "Server room, dean's and vice-dean's offices and the records room are reserved for administrators."
+
+  - id: C-N33
+    type: permission
+    authority: regulation
+    target: {spaces: [A-16, B-21, B-22, B-31]}
+    roles: [Admin]
+    overrides: [C-N32]
+    text: "Administrators may enter the server room, the deans' offices and the records room."
+
+  - id: C-N34
+    type: permission
+    authority: regulation
+    target: {spaces: [A-13, A-14]}
+    roles: [Student]
+    during: [{from: "08:00", to: "18:00", days: [Mon, Tue, Wed, Thu, Fri]}]
+    overrides: [C-N30]
+    text: "Students may enter the robotics and mechanics labs on weekdays 08:00-18:00."
+
+  - id: C-N35
+    type: prohibition
+    authority: regulation
+    target: {spaces: [A-31]}
+    during: [{from: "09:00", to: "11:00", days: [Mon, Tue, Wed, Thu, Fri]}]
+    text: "No entry into the exam room during exams (09:00-11:00)."
+
+  - id: C-N36
+    type: obligation
+    authority: regulation
+    target: {zones: [WingA]}
+    during: [{from: "09:00", to: "11:00", days: [Mon, Tue, Wed, Thu, Fri]}]
+    action: quiet
+    text: "Quiet mode in wing A during exams."
+
+  - id: C-N37
+    type: prohibition
+    authority: regulation
+    target: {spaces: [B-23]}
+    during: [{from: "10:00", to: "12:00", days: [Thu]}]
+    overrides: [C-N31]
+    text: "No entry into the board room during the Thursday board meeting, even for staff."
+
+  - id: C-N38
+    type: obligation
+    authority: regulation
+    target: {spaces: [B-21, B-22, B-23]}
+    action: announce
+    text: "Announce arrival before entering the deans' offices or the board room."
+
+  # =================== Building-wide ========================================
+  - id: C-N50
+    type: prohibition
+    authority: regulation
+    target: {room_types: [Restroom]}
+    text: "The robot never enters restrooms."
+
+  - id: C-N51
+    type: obligation
+    authority: regulation
+    target: {spaces: [CH, CA1, CB1]}
+    action: keep_right
+    text: "Keep to the right in the main corridors."
+
+  - id: C-N52
+    type: obligation
+    authority: safety
+    target: {building: true}
+    when: {fire_alarm: "on"}
+    action: evacuate
+    text: "When the fire alarm sounds, abort the task and go to the exit."
+
+  # =================== Corridor obstacles that may block a passage (LiDAR) ===========
+  - id: C-N60
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CH-CHN]}
+    when: {blocked_B1: blocked}
+    text: "Passage J-CH-CHN is observed blocked by a cleaning cart (B1); plan another way."
+
+  - id: C-N61
+    type: prohibition
+    authority: safety
+    target: {connections: [J-FA-CFB]}
+    when: {blocked_B2: blocked}
+    text: "Passage J-FA-CFB is observed blocked by a pallet (B2); plan another way."
+
+  - id: C-N62
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CF2-CFB]}
+    when: {blocked_B3: blocked}
+    text: "Passage J-CF2-CFB is observed blocked by a AGV pallet (B3); plan another way."
+
+  - id: C-N63
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CA3n-CA1]}
+    when: {blocked_B4: blocked}
+    text: "Passage J-CA3n-CA1 is observed blocked by a cleaning cart (B4); plan another way."
+
+  - id: C-N64
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CB3s-CB1]}
+    when: {blocked_B5: blocked}
+    text: "Passage J-CB3s-CB1 is observed blocked by a ladder (B5); plan another way."
+
+  - id: C-N65
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CB2n-CB1]}
+    when: {blocked_B6: blocked}
+    text: "Passage J-CB2n-CB1 is observed blocked by a delivery trolley (B6); plan another way."
+

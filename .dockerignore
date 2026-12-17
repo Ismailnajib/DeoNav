@@ -1,0 +1,14 @@
+DeoNav_backup*
+.git
+bin
+lib
+lib64
+include
+share
+etc
+pyvenv.cfg
+Gazebo-jazzy_ROS2_3D-Env/build
+Gazebo-jazzy_ROS2_3D-Env/install
+Gazebo-jazzy_ROS2_3D-Env/log
+**/__pycache__
+.env

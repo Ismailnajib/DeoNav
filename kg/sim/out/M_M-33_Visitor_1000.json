@@ -1,0 +1,125 @@
+{
+  "request": {
+    "env": "M",
+    "role": "Visitor",
+    "goal": "M-33",
+    "time": "10:00",
+    "day": "Tue",
+    "avoid": [],
+    "state": [
+      "blocked_B3=blocked"
+    ],
+    "fps": 12,
+    "speedup": 8.0
+  },
+  "status": "ok",
+  "explanation": [
+    "Passage J-CS-CW is blocked now: M-N26: Passage J-CS-CW is observed blocked by a maintenance ladder (B3); plan another way."
+  ],
+  "route": [
+    "LOBBY",
+    "J-CW-LOBBY",
+    "CW",
+    "J-CN-CW",
+    "CN",
+    "J-CN-CM1",
+    "CM1",
+    "J-CS-CM1",
+    "CS",
+    "D-M-33-CS",
+    "M-33"
+  ],
+  "gates_used": [
+    "J-CN-CM1"
+  ],
+  "obligations": [
+    {
+      "norm": "M-N21",
+      "action": "keep_right",
+      "value": null,
+      "spaces": [
+        "CN",
+        "CS"
+      ]
+    }
+  ],
+  "closed_connections": [
+    "D-M-01-CN",
+    "D-M-02-CN",
+    "D-M-03-CN",
+    "D-M-04-CN",
+    "D-M-05-CN",
+    "D-M-06-CN",
+    "D-M-07-CN",
+    "D-M-08-CN",
+    "D-M-09-CN",
+    "D-M-10-CN",
+    "D-M-11-CN",
+    "D-M-12-CS",
+    "D-M-13-CS",
+    "D-M-14-CS",
+    "D-M-15-CN",
+    "D-M-16-CN",
+    "D-M-17-CN",
+    "D-M-18-CS",
+    "D-M-19-CS",
+    "D-M-20-CS",
+    "D-M-20-CM2",
+    "D-M-21-CN",
+    "D-M-22-CN",
+    "D-M-23-CN",
+    "D-M-23-CM2",
+    "D-M-24-CS",
+    "D-M-24-CM2",
+    "D-M-25-CS",
+    "D-M-26-CS",
+    "D-M-27-CN",
+    "D-M-28-CN",
+    "D-M-29-CN",
+    "D-M-30-CS",
+    "D-M-31-CS",
+    "D-M-32-CS",
+    "D-M-34-CS",
+    "D-M-35-CS",
+    "D-M-36-CS",
+    "D-M-37-CS",
+    "D-M-38-CS",
+    "D-M-39-CS",
+    "D-M-40-CS",
+    "J-CS-CW",
+    "J-CS-CE",
+    "J-CS-CM2",
+    "J-CN-CE",
+    "J-CN-CM2"
+  ],
+  "metric_path_m": 39.6,
+  "planning_s": 0.111,
+  "travel_time_s": 49.5,
+  "execution": "SUCCESS",
+  "waypoints": [
+    [
+      0,
+      7.0
+    ],
+    [
+      1.25,
+      11.5
+    ],
+    [
+      18.25,
+      11.5
+    ],
+    [
+      18.25,
+      2.5
+    ],
+    [
+      16.55,
+      0
+    ],
+    [
+      16.55,
+      -2.25
+    ]
+  ]
+}

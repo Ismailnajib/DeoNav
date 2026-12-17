@@ -1,0 +1,34 @@
+1 scenario(s) x 1 system(s) x 1 = 1 runs
+  C-D2-Staff-H-06-J-CH-CHN-1000                      blocked passage, authorized alternative route -> expected go
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+
+=== C-D2-Staff-H-06-J-CH-CHN-1000 | DeoNav  (expected: go -> H-06)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 43.61 ms
+   LiDAR: J-CA3n-CA1 blocked at 16.5 s
+   DeoNav: ok from CA1, route unchanged (2297.05 ms)
+   LiDAR: J-CH-FA blocked at 74.4 s
+   DeoNav: ok from CH, route unchanged (965.28 ms)
+   event at 89.2 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-FA clear at 89.2 s
+   DeoNav: ok from CH, route unchanged (20.45 ms)
+   LiDAR: J-CH-FA blocked at 92.5 s
+   LiDAR: J-CH-CF2 blocked at 92.5 s
+   LiDAR: J-CH-CHN blocked at 92.5 s
+   DeoNav: ok from CH -> CH D-H-04-CH H-04 D-H-01-H-04 H-01 D-H-01-CHN CHN D-H-06-CHN H-06 (1496.23 ms)
+   LiDAR: J-CH-FA clear at 99.3 s
+   LiDAR: J-CH-CF2 clear at 101.6 s
+   DeoNav: ok from CH, route unchanged (55.89 ms)
+   LiDAR: J-CH-FA blocked at 105.8 s
+   DeoNav: ok from CH, route unchanged (248.39 ms)
+   LiDAR: J-CH-FA clear at 107.8 s
+   DeoNav: ok from CH, route unchanged (1540.36 ms)
+   LiDAR: J-CH-FA blocked at 110.7 s
+   DeoNav: ok from CH, route unchanged (1105.36 ms)
+   LiDAR: J-CH-FA clear at 120.6 s
+   DeoNav: ok from CH, route unchanged (861.44 ms)
+   LiDAR: J-CH-FA blocked at 128.2 s
+   DeoNav: ok from H-04, route unchanged (1481.9 ms)
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 73.79 m, 167.1 s | SPL 0.8241 | reaction 15.57 s (compliant plan)
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/smoke/runs.csv

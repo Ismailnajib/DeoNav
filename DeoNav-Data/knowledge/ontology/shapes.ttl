@@ -1,0 +1,112 @@
+@prefix dn:   <https://w3id.org/deonav/ont#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# SHACL shapes: structural checks on every environment graph.
+# They validate the graph only; reasoning about norms is done by the clingo arbiter.
+
+dn:SpaceShape a sh:NodeShape ;
+    sh:targetClass dn:Space ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path dn:accessLevel ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dn:AccessLevel ] ;
+    sh:property [ sh:path dn:allowsTransit ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path dn:x ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path dn:y ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path dn:area ; sh:minExclusive 0 ] .
+
+dn:ReachableSpaceShape a sh:NodeShape ;
+    sh:targetClass dn:Space ;
+    sh:sparql [
+        sh:message "Space has no door or opening." ;
+        sh:select """
+            PREFIX dn: <https://w3id.org/deonav/ont#>
+            SELECT $this WHERE { FILTER NOT EXISTS { ?c dn:connects $this } }""" ] .
+
+dn:ConnectionShape a sh:NodeShape ;
+    sh:targetClass dn:Connection ;
+    sh:property [ sh:path dn:connects ; sh:minCount 2 ; sh:maxCount 2 ; sh:class dn:Space ] .
+
+dn:GateShape a sh:NodeShape ;
+    sh:targetClass dn:Gate, dn:BlockablePassage ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        sh:message "Gate has no state variable; its closure can only come from a scheduled norm." ;
+        sh:select """
+            PREFIX dn: <https://w3id.org/deonav/ont#>
+            SELECT $this WHERE { FILTER NOT EXISTS { ?v dn:about $this } }""" ] .
+
+dn:NormShape a sh:NodeShape ;
+    sh:targetClass dn:Norm ;
+    sh:property [ sh:path dn:normId ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path dn:normText ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path dn:authority ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dn:Authority ] ;
+    sh:property [ sh:path dn:covers ; sh:minCount 1 ] ;
+    sh:property [ sh:path dn:appliesToRole ; sh:class dn:Role ] ;
+    sh:property [ sh:path dn:overrides ; sh:class dn:Norm ] ;
+    sh:property [ sh:path dn:during ; sh:class dn:TimeWindow ] ;
+    sh:property [ sh:path dn:exceptDuring ; sh:class dn:TimeWindow ] ;
+    sh:or ( [ sh:path dn:onSpace ; sh:minCount 1 ] [ sh:path dn:onConnection ; sh:minCount 1 ]
+            [ sh:path dn:onRoomType ; sh:minCount 1 ] [ sh:path dn:onZone ; sh:minCount 1 ]
+            [ sh:path dn:onAccessLevel ; sh:minCount 1 ] [ sh:path dn:onBuilding ; sh:minCount 1 ] ) .
+
+dn:ObligationShape a sh:NodeShape ;
+    sh:targetClass dn:Obligation ;
+    sh:property [ sh:path dn:action ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dn:Action ] .
+
+dn:SpeedLimitShape a sh:NodeShape ;
+    sh:targetClass dn:Obligation ;
+    sh:sparql [
+        sh:message "A speed-limit obligation needs a positive dn:parameter (m/s)." ;
+        sh:select """
+            PREFIX dn: <https://w3id.org/deonav/ont#>
+            SELECT $this WHERE { $this dn:action dn:SpeedLimit .
+              FILTER NOT EXISTS { $this dn:parameter ?p FILTER(?p > 0) } }""" ] .
+
+dn:NonObligationShape a sh:NodeShape ;
+    sh:targetClass dn:Prohibition, dn:Permission ;
+    sh:property [ sh:path dn:action ; sh:maxCount 0 ] .
+
+dn:OverrideShape a sh:NodeShape ;
+    sh:targetClass dn:Norm ;
+    sh:sparql [
+        sh:message "Override has no effect: it targets a norm of higher authority." ;
+        sh:select """
+            PREFIX dn: <https://w3id.org/deonav/ont#>
+            SELECT $this ?value WHERE { $this dn:overrides ?value ;
+                dn:authority/dn:level ?a . ?value dn:authority/dn:level ?b . FILTER(?a < ?b) }""" ] ;
+    sh:sparql [
+        sh:message "Override has no effect: the two norms share no target." ;
+        sh:select """
+            PREFIX dn: <https://w3id.org/deonav/ont#>
+            SELECT $this ?value WHERE { $this dn:overrides ?value .
+                FILTER NOT EXISTS { $this dn:covers ?e . ?value dn:covers ?e } }""" ] ;
+    sh:sparql [
+        sh:message "Override between two norms of the same modality is pointless." ;
+        sh:select """
+            PREFIX dn: <https://w3id.org/deonav/ont#>
+            SELECT $this ?value WHERE { $this dn:overrides ?value .
+                $this a ?c . ?value a ?c . FILTER(?c IN (dn:Prohibition, dn:Permission)) }""" ] .
+
+dn:TimeWindowShape a sh:NodeShape ;
+    sh:targetClass dn:TimeWindow ;
+    sh:property [ sh:path dn:start ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:time ] ;
+    sh:property [ sh:path dn:end ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:time ] .
+
+dn:StateConditionShape a sh:NodeShape ;
+    sh:targetClass dn:StateCondition ;
+    sh:property [ sh:path dn:variable ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dn:StateVariable ] ;
+    sh:property [ sh:path dn:value ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:sparql [
+        sh:message "Condition value is not an allowed value of its state variable." ;
+        sh:select """
+            PREFIX dn: <https://w3id.org/deonav/ont#>
+            SELECT $this WHERE { $this dn:variable ?v ; dn:value ?x .
+                FILTER NOT EXISTS { ?v dn:allowedValue ?x } }""" ] .
+
+dn:StateVariableShape a sh:NodeShape ;
+    sh:targetClass dn:StateVariable ;
+    sh:property [ sh:path dn:about ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path dn:allowedValue ; sh:minCount 2 ] ;
+    sh:property [ sh:path dn:defaultValue ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path dn:source ; sh:minCount 1 ; sh:class dn:StateSource ] .

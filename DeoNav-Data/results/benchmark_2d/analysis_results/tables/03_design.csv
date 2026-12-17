@@ -1,0 +1,5 @@
+environment,instructions,roles,cases per model x mode,DeoNav API calls per model,LLM-only API calls per model,Onto-LLM-TAMP API calls per model,LLM Copilot API calls per model,RoboGuard planner calls per model
+Simple,10,3,30,10,30,30,30,30
+Medium,10,4,40,10,40,40,40,40
+Complex,10,6,60,10,60,60,60,60
+Total,30,3-6,130,30,130,130,130,130

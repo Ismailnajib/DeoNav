@@ -1,0 +1,440 @@
+desk:
+  footprint:
+    type: box
+    dims:
+    - 1.2
+    - 0.6
+    height: 0.75
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.75
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.55
+  - 0.42
+  - 0.3
+table:
+  footprint:
+    type: box
+    dims:
+    - 1.2
+    - 0.9
+    height: 0.75
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.9
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.6
+  - 0.45
+  - 0.3
+big_table:
+  footprint:
+    type: box
+    dims:
+    - 2.6
+    - 1.2
+    height: 0.75
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -1.05
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.5
+  - 0.38
+  - 0.26
+shelf:
+  footprint:
+    type: box
+    dims:
+    - 2.0
+    - 0.5
+    height: 1.8
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.7
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.45
+  - 0.45
+  - 0.5
+workbench:
+  footprint:
+    type: box
+    dims:
+    - 1.8
+    - 0.8
+    height: 0.9
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.8500000000000001
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.4
+  - 0.42
+  - 0.46
+server_rack:
+  footprint:
+    type: box
+    dims:
+    - 0.6
+    - 1.0
+    height: 2.0
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.95
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.15
+  - 0.15
+  - 0.2
+counter:
+  footprint:
+    type: box
+    dims:
+    - 2.4
+    - 0.6
+    height: 1.0
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.75
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.5
+  - 0.5
+  - 0.55
+conveyor:
+  footprint:
+    type: box
+    dims:
+    - 6.0
+    - 0.8
+    height: 0.9
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.8500000000000001
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.3
+  - 0.35
+  - 0.45
+machine:
+  footprint:
+    type: box
+    dims:
+    - 1.6
+    - 1.6
+    height: 1.8
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -1.25
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.7
+  - 0.45
+  - 0.2
+agv_charger:
+  footprint:
+    type: box
+    dims:
+    - 0.8
+    - 0.8
+    height: 0.5
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.8500000000000001
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.2
+  - 0.55
+  - 0.35
+printer:
+  footprint:
+    type: box
+    dims:
+    - 0.9
+    - 0.7
+    height: 1.2
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.8
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.35
+  - 0.35
+  - 0.35
+sofa:
+  footprint:
+    type: box
+    dims:
+    - 1.8
+    - 0.8
+    height: 0.8
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.8500000000000001
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.45
+  - 0.35
+  - 0.6
+cabinet:
+  footprint:
+    type: box
+    dims:
+    - 1.0
+    - 0.5
+    height: 1.8
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.7
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.5
+  - 0.5
+  - 0.5
+bench:
+  footprint:
+    type: box
+    dims:
+    - 1.6
+    - 0.5
+    height: 0.45
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.7
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+trolley:
+  footprint:
+    type: box
+    dims:
+    - 1.0
+    - 0.6
+    height: 1.0
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.75
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+vending_machine:
+  footprint:
+    type: box
+    dims:
+    - 0.9
+    - 0.7
+    height: 1.8
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.8
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+plant:
+  footprint:
+    type: box
+    dims:
+    - 0.6
+    - 0.6
+    height: 1.2
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.75
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+bin:
+  footprint:
+    type: box
+    dims:
+    - 0.6
+    - 0.4
+    height: 0.9
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.65
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+pallet:
+  footprint:
+    type: box
+    dims:
+    - 1.2
+    - 0.7
+    height: 0.6
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.8
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+cart:
+  footprint:
+    type: box
+    dims:
+    - 1.0
+    - 0.5
+    height: 1.0
+  nav_poses:
+  - position:
+      x: 0.0
+      y: -0.7
+    rotation_eul:
+      yaw: 1.5708
+  locations:
+  - name: surface
+    footprint:
+      type: parent
+      padding: 0.05
+  color:
+  - 0.8
+  - 0.45
+  - 0.15

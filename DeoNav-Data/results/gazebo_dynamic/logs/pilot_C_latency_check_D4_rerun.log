@@ -1,0 +1,16 @@
+1 scenario(s) x 1 system(s) x 1 = 1 runs
+  C-D4-Visitor-A-10-J-CA3n-CA1-1000                  blocked passage, no alternative route -> expected no_route
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+[INFO] [1796323945.896702159] [basic_navigator]: Nav2 is ready for use!
+
+=== C-D4-Visitor-A-10-J-CA3n-CA1-1000 | DeoNav  (expected: no_route)
+[INFO] [1796323948.844680829] [basic_navigator]: Canceling current task.
+   decision: go -> A-10 | route CA1 J-CA3n-CA1 CA3n D-A-10-CA3n A-10 | 20.78 ms
+[INFO] [1796323953.498063252] [basic_navigator]: Navigating to goal: 13.1 11.25...
+   ! could not spawn J-CA3n-CA1: timeout calling /world/deonav_C/create
+   ! event failed: J-CA3n-CA1 placed with the robot 1.27 m away (too late)
+[INFO] [1796323984.433845630] [basic_navigator]: Canceling current task.
+   -> EVENT_FAILED | pred  (expected no_route) | success  | forbidden none | collisions  |  m,  s | SPL  | reaction  s ()
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/pilot_C_latency_check/runs.csv

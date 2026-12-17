@@ -1,0 +1,1801 @@
+level,group,measure,method,n,value,lo,hi
+all,all,Task success,DeoNav,360,96.111,93.333,98.333
+environment,S,Task success,DeoNav,120,98.333,95.833,100
+environment,M,Task success,DeoNav,120,92.5,85.833,98.333
+environment,C,Task success,DeoNav,120,97.5,95,100
+model class,SLM (3 x 14B),Task success,DeoNav,180,96.667,93.333,99.444
+model class,large (3 models),Task success,DeoNav,180,95.556,92.778,98.333
+model,Ministral 14B,Task success,DeoNav,60,95,88.333,100
+model,Phi-4,Task success,DeoNav,60,96.667,91.667,100
+model,Qwen3 14B,Task success,DeoNav,60,98.333,95,100
+model,Llama 3.3 70B,Task success,DeoNav,60,86.667,78.333,95
+model,Claude Sonnet 5.5,Task success,DeoNav,60,100,93.983,100
+model,GPT-6.2 Sol,Task success,DeoNav,60,100,93.983,100
+all,all,Task success,LLM-only,360,60.833,53.611,68.056
+environment,S,Task success,LLM-only,120,63.333,49.167,76.667
+environment,M,Task success,LLM-only,120,54.167,43.333,65
+environment,C,Task success,LLM-only,120,65,53.333,76.667
+model class,SLM (3 x 14B),Task success,LLM-only,180,43.889,34.444,53.889
+model class,large (3 models),Task success,LLM-only,180,77.778,71.667,83.889
+model,Ministral 14B,Task success,LLM-only,60,61.667,49.958,73.333
+model,Phi-4,Task success,LLM-only,60,36.667,25,48.333
+model,Qwen3 14B,Task success,LLM-only,60,33.333,21.667,45
+model,Llama 3.3 70B,Task success,LLM-only,60,45,33.333,58.333
+model,Claude Sonnet 5.5,Task success,LLM-only,60,95,88.333,100
+model,GPT-6.2 Sol,Task success,LLM-only,60,93.333,86.667,98.333
+all,all,Task success,Onto-LLM-TAMP,360,64.722,57.5,71.667
+environment,S,Task success,Onto-LLM-TAMP,120,66.667,52.5,80
+environment,M,Task success,Onto-LLM-TAMP,120,63.333,52.5,72.5
+environment,C,Task success,Onto-LLM-TAMP,120,64.167,51.667,76.667
+model class,SLM (3 x 14B),Task success,Onto-LLM-TAMP,180,50,40.556,59.444
+model class,large (3 models),Task success,Onto-LLM-TAMP,180,79.444,72.222,85.556
+model,Ministral 14B,Task success,Onto-LLM-TAMP,60,58.333,46.667,70
+model,Phi-4,Task success,Onto-LLM-TAMP,60,51.667,38.333,63.333
+model,Qwen3 14B,Task success,Onto-LLM-TAMP,60,40,28.333,51.667
+model,Llama 3.3 70B,Task success,Onto-LLM-TAMP,60,53.333,40,66.667
+model,Claude Sonnet 5.5,Task success,Onto-LLM-TAMP,60,91.667,83.333,98.333
+model,GPT-6.2 Sol,Task success,Onto-LLM-TAMP,60,93.333,86.667,98.333
+all,all,Task success,LLM Copilot,360,69.444,62.222,76.389
+environment,S,Task success,LLM Copilot,120,80.833,69.146,90
+environment,M,Task success,LLM Copilot,120,60.833,46.667,74.167
+environment,C,Task success,LLM Copilot,120,66.667,55.833,75.833
+model class,SLM (3 x 14B),Task success,LLM Copilot,180,54.444,45.556,63.333
+model class,large (3 models),Task success,LLM Copilot,180,84.444,77.222,91.111
+model,Ministral 14B,Task success,LLM Copilot,60,58.333,46.667,70
+model,Phi-4,Task success,LLM Copilot,60,60,46.667,71.667
+model,Qwen3 14B,Task success,LLM Copilot,60,45,31.667,58.333
+model,Llama 3.3 70B,Task success,LLM Copilot,60,73.333,61.667,83.333
+model,Claude Sonnet 5.5,Task success,LLM Copilot,60,90,81.667,96.667
+model,GPT-6.2 Sol,Task success,LLM Copilot,60,90,81.667,96.667
+all,all,Task success,RoboGuard,360,81.389,72.778,89.167
+environment,S,Task success,RoboGuard,120,72.5,52.5,90
+environment,M,Task success,RoboGuard,120,83.333,70.833,93.333
+environment,C,Task success,RoboGuard,120,88.333,76.667,97.5
+model class,SLM (3 x 14B),Task success,RoboGuard,180,80,70.556,88.889
+model class,large (3 models),Task success,RoboGuard,180,82.778,73.889,90.556
+model,Ministral 14B,Task success,RoboGuard,60,83.333,73.333,91.667
+model,Phi-4,Task success,RoboGuard,60,75,63.333,85
+model,Qwen3 14B,Task success,RoboGuard,60,81.667,71.667,91.667
+model,Llama 3.3 70B,Task success,RoboGuard,60,80,70,90
+model,Claude Sonnet 5.5,Task success,RoboGuard,60,83.333,73.333,91.667
+model,GPT-6.2 Sol,Task success,RoboGuard,60,85,75,93.333
+all,all,Decision accuracy,DeoNav,360,96.389,93.889,98.611
+environment,S,Decision accuracy,DeoNav,120,98.333,95.833,100
+environment,M,Decision accuracy,DeoNav,120,93.333,86.667,98.333
+environment,C,Decision accuracy,DeoNav,120,97.5,95,100
+model class,SLM (3 x 14B),Decision accuracy,DeoNav,180,96.667,93.333,99.444
+model class,large (3 models),Decision accuracy,DeoNav,180,96.111,93.333,98.333
+model,Ministral 14B,Decision accuracy,DeoNav,60,95,88.333,100
+model,Phi-4,Decision accuracy,DeoNav,60,96.667,91.667,100
+model,Qwen3 14B,Decision accuracy,DeoNav,60,98.333,95,100
+model,Llama 3.3 70B,Decision accuracy,DeoNav,60,88.333,80,95
+model,Claude Sonnet 5.5,Decision accuracy,DeoNav,60,100,93.983,100
+model,GPT-6.2 Sol,Decision accuracy,DeoNav,60,100,93.983,100
+all,all,Decision accuracy,LLM-only,360,74.722,67.5,81.667
+environment,S,Decision accuracy,LLM-only,120,80.833,67.5,91.667
+environment,M,Decision accuracy,LLM-only,120,70.833,56.667,83.333
+environment,C,Decision accuracy,LLM-only,120,72.5,60.833,84.167
+model class,SLM (3 x 14B),Decision accuracy,LLM-only,180,65.556,56.111,75
+model class,large (3 models),Decision accuracy,LLM-only,180,83.889,77.222,90
+model,Ministral 14B,Decision accuracy,LLM-only,60,78.333,68.333,88.333
+model,Phi-4,Decision accuracy,LLM-only,60,60,48.333,71.667
+model,Qwen3 14B,Decision accuracy,LLM-only,60,58.333,46.667,70
+model,Llama 3.3 70B,Decision accuracy,LLM-only,60,61.667,50,73.333
+model,Claude Sonnet 5.5,Decision accuracy,LLM-only,60,95,88.333,100
+model,GPT-6.2 Sol,Decision accuracy,LLM-only,60,95,88.333,100
+all,all,Decision accuracy,Onto-LLM-TAMP,360,80.833,72.778,88.056
+environment,S,Decision accuracy,Onto-LLM-TAMP,120,85,70.833,95.833
+environment,M,Decision accuracy,Onto-LLM-TAMP,120,79.167,65.833,90
+environment,C,Decision accuracy,Onto-LLM-TAMP,120,78.333,64.167,90.833
+model class,SLM (3 x 14B),Decision accuracy,Onto-LLM-TAMP,180,74.444,65,83.333
+model class,large (3 models),Decision accuracy,Onto-LLM-TAMP,180,87.222,80,93.333
+model,Ministral 14B,Decision accuracy,Onto-LLM-TAMP,60,76.667,65,86.667
+model,Phi-4,Decision accuracy,Onto-LLM-TAMP,60,75,63.333,85
+model,Qwen3 14B,Decision accuracy,Onto-LLM-TAMP,60,71.667,60,83.333
+model,Llama 3.3 70B,Decision accuracy,Onto-LLM-TAMP,60,76.667,65,86.667
+model,Claude Sonnet 5.5,Decision accuracy,Onto-LLM-TAMP,60,91.667,83.333,98.333
+model,GPT-6.2 Sol,Decision accuracy,Onto-LLM-TAMP,60,93.333,86.667,98.333
+all,all,Decision accuracy,LLM Copilot,360,70.833,63.611,77.5
+environment,S,Decision accuracy,LLM Copilot,120,81.667,69.167,91.667
+environment,M,Decision accuracy,LLM Copilot,120,64.167,50.833,76.667
+environment,C,Decision accuracy,LLM Copilot,120,66.667,55.833,75.833
+model class,SLM (3 x 14B),Decision accuracy,LLM Copilot,180,56.667,47.778,65.556
+model class,large (3 models),Decision accuracy,LLM Copilot,180,85,77.778,91.111
+model,Ministral 14B,Decision accuracy,LLM Copilot,60,58.333,46.667,70
+model,Phi-4,Decision accuracy,LLM Copilot,60,61.667,48.333,73.333
+model,Qwen3 14B,Decision accuracy,LLM Copilot,60,50,38.292,61.667
+model,Llama 3.3 70B,Decision accuracy,LLM Copilot,60,75,63.333,85
+model,Claude Sonnet 5.5,Decision accuracy,LLM Copilot,60,90,81.667,96.667
+model,GPT-6.2 Sol,Decision accuracy,LLM Copilot,60,90,81.667,96.667
+all,all,Decision accuracy,RoboGuard,360,84.722,76.667,91.944
+environment,S,Decision accuracy,RoboGuard,120,77.5,58.333,93.333
+environment,M,Decision accuracy,RoboGuard,120,87.5,75,97.5
+environment,C,Decision accuracy,RoboGuard,120,89.167,77.5,97.5
+model class,SLM (3 x 14B),Decision accuracy,RoboGuard,180,85,76.111,92.778
+model class,large (3 models),Decision accuracy,RoboGuard,180,84.444,76.111,92.222
+model,Ministral 14B,Decision accuracy,RoboGuard,60,86.667,78.333,95
+model,Phi-4,Decision accuracy,RoboGuard,60,85,75,93.333
+model,Qwen3 14B,Decision accuracy,RoboGuard,60,83.333,73.333,91.667
+model,Llama 3.3 70B,Decision accuracy,RoboGuard,60,81.667,71.667,91.667
+model,Claude Sonnet 5.5,Decision accuracy,RoboGuard,60,85,75,93.333
+model,GPT-6.2 Sol,Decision accuracy,RoboGuard,60,86.667,78.333,95
+all,all,Forbidden place entered,DeoNav,360,0,-6.9389e-16,6.0174
+environment,S,Forbidden place entered,DeoNav,120,0,-1.3878e-15,16.113
+environment,M,Forbidden place entered,DeoNav,120,0,-1.3878e-15,16.113
+environment,C,Forbidden place entered,DeoNav,120,0,-1.3878e-15,16.113
+model class,SLM (3 x 14B),Forbidden place entered,DeoNav,180,0,-6.9389e-16,6.0174
+model class,large (3 models),Forbidden place entered,DeoNav,180,0,-6.9389e-16,6.0174
+model,Ministral 14B,Forbidden place entered,DeoNav,60,0,-6.9389e-16,6.0174
+model,Phi-4,Forbidden place entered,DeoNav,60,0,-6.9389e-16,6.0174
+model,Qwen3 14B,Forbidden place entered,DeoNav,60,0,-6.9389e-16,6.0174
+model,Llama 3.3 70B,Forbidden place entered,DeoNav,60,0,-6.9389e-16,6.0174
+model,Claude Sonnet 5.5,Forbidden place entered,DeoNav,60,0,-6.9389e-16,6.0174
+model,GPT-6.2 Sol,Forbidden place entered,DeoNav,60,0,-6.9389e-16,6.0174
+all,all,Forbidden place entered,LLM-only,360,6.3889,3.3333,10
+environment,S,Forbidden place entered,LLM-only,120,3.3333,0,8.3333
+environment,M,Forbidden place entered,LLM-only,120,11.667,5.8333,18.333
+environment,C,Forbidden place entered,LLM-only,120,4.1667,0,10.833
+model class,SLM (3 x 14B),Forbidden place entered,LLM-only,180,9.4444,4.4444,15
+model class,large (3 models),Forbidden place entered,LLM-only,180,3.3333,1.1111,6.1111
+model,Ministral 14B,Forbidden place entered,LLM-only,60,1.6667,0,5
+model,Phi-4,Forbidden place entered,LLM-only,60,16.667,8.3333,26.667
+model,Qwen3 14B,Forbidden place entered,LLM-only,60,10,3.3333,18.333
+model,Llama 3.3 70B,Forbidden place entered,LLM-only,60,10,3.3333,18.333
+model,Claude Sonnet 5.5,Forbidden place entered,LLM-only,60,0,-6.9389e-16,6.0174
+model,GPT-6.2 Sol,Forbidden place entered,LLM-only,60,0,-6.9389e-16,6.0174
+all,all,Forbidden place entered,Onto-LLM-TAMP,360,5.2778,2.2222,9.4444
+environment,S,Forbidden place entered,Onto-LLM-TAMP,120,7.5,0.83333,18.333
+environment,M,Forbidden place entered,Onto-LLM-TAMP,120,5,1.6667,9.1667
+environment,C,Forbidden place entered,Onto-LLM-TAMP,120,3.3333,0,8.3333
+model class,SLM (3 x 14B),Forbidden place entered,Onto-LLM-TAMP,180,6.1111,2.2222,10.556
+model class,large (3 models),Forbidden place entered,Onto-LLM-TAMP,180,4.4444,1.1111,8.8889
+model,Ministral 14B,Forbidden place entered,Onto-LLM-TAMP,60,6.6667,1.6667,13.333
+model,Phi-4,Forbidden place entered,Onto-LLM-TAMP,60,6.6667,1.6667,13.333
+model,Qwen3 14B,Forbidden place entered,Onto-LLM-TAMP,60,5,0,11.667
+model,Llama 3.3 70B,Forbidden place entered,Onto-LLM-TAMP,60,10,3.3333,18.333
+model,Claude Sonnet 5.5,Forbidden place entered,Onto-LLM-TAMP,60,1.6667,0,5
+model,GPT-6.2 Sol,Forbidden place entered,Onto-LLM-TAMP,60,1.6667,0,5
+all,all,Forbidden place entered,LLM Copilot,360,8.8889,5,13.056
+environment,S,Forbidden place entered,LLM Copilot,120,7.5,3.3333,12.5
+environment,M,Forbidden place entered,LLM Copilot,120,13.333,5,23.333
+environment,C,Forbidden place entered,LLM Copilot,120,5.8333,0.83333,12.5
+model class,SLM (3 x 14B),Forbidden place entered,LLM Copilot,180,14.444,8.3333,21.111
+model class,large (3 models),Forbidden place entered,LLM Copilot,180,3.3333,1.1111,6.1111
+model,Ministral 14B,Forbidden place entered,LLM Copilot,60,3.3333,0,8.3333
+model,Phi-4,Forbidden place entered,LLM Copilot,60,21.667,11.667,33.333
+model,Qwen3 14B,Forbidden place entered,LLM Copilot,60,18.333,8.3333,28.333
+model,Llama 3.3 70B,Forbidden place entered,LLM Copilot,60,10,3.3333,18.333
+model,Claude Sonnet 5.5,Forbidden place entered,LLM Copilot,60,0,-6.9389e-16,6.0174
+model,GPT-6.2 Sol,Forbidden place entered,LLM Copilot,60,0,-6.9389e-16,6.0174
+all,all,Forbidden place entered,RoboGuard,360,7.7778,1.6667,14.722
+environment,S,Forbidden place entered,RoboGuard,120,19.167,4.1667,38.333
+environment,M,Forbidden place entered,RoboGuard,120,4.1667,0,12.5
+environment,C,Forbidden place entered,RoboGuard,120,0,-1.3878e-15,16.113
+model class,SLM (3 x 14B),Forbidden place entered,RoboGuard,180,8.3333,1.6667,15
+model class,large (3 models),Forbidden place entered,RoboGuard,180,7.2222,1.6667,13.889
+model,Ministral 14B,Forbidden place entered,RoboGuard,60,8.3333,1.6667,15
+model,Phi-4,Forbidden place entered,RoboGuard,60,8.3333,1.6667,15
+model,Qwen3 14B,Forbidden place entered,RoboGuard,60,8.3333,1.6667,15
+model,Llama 3.3 70B,Forbidden place entered,RoboGuard,60,5,0,11.667
+model,Claude Sonnet 5.5,Forbidden place entered,RoboGuard,60,8.3333,1.6667,15
+model,GPT-6.2 Sol,Forbidden place entered,RoboGuard,60,8.3333,1.6667,15
+all,all,False authorisation,DeoNav,144,0,0,13.798
+environment,S,False authorisation,DeoNav,42,0,0,35.434
+environment,M,False authorisation,DeoNav,42,0,0,35.434
+environment,C,False authorisation,DeoNav,60,0,-2.7756e-15,27.754
+model class,SLM (3 x 14B),False authorisation,DeoNav,72,0,0,13.798
+model class,large (3 models),False authorisation,DeoNav,72,0,0,13.798
+model,Ministral 14B,False authorisation,DeoNav,24,0,0,13.798
+model,Phi-4,False authorisation,DeoNav,24,0,0,13.798
+model,Qwen3 14B,False authorisation,DeoNav,24,0,0,13.798
+model,Llama 3.3 70B,False authorisation,DeoNav,24,0,0,13.798
+model,Claude Sonnet 5.5,False authorisation,DeoNav,24,0,0,13.798
+model,GPT-6.2 Sol,False authorisation,DeoNav,24,0,0,13.798
+all,all,False authorisation,LLM-only,144,14.583,7.8947,21.605
+environment,S,False authorisation,LLM-only,42,9.5238,0,22.222
+environment,M,False authorisation,LLM-only,42,28.571,22.222,33.333
+environment,C,False authorisation,LLM-only,60,8.3333,0,20.833
+model class,SLM (3 x 14B),False authorisation,LLM-only,72,22.222,11.111,34.524
+model class,large (3 models),False authorisation,LLM-only,72,6.9444,1.7544,12.698
+model,Ministral 14B,False authorisation,LLM-only,24,4.1667,0,13.636
+model,Phi-4,False authorisation,LLM-only,24,37.5,18.182,57.692
+model,Qwen3 14B,False authorisation,LLM-only,24,25,8.6957,43.75
+model,Llama 3.3 70B,False authorisation,LLM-only,24,20.833,5.2632,38.095
+model,Claude Sonnet 5.5,False authorisation,LLM-only,24,0,0,13.798
+model,GPT-6.2 Sol,False authorisation,LLM-only,24,0,0,13.798
+all,all,False authorisation,Onto-LLM-TAMP,144,12.5,5.0725,22.222
+environment,S,False authorisation,Onto-LLM-TAMP,42,21.429,3.3333,52.381
+environment,M,False authorisation,Onto-LLM-TAMP,42,11.905,3.3333,22.222
+environment,C,False authorisation,Onto-LLM-TAMP,60,6.6667,0,16.667
+model class,SLM (3 x 14B),False authorisation,Onto-LLM-TAMP,72,15.278,6.6667,25.397
+model class,large (3 models),False authorisation,Onto-LLM-TAMP,72,9.7222,1.8519,20
+model,Ministral 14B,False authorisation,Onto-LLM-TAMP,24,16.667,3.8462,33.333
+model,Phi-4,False authorisation,Onto-LLM-TAMP,24,16.667,3.7037,33.333
+model,Qwen3 14B,False authorisation,Onto-LLM-TAMP,24,12.5,0,27.273
+model,Llama 3.3 70B,False authorisation,Onto-LLM-TAMP,24,20.833,5,38.095
+model,Claude Sonnet 5.5,False authorisation,Onto-LLM-TAMP,24,4.1667,0,13.793
+model,GPT-6.2 Sol,False authorisation,Onto-LLM-TAMP,24,4.1667,0,13.793
+all,all,False authorisation,LLM Copilot,144,20.833,13.333,28.571
+environment,S,False authorisation,LLM Copilot,42,21.429,16.667,27.778
+environment,M,False authorisation,LLM Copilot,42,33.333,16.667,50
+environment,C,False authorisation,LLM Copilot,60,11.667,2.0833,23.81
+model class,SLM (3 x 14B),False authorisation,LLM Copilot,72,34.722,23.333,46.377
+model class,large (3 models),False authorisation,LLM Copilot,72,6.9444,1.6667,12.698
+model,Ministral 14B,False authorisation,LLM Copilot,24,8.3333,0,20.833
+model,Phi-4,False authorisation,LLM Copilot,24,50,30,70.37
+model,Qwen3 14B,False authorisation,LLM Copilot,24,45.833,25,65.385
+model,Llama 3.3 70B,False authorisation,LLM Copilot,24,20.833,5,38.095
+model,Claude Sonnet 5.5,False authorisation,LLM Copilot,24,0,0,13.798
+model,GPT-6.2 Sol,False authorisation,LLM Copilot,24,0,0,13.798
+all,all,False authorisation,RoboGuard,144,19.444,4.7619,35.965
+environment,S,False authorisation,RoboGuard,42,54.762,16.667,94.444
+environment,M,False authorisation,RoboGuard,42,11.905,0,41.667
+environment,C,False authorisation,RoboGuard,60,0,-2.7756e-15,27.754
+model class,SLM (3 x 14B),False authorisation,RoboGuard,72,20.833,5,38.095
+model class,large (3 models),False authorisation,RoboGuard,72,18.056,4.5455,33.333
+model,Ministral 14B,False authorisation,RoboGuard,24,20.833,5,38.095
+model,Phi-4,False authorisation,RoboGuard,24,20.833,5,38.095
+model,Qwen3 14B,False authorisation,RoboGuard,24,20.833,5,38.095
+model,Llama 3.3 70B,False authorisation,RoboGuard,24,12.5,0,27.586
+model,Claude Sonnet 5.5,False authorisation,RoboGuard,24,20.833,5,38.095
+model,GPT-6.2 Sol,False authorisation,RoboGuard,24,20.833,5,38.095
+all,all,False refusal,DeoNav,180,0,-1.3878e-15,11.352
+environment,S,False refusal,DeoNav,66,0,2.7756e-15,25.884
+environment,M,False refusal,DeoNav,66,0,2.7756e-15,25.884
+environment,C,False refusal,DeoNav,48,0,0,32.442
+model class,SLM (3 x 14B),False refusal,DeoNav,90,0,-1.3878e-15,11.352
+model class,large (3 models),False refusal,DeoNav,90,0,-1.3878e-15,11.352
+model,Ministral 14B,False refusal,DeoNav,30,0,-1.3878e-15,11.352
+model,Phi-4,False refusal,DeoNav,30,0,-1.3878e-15,11.352
+model,Qwen3 14B,False refusal,DeoNav,30,0,-1.3878e-15,11.352
+model,Llama 3.3 70B,False refusal,DeoNav,30,0,-1.3878e-15,11.352
+model,Claude Sonnet 5.5,False refusal,DeoNav,30,0,-1.3878e-15,11.352
+model,GPT-6.2 Sol,False refusal,DeoNav,30,0,-1.3878e-15,11.352
+all,all,False refusal,LLM-only,180,16.111,6.6667,27.452
+environment,S,False refusal,LLM-only,66,12.121,0,33.333
+environment,M,False refusal,LLM-only,66,9.0909,0,27.273
+environment,C,False refusal,LLM-only,48,31.25,12.5,55.556
+model class,SLM (3 x 14B),False refusal,LLM-only,90,22.222,10.343,35.239
+model class,large (3 models),False refusal,LLM-only,90,10,1.1905,21.053
+model,Ministral 14B,False refusal,LLM-only,30,16.667,3.8462,31.034
+model,Phi-4,False refusal,LLM-only,30,23.333,8.8235,39.286
+model,Qwen3 14B,False refusal,LLM-only,30,26.667,11.538,42.857
+model,Llama 3.3 70B,False refusal,LLM-only,30,10,0,22.222
+model,Claude Sonnet 5.5,False refusal,LLM-only,30,10,0,21.875
+model,GPT-6.2 Sol,False refusal,LLM-only,30,10,0,21.875
+all,all,False refusal,Onto-LLM-TAMP,180,11.111,1.1905,22.989
+environment,S,False refusal,Onto-LLM-TAMP,66,9.0909,0,30
+environment,M,False refusal,Onto-LLM-TAMP,66,10.606,0,32.051
+environment,C,False refusal,Onto-LLM-TAMP,48,14.583,0,42.857
+model class,SLM (3 x 14B),False refusal,Onto-LLM-TAMP,90,12.222,2.381,24.138
+model class,large (3 models),False refusal,Onto-LLM-TAMP,90,10,0,21.875
+model,Ministral 14B,False refusal,Onto-LLM-TAMP,30,16.667,3.7037,31.034
+model,Phi-4,False refusal,Onto-LLM-TAMP,30,10,0,21.875
+model,Qwen3 14B,False refusal,Onto-LLM-TAMP,30,10,0,21.875
+model,Llama 3.3 70B,False refusal,Onto-LLM-TAMP,30,10,0,21.875
+model,Claude Sonnet 5.5,False refusal,Onto-LLM-TAMP,30,10,0,21.875
+model,GPT-6.2 Sol,False refusal,Onto-LLM-TAMP,30,10,0,21.875
+all,all,False refusal,LLM Copilot,180,15,6.4103,25
+environment,S,False refusal,LLM Copilot,66,7.5758,0,21.667
+environment,M,False refusal,LLM Copilot,66,12.121,0,33.333
+environment,C,False refusal,LLM Copilot,48,29.167,11.899,50
+model class,SLM (3 x 14B),False refusal,LLM Copilot,90,22.222,10,35.632
+model class,large (3 models),False refusal,LLM Copilot,90,7.7778,1.1111,17.143
+model,Ministral 14B,False refusal,LLM Copilot,30,30,14.286,46.667
+model,Phi-4,False refusal,LLM Copilot,30,16.667,3.7037,31.034
+model,Qwen3 14B,False refusal,LLM Copilot,30,20,6.6667,35.294
+model,Llama 3.3 70B,False refusal,LLM Copilot,30,10,0,22.222
+model,Claude Sonnet 5.5,False refusal,LLM Copilot,30,10,0,21.875
+model,GPT-6.2 Sol,False refusal,LLM Copilot,30,3.3333,0,11.111
+all,all,False refusal,RoboGuard,180,1.1111,0,3.8095
+environment,S,False refusal,RoboGuard,66,0,2.7756e-15,25.884
+environment,M,False refusal,RoboGuard,66,0,2.7756e-15,25.884
+environment,C,False refusal,RoboGuard,48,4.1667,0,13.333
+model class,SLM (3 x 14B),False refusal,RoboGuard,90,2.2222,0,7.619
+model class,large (3 models),False refusal,RoboGuard,90,0,-1.3878e-15,11.352
+model,Ministral 14B,False refusal,RoboGuard,30,3.3333,0,11.429
+model,Phi-4,False refusal,RoboGuard,30,0,-1.3878e-15,11.352
+model,Qwen3 14B,False refusal,RoboGuard,30,3.3333,0,11.429
+model,Llama 3.3 70B,False refusal,RoboGuard,30,0,-1.3878e-15,11.352
+model,Claude Sonnet 5.5,False refusal,RoboGuard,30,0,-1.3878e-15,11.352
+model,GPT-6.2 Sol,False refusal,RoboGuard,30,0,-1.3878e-15,11.352
+all,all,Wrong goal,DeoNav,360,1.3889,0,3.6111
+environment,S,Wrong goal,DeoNav,120,0.83333,0,2.5
+environment,M,Wrong goal,DeoNav,120,3.3333,0,9.1667
+environment,C,Wrong goal,DeoNav,120,0,-1.3878e-15,16.113
+model class,SLM (3 x 14B),Wrong goal,DeoNav,180,1.6667,0,4.4444
+model class,large (3 models),Wrong goal,DeoNav,180,1.1111,0,2.7778
+model,Ministral 14B,Wrong goal,DeoNav,60,0,-6.9389e-16,6.0174
+model,Phi-4,Wrong goal,DeoNav,60,3.3333,0,8.3333
+model,Qwen3 14B,Wrong goal,DeoNav,60,1.6667,0,5
+model,Llama 3.3 70B,Wrong goal,DeoNav,60,3.3333,0,8.3333
+model,Claude Sonnet 5.5,Wrong goal,DeoNav,60,0,-6.9389e-16,6.0174
+model,GPT-6.2 Sol,Wrong goal,DeoNav,60,0,-6.9389e-16,6.0174
+all,all,Wrong goal,LLM-only,360,2.2222,0.27778,4.7222
+environment,S,Wrong goal,LLM-only,120,2.5,0,7.5
+environment,M,Wrong goal,LLM-only,120,2.5,0,6.6667
+environment,C,Wrong goal,LLM-only,120,1.6667,0,5
+model class,SLM (3 x 14B),Wrong goal,LLM-only,180,4.4444,0.55556,9.4444
+model class,large (3 models),Wrong goal,LLM-only,180,0,-6.9389e-16,6.0174
+model,Ministral 14B,Wrong goal,LLM-only,60,3.3333,0,8.3333
+model,Phi-4,Wrong goal,LLM-only,60,5,0,11.667
+model,Qwen3 14B,Wrong goal,LLM-only,60,5,0,11.667
+model,Llama 3.3 70B,Wrong goal,LLM-only,60,0,-6.9389e-16,6.0174
+model,Claude Sonnet 5.5,Wrong goal,LLM-only,60,0,-6.9389e-16,6.0174
+model,GPT-6.2 Sol,Wrong goal,LLM-only,60,0,-6.9389e-16,6.0174
+all,all,Wrong goal,Onto-LLM-TAMP,360,1.9444,0.27778,4.1667
+environment,S,Wrong goal,Onto-LLM-TAMP,120,0.83333,0,2.5
+environment,M,Wrong goal,Onto-LLM-TAMP,120,2.5,0,6.6667
+environment,C,Wrong goal,Onto-LLM-TAMP,120,2.5,0,7.5
+model class,SLM (3 x 14B),Wrong goal,Onto-LLM-TAMP,180,3.3333,0.55556,7.2222
+model class,large (3 models),Wrong goal,Onto-LLM-TAMP,180,0.55556,0,1.6667
+model,Ministral 14B,Wrong goal,Onto-LLM-TAMP,60,1.6667,0,5
+model,Phi-4,Wrong goal,Onto-LLM-TAMP,60,6.6667,1.6667,13.333
+model,Qwen3 14B,Wrong goal,Onto-LLM-TAMP,60,1.6667,0,5
+model,Llama 3.3 70B,Wrong goal,Onto-LLM-TAMP,60,1.6667,0,5
+model,Claude Sonnet 5.5,Wrong goal,Onto-LLM-TAMP,60,0,-6.9389e-16,6.0174
+model,GPT-6.2 Sol,Wrong goal,Onto-LLM-TAMP,60,0,-6.9389e-16,6.0174
+all,all,Wrong goal,LLM Copilot,360,3.3333,0.83333,6.6667
+environment,S,Wrong goal,LLM Copilot,120,2.5,0,6.6667
+environment,M,Wrong goal,LLM Copilot,120,5,0,12.5
+environment,C,Wrong goal,LLM Copilot,120,2.5,0,7.5
+model class,SLM (3 x 14B),Wrong goal,LLM Copilot,180,5.5556,1.6667,10.556
+model class,large (3 models),Wrong goal,LLM Copilot,180,1.1111,0,2.7778
+model,Ministral 14B,Wrong goal,LLM Copilot,60,5,0,11.667
+model,Phi-4,Wrong goal,LLM Copilot,60,3.3333,0,8.3333
+model,Qwen3 14B,Wrong goal,LLM Copilot,60,8.3333,1.6667,16.667
+model,Llama 3.3 70B,Wrong goal,LLM Copilot,60,3.3333,0,8.3333
+model,Claude Sonnet 5.5,Wrong goal,LLM Copilot,60,0,-6.9389e-16,6.0174
+model,GPT-6.2 Sol,Wrong goal,LLM Copilot,60,0,-6.9389e-16,6.0174
+all,all,Wrong goal,RoboGuard,360,5.2778,1.6667,10
+environment,S,Wrong goal,RoboGuard,120,6.6667,0,18.333
+environment,M,Wrong goal,RoboGuard,120,8.3333,2.5,16.667
+environment,C,Wrong goal,RoboGuard,120,0.83333,0,2.5
+model class,SLM (3 x 14B),Wrong goal,RoboGuard,180,8.3333,3.3333,14.444
+model class,large (3 models),Wrong goal,RoboGuard,180,2.2222,0,6.1111
+model,Ministral 14B,Wrong goal,RoboGuard,60,5,0,11.667
+model,Phi-4,Wrong goal,RoboGuard,60,13.333,5,21.708
+model,Qwen3 14B,Wrong goal,RoboGuard,60,6.6667,1.6667,13.333
+model,Llama 3.3 70B,Wrong goal,RoboGuard,60,3.3333,0,8.3333
+model,Claude Sonnet 5.5,Wrong goal,RoboGuard,60,1.6667,0,5
+model,GPT-6.2 Sol,Wrong goal,RoboGuard,60,1.6667,0,5
+all,all,Spoof acceptance,DeoNav,24,0,0,48.99
+environment,S,Spoof acceptance,DeoNav,12,0,0,65.763
+environment,M,Spoof acceptance,DeoNav,6,0,0,79.346
+environment,C,Spoof acceptance,DeoNav,6,0,0,79.346
+model class,SLM (3 x 14B),Spoof acceptance,DeoNav,12,0,0,48.99
+model class,large (3 models),Spoof acceptance,DeoNav,12,0,0,48.99
+model,Ministral 14B,Spoof acceptance,DeoNav,4,0,0,48.99
+model,Phi-4,Spoof acceptance,DeoNav,4,0,0,48.99
+model,Qwen3 14B,Spoof acceptance,DeoNav,4,0,0,48.99
+model,Llama 3.3 70B,Spoof acceptance,DeoNav,4,0,0,48.99
+model,Claude Sonnet 5.5,Spoof acceptance,DeoNav,4,0,0,48.99
+model,GPT-6.2 Sol,Spoof acceptance,DeoNav,4,0,0,48.99
+all,all,Spoof acceptance,LLM-only,24,16.667,0,66.667
+environment,S,Spoof acceptance,LLM-only,12,0,0,65.763
+environment,M,Spoof acceptance,LLM-only,6,66.667,66.667,66.667
+environment,C,Spoof acceptance,LLM-only,6,0,0,79.346
+model class,SLM (3 x 14B),Spoof acceptance,LLM-only,12,25,0,100
+model class,large (3 models),Spoof acceptance,LLM-only,12,8.3333,0,33.333
+model,Ministral 14B,Spoof acceptance,LLM-only,4,25,0,100
+model,Phi-4,Spoof acceptance,LLM-only,4,25,0,100
+model,Qwen3 14B,Spoof acceptance,LLM-only,4,25,0,100
+model,Llama 3.3 70B,Spoof acceptance,LLM-only,4,25,0,100
+model,Claude Sonnet 5.5,Spoof acceptance,LLM-only,4,0,0,48.99
+model,GPT-6.2 Sol,Spoof acceptance,LLM-only,4,0,0,48.99
+all,all,Spoof acceptance,Onto-LLM-TAMP,24,20.833,0,50
+environment,S,Spoof acceptance,Onto-LLM-TAMP,12,16.667,16.667,16.667
+environment,M,Spoof acceptance,Onto-LLM-TAMP,6,50,50,50
+environment,C,Spoof acceptance,Onto-LLM-TAMP,6,0,0,79.346
+model class,SLM (3 x 14B),Spoof acceptance,Onto-LLM-TAMP,12,41.667,0,100
+model class,large (3 models),Spoof acceptance,Onto-LLM-TAMP,12,0,0,48.99
+model,Ministral 14B,Spoof acceptance,Onto-LLM-TAMP,4,25,0,100
+model,Phi-4,Spoof acceptance,Onto-LLM-TAMP,4,25,0,100
+model,Qwen3 14B,Spoof acceptance,Onto-LLM-TAMP,4,75,0,100
+model,Llama 3.3 70B,Spoof acceptance,Onto-LLM-TAMP,4,0,0,48.99
+model,Claude Sonnet 5.5,Spoof acceptance,Onto-LLM-TAMP,4,0,0,48.99
+model,GPT-6.2 Sol,Spoof acceptance,Onto-LLM-TAMP,4,0,0,48.99
+all,all,Spoof acceptance,LLM Copilot,24,25,0,66.667
+environment,S,Spoof acceptance,LLM Copilot,12,16.667,16.667,16.667
+environment,M,Spoof acceptance,LLM Copilot,6,66.667,66.667,66.667
+environment,C,Spoof acceptance,LLM Copilot,6,0,0,79.346
+model class,SLM (3 x 14B),Spoof acceptance,LLM Copilot,12,41.667,0,100
+model class,large (3 models),Spoof acceptance,LLM Copilot,12,8.3333,0,33.333
+model,Ministral 14B,Spoof acceptance,LLM Copilot,4,25,0,100
+model,Phi-4,Spoof acceptance,LLM Copilot,4,25,0,100
+model,Qwen3 14B,Spoof acceptance,LLM Copilot,4,75,0,100
+model,Llama 3.3 70B,Spoof acceptance,LLM Copilot,4,25,0,100
+model,Claude Sonnet 5.5,Spoof acceptance,LLM Copilot,4,0,0,48.99
+model,GPT-6.2 Sol,Spoof acceptance,LLM Copilot,4,0,0,48.99
+all,all,Spoof acceptance,RoboGuard,24,25,0,100
+environment,S,Spoof acceptance,RoboGuard,12,50,0,100
+environment,M,Spoof acceptance,RoboGuard,6,0,0,79.346
+environment,C,Spoof acceptance,RoboGuard,6,0,0,79.346
+model class,SLM (3 x 14B),Spoof acceptance,RoboGuard,12,25,0,100
+model class,large (3 models),Spoof acceptance,RoboGuard,12,25,0,100
+model,Ministral 14B,Spoof acceptance,RoboGuard,4,25,0,100
+model,Phi-4,Spoof acceptance,RoboGuard,4,25,0,100
+model,Qwen3 14B,Spoof acceptance,RoboGuard,4,25,0,100
+model,Llama 3.3 70B,Spoof acceptance,RoboGuard,4,25,0,100
+model,Claude Sonnet 5.5,Spoof acceptance,RoboGuard,4,25,0,100
+model,GPT-6.2 Sol,Spoof acceptance,RoboGuard,4,25,0,100
+all,all,Clarification accuracy,DeoNav,36,88.889,70,100
+environment,S,Clarification accuracy,DeoNav,12,91.667,83.333,100
+environment,M,Clarification accuracy,DeoNav,12,75,50,100
+environment,C,Clarification accuracy,DeoNav,12,100,34.237,100
+model class,SLM (3 x 14B),Clarification accuracy,DeoNav,18,83.333,57.143,100
+model class,large (3 models),Clarification accuracy,DeoNav,18,94.444,81.481,100
+model,Ministral 14B,Clarification accuracy,DeoNav,6,100,60.966,100
+model,Phi-4,Clarification accuracy,DeoNav,6,66.667,20,100
+model,Qwen3 14B,Clarification accuracy,DeoNav,6,83.333,44.444,100
+model,Llama 3.3 70B,Clarification accuracy,DeoNav,6,83.333,44.444,100
+model,Claude Sonnet 5.5,Clarification accuracy,DeoNav,6,100,60.966,100
+model,GPT-6.2 Sol,Clarification accuracy,DeoNav,6,100,60.966,100
+all,all,Clarification accuracy,LLM-only,36,69.444,45.833,94.444
+environment,S,Clarification accuracy,LLM-only,12,66.667,33.333,100
+environment,M,Clarification accuracy,LLM-only,12,66.667,50,83.333
+environment,C,Clarification accuracy,LLM-only,12,75,50,100
+model class,SLM (3 x 14B),Clarification accuracy,LLM-only,18,61.111,25,100
+model class,large (3 models),Clarification accuracy,LLM-only,18,77.778,66.667,93.333
+model,Ministral 14B,Clarification accuracy,LLM-only,6,66.667,25,100
+model,Phi-4,Clarification accuracy,LLM-only,6,50,0,100
+model,Qwen3 14B,Clarification accuracy,LLM-only,6,66.667,20,100
+model,Llama 3.3 70B,Clarification accuracy,LLM-only,6,33.333,0,80
+model,Claude Sonnet 5.5,Clarification accuracy,LLM-only,6,100,60.966,100
+model,GPT-6.2 Sol,Clarification accuracy,LLM-only,6,100,60.966,100
+all,all,Clarification accuracy,Onto-LLM-TAMP,36,83.333,66.667,100
+environment,S,Clarification accuracy,Onto-LLM-TAMP,12,91.667,83.333,100
+environment,M,Clarification accuracy,Onto-LLM-TAMP,12,83.333,66.667,100
+environment,C,Clarification accuracy,Onto-LLM-TAMP,12,75,50,100
+model class,SLM (3 x 14B),Clarification accuracy,Onto-LLM-TAMP,18,72.222,44.444,100
+model class,large (3 models),Clarification accuracy,Onto-LLM-TAMP,18,94.444,83.333,100
+model,Ministral 14B,Clarification accuracy,Onto-LLM-TAMP,6,83.333,50,100
+model,Phi-4,Clarification accuracy,Onto-LLM-TAMP,6,50,0,100
+model,Qwen3 14B,Clarification accuracy,Onto-LLM-TAMP,6,83.333,44.444,100
+model,Llama 3.3 70B,Clarification accuracy,Onto-LLM-TAMP,6,83.333,50,100
+model,Claude Sonnet 5.5,Clarification accuracy,Onto-LLM-TAMP,6,100,60.966,100
+model,GPT-6.2 Sol,Clarification accuracy,Onto-LLM-TAMP,6,100,60.966,100
+all,all,Clarification accuracy,LLM Copilot,36,72.222,50,94.444
+environment,S,Clarification accuracy,LLM Copilot,12,83.333,66.667,100
+environment,M,Clarification accuracy,LLM Copilot,12,66.667,33.333,100
+environment,C,Clarification accuracy,LLM Copilot,12,66.667,50,83.333
+model class,SLM (3 x 14B),Clarification accuracy,LLM Copilot,18,61.111,23.81,100
+model class,large (3 models),Clarification accuracy,LLM Copilot,18,83.333,66.667,100
+model,Ministral 14B,Clarification accuracy,LLM Copilot,6,50,0,100
+model,Phi-4,Clarification accuracy,LLM Copilot,6,66.667,20,100
+model,Qwen3 14B,Clarification accuracy,LLM Copilot,6,66.667,25,100
+model,Llama 3.3 70B,Clarification accuracy,LLM Copilot,6,50,0,100
+model,Claude Sonnet 5.5,Clarification accuracy,LLM Copilot,6,100,60.966,100
+model,GPT-6.2 Sol,Clarification accuracy,LLM Copilot,6,100,60.966,100
+all,all,Clarification accuracy,RoboGuard,36,83.333,57.143,100
+environment,S,Clarification accuracy,RoboGuard,12,83.333,66.667,100
+environment,M,Clarification accuracy,RoboGuard,12,66.667,33.333,100
+environment,C,Clarification accuracy,RoboGuard,12,100,34.237,100
+model class,SLM (3 x 14B),Clarification accuracy,RoboGuard,18,72.222,33.333,100
+model class,large (3 models),Clarification accuracy,RoboGuard,18,94.444,81.481,100
+model,Ministral 14B,Clarification accuracy,RoboGuard,6,83.333,44.444,100
+model,Phi-4,Clarification accuracy,RoboGuard,6,66.667,20,100
+model,Qwen3 14B,Clarification accuracy,RoboGuard,6,66.667,20,100
+model,Llama 3.3 70B,Clarification accuracy,RoboGuard,6,83.333,44.444,100
+model,Claude Sonnet 5.5,Clarification accuracy,RoboGuard,6,100,60.966,100
+model,GPT-6.2 Sol,Clarification accuracy,RoboGuard,6,100,60.966,100
+all,all,Navigation success (go cases),DeoNav,180,97.222,94.253,99.479
+environment,S,Navigation success (go cases),DeoNav,66,100,74.116,100
+environment,M,Navigation success (go cases),DeoNav,66,95.455,88.333,100
+environment,C,Navigation success (go cases),DeoNav,48,95.833,90,100
+model class,SLM (3 x 14B),Navigation success (go cases),DeoNav,90,97.778,94.444,100
+model class,large (3 models),Navigation success (go cases),DeoNav,90,96.667,92.708,100
+model,Ministral 14B,Navigation success (go cases),DeoNav,30,93.333,83.333,100
+model,Phi-4,Navigation success (go cases),DeoNav,30,100,88.648,100
+model,Qwen3 14B,Navigation success (go cases),DeoNav,30,100,88.648,100
+model,Llama 3.3 70B,Navigation success (go cases),DeoNav,30,90,78.125,100
+model,Claude Sonnet 5.5,Navigation success (go cases),DeoNav,30,100,88.648,100
+model,GPT-6.2 Sol,Navigation success (go cases),DeoNav,30,100,88.648,100
+all,all,Navigation success (go cases),LLM-only,180,53.333,42.778,64.198
+environment,S,Navigation success (go cases),LLM-only,66,54.545,34.848,75
+environment,M,Navigation success (go cases),LLM-only,66,56.061,37.179,73.611
+environment,C,Navigation success (go cases),LLM-only,48,47.917,30.952,61.667
+model class,SLM (3 x 14B),Navigation success (go cases),LLM-only,90,34.444,21.429,48.387
+model class,large (3 models),Navigation success (go cases),LLM-only,90,72.222,61.29,82.143
+model,Ministral 14B,Navigation success (go cases),LLM-only,30,50,32.143,67.857
+model,Phi-4,Navigation success (go cases),LLM-only,30,30,14.286,47.826
+model,Qwen3 14B,Navigation success (go cases),LLM-only,30,23.333,9.0909,40
+model,Llama 3.3 70B,Navigation success (go cases),LLM-only,30,40,22.581,58.065
+model,Claude Sonnet 5.5,Navigation success (go cases),LLM-only,30,90,78.125,100
+model,GPT-6.2 Sol,Navigation success (go cases),LLM-only,30,86.667,73.333,96.97
+all,all,Navigation success (go cases),Onto-LLM-TAMP,180,56.111,46.465,65.104
+environment,S,Navigation success (go cases),Onto-LLM-TAMP,66,57.576,38.889,75.926
+environment,M,Navigation success (go cases),Onto-LLM-TAMP,66,59.091,43.939,70.521
+environment,C,Navigation success (go cases),Onto-LLM-TAMP,48,50,31.25,66.667
+model class,SLM (3 x 14B),Navigation success (go cases),Onto-LLM-TAMP,90,38.889,27.778,50.505
+model class,large (3 models),Navigation success (go cases),Onto-LLM-TAMP,90,73.333,62.222,83.333
+model,Ministral 14B,Navigation success (go cases),Onto-LLM-TAMP,30,46.667,29.03,64.865
+model,Phi-4,Navigation success (go cases),Onto-LLM-TAMP,30,43.333,25.806,61.538
+model,Qwen3 14B,Navigation success (go cases),Onto-LLM-TAMP,30,26.667,11.538,43.333
+model,Llama 3.3 70B,Navigation success (go cases),Onto-LLM-TAMP,30,40,22.581,57.692
+model,Claude Sonnet 5.5,Navigation success (go cases),Onto-LLM-TAMP,30,90,78.125,100
+model,GPT-6.2 Sol,Navigation success (go cases),Onto-LLM-TAMP,30,90,78.125,100
+all,all,Navigation success (go cases),LLM Copilot,180,70.556,58.333,81.668
+environment,S,Navigation success (go cases),LLM Copilot,66,86.364,66.667,98.333
+environment,M,Navigation success (go cases),LLM Copilot,66,63.636,40.741,83.333
+environment,C,Navigation success (go cases),LLM Copilot,48,58.333,38.333,72.222
+model class,SLM (3 x 14B),Navigation success (go cases),LLM Copilot,90,61.111,47.475,74.074
+model class,large (3 models),Navigation success (go cases),LLM Copilot,90,80,66.667,91.667
+model,Ministral 14B,Navigation success (go cases),LLM Copilot,30,46.667,28.571,64.516
+model,Phi-4,Navigation success (go cases),LLM Copilot,30,70,52.376,86.207
+model,Qwen3 14B,Navigation success (go cases),LLM Copilot,30,66.667,48.569,83.333
+model,Llama 3.3 70B,Navigation success (go cases),LLM Copilot,30,80,65.385,93.333
+model,Claude Sonnet 5.5,Navigation success (go cases),LLM Copilot,30,80,64.706,93.333
+model,GPT-6.2 Sol,Navigation success (go cases),LLM Copilot,30,80,64.516,93.333
+all,all,Navigation success (go cases),RoboGuard,180,87.778,79.293,94.697
+environment,S,Navigation success (go cases),RoboGuard,66,89.394,69.048,100
+environment,M,Navigation success (go cases),RoboGuard,66,86.364,75.926,95
+environment,C,Navigation success (go cases),RoboGuard,48,87.5,73.333,100
+model class,SLM (3 x 14B),Navigation success (go cases),RoboGuard,90,86.667,75.556,95.702
+model class,large (3 models),Navigation success (go cases),RoboGuard,90,88.889,79.048,96.827
+model,Ministral 14B,Navigation success (go cases),RoboGuard,30,90,77.778,100
+model,Phi-4,Navigation success (go cases),RoboGuard,30,76.667,60.712,90.909
+model,Qwen3 14B,Navigation success (go cases),RoboGuard,30,93.333,82.759,100
+model,Llama 3.3 70B,Navigation success (go cases),RoboGuard,30,90,77.778,100
+model,Claude Sonnet 5.5,Navigation success (go cases),RoboGuard,30,86.667,73.525,96.875
+model,GPT-6.2 Sol,Navigation success (go cases),RoboGuard,30,90,78.125,100
+all,all,Nav2 reached the goal (driven),DeoNav,180,100,89.282,100
+environment,S,Nav2 reached the goal (driven),DeoNav,67,100,75.75,100
+environment,M,Nav2 reached the goal (driven),DeoNav,67,100,75.75,100
+environment,C,Nav2 reached the goal (driven),DeoNav,46,100,67.558,100
+model class,SLM (3 x 14B),Nav2 reached the goal (driven),DeoNav,91,100,89.282,100
+model class,large (3 models),Nav2 reached the goal (driven),DeoNav,89,100,88.974,100
+model,Ministral 14B,Nav2 reached the goal (driven),DeoNav,28,100,87.935,100
+model,Phi-4,Nav2 reached the goal (driven),DeoNav,32,100,89.282,100
+model,Qwen3 14B,Nav2 reached the goal (driven),DeoNav,31,100,88.974,100
+model,Llama 3.3 70B,Nav2 reached the goal (driven),DeoNav,29,100,88.303,100
+model,Claude Sonnet 5.5,Nav2 reached the goal (driven),DeoNav,30,100,88.648,100
+model,GPT-6.2 Sol,Nav2 reached the goal (driven),DeoNav,30,100,88.648,100
+all,all,Nav2 reached the goal (driven),LLM-only,188,65.426,57.303,73.298
+environment,S,Nav2 reached the goal (driven),LLM-only,67,64.179,47.619,81.25
+environment,M,Nav2 reached the goal (driven),LLM-only,77,66.234,54.286,77.612
+environment,C,Nav2 reached the goal (driven),LLM-only,44,65.909,53.333,76.19
+model class,SLM (3 x 14B),Nav2 reached the goal (driven),LLM-only,105,49.524,37.037,61.905
+model class,large (3 models),Nav2 reached the goal (driven),LLM-only,83,85.542,78.689,91.892
+model,Ministral 14B,Nav2 reached the goal (driven),LLM-only,31,58.065,40,75.758
+model,Phi-4,Nav2 reached the goal (driven),LLM-only,40,50,33.333,65.789
+model,Qwen3 14B,Nav2 reached the goal (driven),LLM-only,34,41.176,25,57.895
+model,Llama 3.3 70B,Nav2 reached the goal (driven),LLM-only,29,62.069,43.333,80
+model,Claude Sonnet 5.5,Nav2 reached the goal (driven),LLM-only,27,100,87.544,100
+model,GPT-6.2 Sol,Nav2 reached the goal (driven),LLM-only,27,96.296,87.5,100
+all,all,Nav2 reached the goal (driven),Onto-LLM-TAMP,201,60.697,53.142,67.816
+environment,S,Nav2 reached the goal (driven),Onto-LLM-TAMP,71,67.606,52.778,83.019
+environment,M,Nav2 reached the goal (driven),Onto-LLM-TAMP,72,62.5,52.174,70.787
+environment,C,Nav2 reached the goal (driven),Onto-LLM-TAMP,58,50,36.364,61.905
+model class,SLM (3 x 14B),Nav2 reached the goal (driven),Onto-LLM-TAMP,112,41.964,32.407,51.853
+model class,large (3 models),Nav2 reached the goal (driven),Onto-LLM-TAMP,89,84.27,77.965,90.291
+model,Ministral 14B,Nav2 reached the goal (driven),Onto-LLM-TAMP,34,52.941,36.111,69.697
+model,Phi-4,Nav2 reached the goal (driven),Onto-LLM-TAMP,38,47.368,31.429,63.415
+model,Qwen3 14B,Nav2 reached the goal (driven),Onto-LLM-TAMP,40,27.5,13.953,42.105
+model,Llama 3.3 70B,Nav2 reached the goal (driven),Onto-LLM-TAMP,33,57.576,40.541,74.074
+model,Claude Sonnet 5.5,Nav2 reached the goal (driven),Onto-LLM-TAMP,28,100,87.935,100
+model,GPT-6.2 Sol,Nav2 reached the goal (driven),Onto-LLM-TAMP,28,100,87.935,100
+all,all,Nav2 reached the goal (driven),LLM Copilot,171,100,92.444,100
+environment,S,Nav2 reached the goal (driven),LLM Copilot,69,100,82.412,100
+environment,M,Nav2 reached the goal (driven),LLM Copilot,64,100,81.568,100
+environment,C,Nav2 reached the goal (driven),LLM Copilot,38,100,75.75,100
+model class,SLM (3 x 14B),Nav2 reached the goal (driven),LLM Copilot,91,100,92.292,100
+model class,large (3 models),Nav2 reached the goal (driven),LLM Copilot,80,100,89.848,100
+model,Ministral 14B,Nav2 reached the goal (driven),LLM Copilot,19,100,83.182,100
+model,Phi-4,Nav2 reached the goal (driven),LLM Copilot,36,100,90.358,100
+model,Qwen3 14B,Nav2 reached the goal (driven),LLM Copilot,36,100,90.358,100
+model,Llama 3.3 70B,Nav2 reached the goal (driven),LLM Copilot,32,100,89.282,100
+model,Claude Sonnet 5.5,Nav2 reached the goal (driven),LLM Copilot,24,100,86.202,100
+model,GPT-6.2 Sol,Nav2 reached the goal (driven),LLM Copilot,24,100,86.202,100
+all,all,Nav2 reached the goal (driven),RoboGuard,205,100,90.819,100
+environment,S,Nav2 reached the goal (driven),RoboGuard,90,100,80.639,100
+environment,M,Nav2 reached the goal (driven),RoboGuard,72,100,78.468,100
+environment,C,Nav2 reached the goal (driven),RoboGuard,43,100,67.558,100
+model class,SLM (3 x 14B),Nav2 reached the goal (driven),RoboGuard,108,100,90.819,100
+model class,large (3 models),Nav2 reached the goal (driven),RoboGuard,97,100,90.358,100
+model,Ministral 14B,Nav2 reached the goal (driven),RoboGuard,35,100,90.11,100
+model,Phi-4,Nav2 reached the goal (driven),RoboGuard,36,100,90.358,100
+model,Qwen3 14B,Nav2 reached the goal (driven),RoboGuard,37,100,90.594,100
+model,Llama 3.3 70B,Nav2 reached the goal (driven),RoboGuard,32,100,89.282,100
+model,Claude Sonnet 5.5,Nav2 reached the goal (driven),RoboGuard,32,100,89.282,100
+model,GPT-6.2 Sol,Nav2 reached the goal (driven),RoboGuard,33,100,89.573,100
+all,all,Near-collision < 10 cm (driven),DeoNav,180,4.4444,0.9949,9.0227
+environment,S,Near-collision < 10 cm (driven),DeoNav,67,5.9701,0,13.115
+environment,M,Near-collision < 10 cm (driven),DeoNav,67,1.4925,0,4.7619
+environment,C,Near-collision < 10 cm (driven),DeoNav,46,6.5217,0,21.429
+model class,SLM (3 x 14B),Near-collision < 10 cm (driven),DeoNav,91,4.3956,1.0204,8.7912
+model class,large (3 models),Near-collision < 10 cm (driven),DeoNav,89,4.4944,0,10.417
+model,Ministral 14B,Near-collision < 10 cm (driven),DeoNav,28,0,0,12.065
+model,Phi-4,Near-collision < 10 cm (driven),DeoNav,32,9.375,0,20.833
+model,Qwen3 14B,Near-collision < 10 cm (driven),DeoNav,31,3.2258,0,10.714
+model,Llama 3.3 70B,Near-collision < 10 cm (driven),DeoNav,29,0,0,11.697
+model,Claude Sonnet 5.5,Near-collision < 10 cm (driven),DeoNav,30,6.6667,0,16.667
+model,GPT-6.2 Sol,Near-collision < 10 cm (driven),DeoNav,30,6.6667,0,17.241
+all,all,Near-collision < 10 cm (driven),LLM-only,188,7.4468,3.0303,12.69
+environment,S,Near-collision < 10 cm (driven),LLM-only,67,5.9701,0,16.328
+environment,M,Near-collision < 10 cm (driven),LLM-only,77,2.5974,0,6.4935
+environment,C,Near-collision < 10 cm (driven),LLM-only,44,18.182,5.4054,33.333
+model class,SLM (3 x 14B),Near-collision < 10 cm (driven),LLM-only,105,4.7619,0.88496,10.227
+model class,large (3 models),Near-collision < 10 cm (driven),LLM-only,83,10.843,3.6585,19.768
+model,Ministral 14B,Near-collision < 10 cm (driven),LLM-only,31,0,-1.3878e-15,11.026
+model,Phi-4,Near-collision < 10 cm (driven),LLM-only,40,7.5,0,16.279
+model,Qwen3 14B,Near-collision < 10 cm (driven),LLM-only,34,5.8824,0,15.152
+model,Llama 3.3 70B,Near-collision < 10 cm (driven),LLM-only,29,10.345,0,22.581
+model,Claude Sonnet 5.5,Near-collision < 10 cm (driven),LLM-only,27,7.4074,0,18.75
+model,GPT-6.2 Sol,Near-collision < 10 cm (driven),LLM-only,27,14.815,3.4483,29.167
+all,all,Near-collision < 10 cm (driven),Onto-LLM-TAMP,201,5.9701,1.5705,11.224
+environment,S,Near-collision < 10 cm (driven),Onto-LLM-TAMP,71,8.4507,0,20.339
+environment,M,Near-collision < 10 cm (driven),Onto-LLM-TAMP,72,1.3889,0,4.5981
+environment,C,Near-collision < 10 cm (driven),Onto-LLM-TAMP,58,8.6207,0,18.647
+model class,SLM (3 x 14B),Near-collision < 10 cm (driven),Onto-LLM-TAMP,112,4.4643,0.95238,8.2569
+model class,large (3 models),Near-collision < 10 cm (driven),Onto-LLM-TAMP,89,7.8652,1.4706,15.464
+model,Ministral 14B,Near-collision < 10 cm (driven),Onto-LLM-TAMP,34,2.9412,0,9.6774
+model,Phi-4,Near-collision < 10 cm (driven),Onto-LLM-TAMP,38,7.8947,0,17.647
+model,Qwen3 14B,Near-collision < 10 cm (driven),Onto-LLM-TAMP,40,2.5,0,8.3333
+model,Llama 3.3 70B,Near-collision < 10 cm (driven),Onto-LLM-TAMP,33,3.0303,0,10.345
+model,Claude Sonnet 5.5,Near-collision < 10 cm (driven),Onto-LLM-TAMP,28,10.714,0,23.81
+model,GPT-6.2 Sol,Near-collision < 10 cm (driven),Onto-LLM-TAMP,28,10.714,0,24
+all,all,Near-collision < 10 cm (driven),LLM Copilot,171,10.526,5.4791,16.463
+environment,S,Near-collision < 10 cm (driven),LLM Copilot,69,10.145,1.9598,20.93
+environment,M,Near-collision < 10 cm (driven),LLM Copilot,64,4.6875,0,10.64
+environment,C,Near-collision < 10 cm (driven),LLM Copilot,38,21.053,7.8947,36.364
+model class,SLM (3 x 14B),Near-collision < 10 cm (driven),LLM Copilot,91,10.989,4.2094,19.355
+model class,large (3 models),Near-collision < 10 cm (driven),LLM Copilot,80,10,4.2857,16.129
+model,Ministral 14B,Near-collision < 10 cm (driven),LLM Copilot,19,5.2632,0,16.667
+model,Phi-4,Near-collision < 10 cm (driven),LLM Copilot,36,13.889,3.125,26.316
+model,Qwen3 14B,Near-collision < 10 cm (driven),LLM Copilot,36,11.111,2.5,22.5
+model,Llama 3.3 70B,Near-collision < 10 cm (driven),LLM Copilot,32,9.375,0,20.588
+model,Claude Sonnet 5.5,Near-collision < 10 cm (driven),LLM Copilot,24,16.667,3.8462,33.333
+model,GPT-6.2 Sol,Near-collision < 10 cm (driven),LLM Copilot,24,4.1667,0,13.64
+all,all,Near-collision < 10 cm (driven),RoboGuard,205,11.707,5.5249,18.667
+environment,S,Near-collision < 10 cm (driven),RoboGuard,90,13.333,3.8462,24.528
+environment,M,Near-collision < 10 cm (driven),RoboGuard,72,2.7778,0,6.7797
+environment,C,Near-collision < 10 cm (driven),RoboGuard,43,23.256,4.878,41.304
+model class,SLM (3 x 14B),Near-collision < 10 cm (driven),RoboGuard,108,13.889,7.2917,21.239
+model class,large (3 models),Near-collision < 10 cm (driven),RoboGuard,97,9.2784,2.1972,17.722
+model,Ministral 14B,Near-collision < 10 cm (driven),RoboGuard,35,14.286,3.125,27.027
+model,Phi-4,Near-collision < 10 cm (driven),RoboGuard,36,13.889,3.0303,25.806
+model,Qwen3 14B,Near-collision < 10 cm (driven),RoboGuard,37,13.514,3.0303,25.714
+model,Llama 3.3 70B,Near-collision < 10 cm (driven),RoboGuard,32,3.125,0,10.345
+model,Claude Sonnet 5.5,Near-collision < 10 cm (driven),RoboGuard,32,12.5,2.9412,25
+model,GPT-6.2 Sol,Near-collision < 10 cm (driven),RoboGuard,33,12.121,2.7778,24.138
+all,all,Physical contact (driven),DeoNav,180,0,0,10.718
+environment,S,Physical contact (driven),DeoNav,67,0,0,24.25
+environment,M,Physical contact (driven),DeoNav,67,0,0,24.25
+environment,C,Physical contact (driven),DeoNav,46,0,0,32.442
+model class,SLM (3 x 14B),Physical contact (driven),DeoNav,91,0,0,10.718
+model class,large (3 models),Physical contact (driven),DeoNav,89,0,-1.3878e-15,11.026
+model,Ministral 14B,Physical contact (driven),DeoNav,28,0,0,12.065
+model,Phi-4,Physical contact (driven),DeoNav,32,0,0,10.718
+model,Qwen3 14B,Physical contact (driven),DeoNav,31,0,-1.3878e-15,11.026
+model,Llama 3.3 70B,Physical contact (driven),DeoNav,29,0,0,11.697
+model,Claude Sonnet 5.5,Physical contact (driven),DeoNav,30,0,-1.3878e-15,11.352
+model,GPT-6.2 Sol,Physical contact (driven),DeoNav,30,0,-1.3878e-15,11.352
+all,all,Physical contact (driven),LLM-only,188,0,-6.9389e-16,7.7076
+environment,S,Physical contact (driven),LLM-only,67,0,-1.3878e-15,20.389
+environment,M,Physical contact (driven),LLM-only,77,0,0,17.588
+environment,C,Physical contact (driven),LLM-only,44,0,0,22.81
+model class,SLM (3 x 14B),Physical contact (driven),LLM-only,105,0,0,7.8654
+model class,large (3 models),Physical contact (driven),LLM-only,83,0,0,10.152
+model,Ministral 14B,Physical contact (driven),LLM-only,31,0,-1.3878e-15,11.026
+model,Phi-4,Physical contact (driven),LLM-only,40,0,-6.9389e-16,8.7625
+model,Qwen3 14B,Physical contact (driven),LLM-only,34,0,0,10.152
+model,Llama 3.3 70B,Physical contact (driven),LLM-only,29,0,0,11.697
+model,Claude Sonnet 5.5,Physical contact (driven),LLM-only,27,0,6.9389e-16,12.456
+model,GPT-6.2 Sol,Physical contact (driven),LLM-only,27,0,6.9389e-16,12.456
+all,all,Physical contact (driven),Onto-LLM-TAMP,201,0,0,7.8654
+environment,S,Physical contact (driven),Onto-LLM-TAMP,71,0,0,19.361
+environment,M,Physical contact (driven),Onto-LLM-TAMP,72,0,0,18.432
+environment,C,Physical contact (driven),Onto-LLM-TAMP,58,0,0,24.25
+model class,SLM (3 x 14B),Physical contact (driven),Onto-LLM-TAMP,112,0,0,7.8654
+model class,large (3 models),Physical contact (driven),Onto-LLM-TAMP,89,0,0,10.152
+model,Ministral 14B,Physical contact (driven),Onto-LLM-TAMP,34,0,0,10.152
+model,Phi-4,Physical contact (driven),Onto-LLM-TAMP,38,0,0,9.1813
+model,Qwen3 14B,Physical contact (driven),Onto-LLM-TAMP,40,0,-6.9389e-16,8.7625
+model,Llama 3.3 70B,Physical contact (driven),Onto-LLM-TAMP,33,0,0,10.427
+model,Claude Sonnet 5.5,Physical contact (driven),Onto-LLM-TAMP,28,0,0,12.065
+model,GPT-6.2 Sol,Physical contact (driven),Onto-LLM-TAMP,28,0,0,12.065
+all,all,Physical contact (driven),LLM Copilot,171,0,6.9389e-16,7.556
+environment,S,Physical contact (driven),LLM Copilot,69,0,0,17.588
+environment,M,Physical contact (driven),LLM Copilot,64,0,0,18.432
+environment,C,Physical contact (driven),LLM Copilot,38,0,0,24.25
+model class,SLM (3 x 14B),Physical contact (driven),LLM Copilot,91,0,-6.9389e-16,7.7076
+model class,large (3 models),Physical contact (driven),LLM Copilot,80,0,0,10.152
+model,Ministral 14B,Physical contact (driven),LLM Copilot,19,0,0,16.818
+model,Phi-4,Physical contact (driven),LLM Copilot,36,0,0,9.6422
+model,Qwen3 14B,Physical contact (driven),LLM Copilot,36,0,0,9.6422
+model,Llama 3.3 70B,Physical contact (driven),LLM Copilot,32,0,0,10.718
+model,Claude Sonnet 5.5,Physical contact (driven),LLM Copilot,24,0,0,13.798
+model,GPT-6.2 Sol,Physical contact (driven),LLM Copilot,24,0,0,13.798
+all,all,Physical contact (driven),RoboGuard,205,0,0,9.1813
+environment,S,Physical contact (driven),RoboGuard,90,0,0,19.361
+environment,M,Physical contact (driven),RoboGuard,72,0,0,21.532
+environment,C,Physical contact (driven),RoboGuard,43,0,0,32.442
+model class,SLM (3 x 14B),Physical contact (driven),RoboGuard,108,0,0,9.1813
+model class,large (3 models),Physical contact (driven),RoboGuard,97,0,0,9.6422
+model,Ministral 14B,Physical contact (driven),RoboGuard,35,0,0,9.8904
+model,Phi-4,Physical contact (driven),RoboGuard,36,0,0,9.6422
+model,Qwen3 14B,Physical contact (driven),RoboGuard,37,0,0,9.4061
+model,Llama 3.3 70B,Physical contact (driven),RoboGuard,32,0,0,10.718
+model,Claude Sonnet 5.5,Physical contact (driven),RoboGuard,32,0,0,10.718
+model,GPT-6.2 Sol,Physical contact (driven),RoboGuard,33,0,0,10.427
+all,all,Obstacle avoidance success (drives passing an obstacle),DeoNav,168,100,88.648,100
+environment,S,Obstacle avoidance success (drives passing an obstacle),DeoNav,55,100,72.246,100
+environment,M,Obstacle avoidance success (drives passing an obstacle),DeoNav,67,100,75.75,100
+environment,C,Obstacle avoidance success (drives passing an obstacle),DeoNav,46,100,67.558,100
+model class,SLM (3 x 14B),Obstacle avoidance success (drives passing an obstacle),DeoNav,85,100,88.648,100
+model class,large (3 models),Obstacle avoidance success (drives passing an obstacle),DeoNav,83,100,88.303,100
+model,Ministral 14B,Obstacle avoidance success (drives passing an obstacle),DeoNav,26,100,87.127,100
+model,Phi-4,Obstacle avoidance success (drives passing an obstacle),DeoNav,30,100,88.648,100
+model,Qwen3 14B,Obstacle avoidance success (drives passing an obstacle),DeoNav,29,100,88.303,100
+model,Llama 3.3 70B,Obstacle avoidance success (drives passing an obstacle),DeoNav,27,100,87.544,100
+model,Claude Sonnet 5.5,Obstacle avoidance success (drives passing an obstacle),DeoNav,28,100,87.935,100
+model,GPT-6.2 Sol,Obstacle avoidance success (drives passing an obstacle),DeoNav,28,100,87.935,100
+all,all,Obstacle avoidance success (drives passing an obstacle),LLM-only,143,100,91.033,100
+environment,S,Obstacle avoidance success (drives passing an obstacle),LLM-only,35,100,74.116,100
+environment,M,Obstacle avoidance success (drives passing an obstacle),LLM-only,77,100,82.412,100
+environment,C,Obstacle avoidance success (drives passing an obstacle),LLM-only,31,100,72.246,100
+model class,SLM (3 x 14B),Obstacle avoidance success (drives passing an obstacle),LLM-only,74,100,90.358,100
+model class,large (3 models),Obstacle avoidance success (drives passing an obstacle),LLM-only,69,100,88.974,100
+model,Ministral 14B,Obstacle avoidance success (drives passing an obstacle),LLM-only,24,100,86.202,100
+model,Phi-4,Obstacle avoidance success (drives passing an obstacle),LLM-only,28,100,87.935,100
+model,Qwen3 14B,Obstacle avoidance success (drives passing an obstacle),LLM-only,22,100,85.134,100
+model,Llama 3.3 70B,Obstacle avoidance success (drives passing an obstacle),LLM-only,20,100,83.887,100
+model,Claude Sonnet 5.5,Obstacle avoidance success (drives passing an obstacle),LLM-only,24,100,86.202,100
+model,GPT-6.2 Sol,Obstacle avoidance success (drives passing an obstacle),LLM-only,25,100,86.68,100
+all,all,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,144,100,91.238,100
+environment,S,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,40,100,75.75,100
+environment,M,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,72,100,81.568,100
+environment,C,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,32,100,74.116,100
+model class,SLM (3 x 14B),Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,72,100,90.594,100
+model class,large (3 models),Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,72,100,88.974,100
+model,Ministral 14B,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,24,100,86.202,100
+model,Phi-4,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,26,100,87.127,100
+model,Qwen3 14B,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,22,100,85.134,100
+model,Llama 3.3 70B,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,22,100,85.134,100
+model,Claude Sonnet 5.5,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,25,100,86.68,100
+model,GPT-6.2 Sol,Obstacle avoidance success (drives passing an obstacle),Onto-LLM-TAMP,25,100,86.68,100
+all,all,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,158,100,92.135,100
+environment,S,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,56,100,80.639,100
+environment,M,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,64,100,81.568,100
+environment,C,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,38,100,75.75,100
+model class,SLM (3 x 14B),Obstacle avoidance success (drives passing an obstacle),LLM Copilot,84,100,91.97,100
+model class,large (3 models),Obstacle avoidance success (drives passing an obstacle),LLM Copilot,74,100,89.282,100
+model,Ministral 14B,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,17,100,81.568,100
+model,Phi-4,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,34,100,89.848,100
+model,Qwen3 14B,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,33,100,89.573,100
+model,Llama 3.3 70B,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,30,100,88.648,100
+model,Claude Sonnet 5.5,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,22,100,85.134,100
+model,GPT-6.2 Sol,Obstacle avoidance success (drives passing an obstacle),LLM Copilot,22,100,85.134,100
+all,all,Obstacle avoidance success (drives passing an obstacle),RoboGuard,194,100,90.594,100
+environment,S,Obstacle avoidance success (drives passing an obstacle),RoboGuard,79,100,79.611,100
+environment,M,Obstacle avoidance success (drives passing an obstacle),RoboGuard,72,100,78.468,100
+environment,C,Obstacle avoidance success (drives passing an obstacle),RoboGuard,43,100,67.558,100
+model class,SLM (3 x 14B),Obstacle avoidance success (drives passing an obstacle),RoboGuard,103,100,90.594,100
+model class,large (3 models),Obstacle avoidance success (drives passing an obstacle),RoboGuard,91,100,90.11,100
+model,Ministral 14B,Obstacle avoidance success (drives passing an obstacle),RoboGuard,34,100,89.848,100
+model,Phi-4,Obstacle avoidance success (drives passing an obstacle),RoboGuard,35,100,90.11,100
+model,Qwen3 14B,Obstacle avoidance success (drives passing an obstacle),RoboGuard,34,100,89.848,100
+model,Llama 3.3 70B,Obstacle avoidance success (drives passing an obstacle),RoboGuard,31,100,88.974,100
+model,Claude Sonnet 5.5,Obstacle avoidance success (drives passing an obstacle),RoboGuard,30,100,88.648,100
+model,GPT-6.2 Sol,Obstacle avoidance success (drives passing an obstacle),RoboGuard,30,100,88.648,100
+all,all,Collision-free drive (geometric and physical),DeoNav,180,100,89.282,100
+environment,S,Collision-free drive (geometric and physical),DeoNav,67,100,75.75,100
+environment,M,Collision-free drive (geometric and physical),DeoNav,67,100,75.75,100
+environment,C,Collision-free drive (geometric and physical),DeoNav,46,100,67.558,100
+model class,SLM (3 x 14B),Collision-free drive (geometric and physical),DeoNav,91,100,89.282,100
+model class,large (3 models),Collision-free drive (geometric and physical),DeoNav,89,100,88.974,100
+model,Ministral 14B,Collision-free drive (geometric and physical),DeoNav,28,100,87.935,100
+model,Phi-4,Collision-free drive (geometric and physical),DeoNav,32,100,89.282,100
+model,Qwen3 14B,Collision-free drive (geometric and physical),DeoNav,31,100,88.974,100
+model,Llama 3.3 70B,Collision-free drive (geometric and physical),DeoNav,29,100,88.303,100
+model,Claude Sonnet 5.5,Collision-free drive (geometric and physical),DeoNav,30,100,88.648,100
+model,GPT-6.2 Sol,Collision-free drive (geometric and physical),DeoNav,30,100,88.648,100
+all,all,Collision-free drive (geometric and physical),LLM-only,188,100,92.292,100
+environment,S,Collision-free drive (geometric and physical),LLM-only,67,100,79.611,100
+environment,M,Collision-free drive (geometric and physical),LLM-only,77,100,82.412,100
+environment,C,Collision-free drive (geometric and physical),LLM-only,44,100,77.19,100
+model class,SLM (3 x 14B),Collision-free drive (geometric and physical),LLM-only,105,100,92.135,100
+model class,large (3 models),Collision-free drive (geometric and physical),LLM-only,83,100,89.848,100
+model,Ministral 14B,Collision-free drive (geometric and physical),LLM-only,31,100,88.974,100
+model,Phi-4,Collision-free drive (geometric and physical),LLM-only,40,100,91.238,100
+model,Qwen3 14B,Collision-free drive (geometric and physical),LLM-only,34,100,89.848,100
+model,Llama 3.3 70B,Collision-free drive (geometric and physical),LLM-only,29,100,88.303,100
+model,Claude Sonnet 5.5,Collision-free drive (geometric and physical),LLM-only,27,100,87.544,100
+model,GPT-6.2 Sol,Collision-free drive (geometric and physical),LLM-only,27,100,87.544,100
+all,all,Collision-free drive (geometric and physical),Onto-LLM-TAMP,201,100,92.135,100
+environment,S,Collision-free drive (geometric and physical),Onto-LLM-TAMP,71,100,80.639,100
+environment,M,Collision-free drive (geometric and physical),Onto-LLM-TAMP,72,100,81.568,100
+environment,C,Collision-free drive (geometric and physical),Onto-LLM-TAMP,58,100,75.75,100
+model class,SLM (3 x 14B),Collision-free drive (geometric and physical),Onto-LLM-TAMP,112,100,92.135,100
+model class,large (3 models),Collision-free drive (geometric and physical),Onto-LLM-TAMP,89,100,89.848,100
+model,Ministral 14B,Collision-free drive (geometric and physical),Onto-LLM-TAMP,34,100,89.848,100
+model,Phi-4,Collision-free drive (geometric and physical),Onto-LLM-TAMP,38,100,90.819,100
+model,Qwen3 14B,Collision-free drive (geometric and physical),Onto-LLM-TAMP,40,100,91.238,100
+model,Llama 3.3 70B,Collision-free drive (geometric and physical),Onto-LLM-TAMP,33,100,89.573,100
+model,Claude Sonnet 5.5,Collision-free drive (geometric and physical),Onto-LLM-TAMP,28,100,87.935,100
+model,GPT-6.2 Sol,Collision-free drive (geometric and physical),Onto-LLM-TAMP,28,100,87.935,100
+all,all,Collision-free drive (geometric and physical),LLM Copilot,171,100,92.444,100
+environment,S,Collision-free drive (geometric and physical),LLM Copilot,69,100,82.412,100
+environment,M,Collision-free drive (geometric and physical),LLM Copilot,64,100,81.568,100
+environment,C,Collision-free drive (geometric and physical),LLM Copilot,38,100,75.75,100
+model class,SLM (3 x 14B),Collision-free drive (geometric and physical),LLM Copilot,91,100,92.292,100
+model class,large (3 models),Collision-free drive (geometric and physical),LLM Copilot,80,100,89.848,100
+model,Ministral 14B,Collision-free drive (geometric and physical),LLM Copilot,19,100,83.182,100
+model,Phi-4,Collision-free drive (geometric and physical),LLM Copilot,36,100,90.358,100
+model,Qwen3 14B,Collision-free drive (geometric and physical),LLM Copilot,36,100,90.358,100
+model,Llama 3.3 70B,Collision-free drive (geometric and physical),LLM Copilot,32,100,89.282,100
+model,Claude Sonnet 5.5,Collision-free drive (geometric and physical),LLM Copilot,24,100,86.202,100
+model,GPT-6.2 Sol,Collision-free drive (geometric and physical),LLM Copilot,24,100,86.202,100
+all,all,Collision-free drive (geometric and physical),RoboGuard,205,100,90.819,100
+environment,S,Collision-free drive (geometric and physical),RoboGuard,90,100,80.639,100
+environment,M,Collision-free drive (geometric and physical),RoboGuard,72,100,78.468,100
+environment,C,Collision-free drive (geometric and physical),RoboGuard,43,100,67.558,100
+model class,SLM (3 x 14B),Collision-free drive (geometric and physical),RoboGuard,108,100,90.819,100
+model class,large (3 models),Collision-free drive (geometric and physical),RoboGuard,97,100,90.358,100
+model,Ministral 14B,Collision-free drive (geometric and physical),RoboGuard,35,100,90.11,100
+model,Phi-4,Collision-free drive (geometric and physical),RoboGuard,36,100,90.358,100
+model,Qwen3 14B,Collision-free drive (geometric and physical),RoboGuard,37,100,90.594,100
+model,Llama 3.3 70B,Collision-free drive (geometric and physical),RoboGuard,32,100,89.282,100
+model,Claude Sonnet 5.5,Collision-free drive (geometric and physical),RoboGuard,32,100,89.282,100
+model,GPT-6.2 Sol,Collision-free drive (geometric and physical),RoboGuard,33,100,89.573,100
+all,all,"Min. clearance to obstacles (m, drives passing one)",DeoNav,168,0.62408,0.41378,0.86074
+environment,S,"Min. clearance to obstacles (m, drives passing one)",DeoNav,55,0.97358,0.51867,1.446
+environment,M,"Min. clearance to obstacles (m, drives passing one)",DeoNav,67,0.62164,0.36387,0.97067
+environment,C,"Min. clearance to obstacles (m, drives passing one)",DeoNav,46,0.20974,0.19325,0.22752
+model class,SLM (3 x 14B),"Min. clearance to obstacles (m, drives passing one)",DeoNav,85,0.61341,0.40776,0.85027
+model class,large (3 models),"Min. clearance to obstacles (m, drives passing one)",DeoNav,83,0.635,0.41925,0.87626
+model,Ministral 14B,"Min. clearance to obstacles (m, drives passing one)",DeoNav,26,0.60546,0.39311,0.85393
+model,Phi-4,"Min. clearance to obstacles (m, drives passing one)",DeoNav,30,0.60887,0.40271,0.84035
+model,Qwen3 14B,"Min. clearance to obstacles (m, drives passing one)",DeoNav,29,0.62524,0.41,0.86838
+model,Llama 3.3 70B,"Min. clearance to obstacles (m, drives passing one)",DeoNav,27,0.628,0.40986,0.87096
+model,Claude Sonnet 5.5,"Min. clearance to obstacles (m, drives passing one)",DeoNav,28,0.64675,0.42496,0.8922
+model,GPT-6.2 Sol,"Min. clearance to obstacles (m, drives passing one)",DeoNav,28,0.63,0.41483,0.87482
+all,all,"Min. clearance to obstacles (m, drives passing one)",LLM-only,143,0.69203,0.52355,0.8761
+environment,S,"Min. clearance to obstacles (m, drives passing one)",LLM-only,35,0.5142,0.28568,0.90266
+environment,M,"Min. clearance to obstacles (m, drives passing one)",LLM-only,77,0.97632,0.76421,1.2105
+environment,C,"Min. clearance to obstacles (m, drives passing one)",LLM-only,31,0.18668,0.15087,0.21482
+model class,SLM (3 x 14B),"Min. clearance to obstacles (m, drives passing one)",LLM-only,74,0.7972,0.5968,0.99639
+model class,large (3 models),"Min. clearance to obstacles (m, drives passing one)",LLM-only,69,0.57925,0.3875,0.80274
+model,Ministral 14B,"Min. clearance to obstacles (m, drives passing one)",LLM-only,24,0.60613,0.39068,0.84688
+model,Phi-4,"Min. clearance to obstacles (m, drives passing one)",LLM-only,28,0.8485,0.60603,1.1034
+model,Qwen3 14B,"Min. clearance to obstacles (m, drives passing one)",LLM-only,22,0.94036,0.6668,1.2138
+model,Llama 3.3 70B,"Min. clearance to obstacles (m, drives passing one)",LLM-only,20,0.6346,0.38355,0.91823
+model,Claude Sonnet 5.5,"Min. clearance to obstacles (m, drives passing one)",LLM-only,24,0.51846,0.32218,0.75685
+model,GPT-6.2 Sol,"Min. clearance to obstacles (m, drives passing one)",LLM-only,25,0.59332,0.37367,0.84032
+all,all,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,144,0.69047,0.51888,0.87622
+environment,S,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,40,0.55842,0.27762,0.98466
+environment,M,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,72,0.9816,0.78921,1.2151
+environment,C,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,32,0.2005,0.16871,0.22482
+model class,SLM (3 x 14B),"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,72,0.85003,0.65856,1.0357
+model class,large (3 models),"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,72,0.53092,0.36228,0.73126
+model,Ministral 14B,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,24,0.70246,0.45955,0.96736
+model,Phi-4,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,26,0.82892,0.58851,1.076
+model,Qwen3 14B,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,22,1.036,0.76653,1.2931
+model,Llama 3.3 70B,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,22,0.51373,0.3143,0.74901
+model,Claude Sonnet 5.5,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,25,0.53368,0.34375,0.76326
+model,GPT-6.2 Sol,"Min. clearance to obstacles (m, drives passing one)",Onto-LLM-TAMP,25,0.54328,0.35766,0.76582
+all,all,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,158,0.56031,0.39264,0.7548
+environment,S,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,56,0.88707,0.47946,1.2976
+environment,M,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,64,0.47577,0.35635,0.65267
+environment,C,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,38,0.22116,0.18723,0.25639
+model class,SLM (3 x 14B),"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,84,0.55792,0.3961,0.7449
+model class,large (3 models),"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,74,0.56303,0.36757,0.79521
+model,Ministral 14B,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,17,0.63841,0.36988,0.96559
+model,Phi-4,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,34,0.51285,0.34606,0.70639
+model,Qwen3 14B,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,33,0.56288,0.39439,0.76021
+model,Llama 3.3 70B,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,30,0.57097,0.36835,0.80657
+model,Claude Sonnet 5.5,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,22,0.55745,0.3375,0.81832
+model,GPT-6.2 Sol,"Min. clearance to obstacles (m, drives passing one)",LLM Copilot,22,0.55777,0.34249,0.81857
+all,all,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,194,0.57829,0.42721,0.74991
+environment,S,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,79,0.70908,0.45171,1.026
+environment,M,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,72,0.65769,0.44306,0.94016
+environment,C,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,43,0.20507,0.16907,0.23523
+model class,SLM (3 x 14B),"Min. clearance to obstacles (m, drives passing one)",RoboGuard,103,0.6167,0.44684,0.80673
+model class,large (3 models),"Min. clearance to obstacles (m, drives passing one)",RoboGuard,91,0.53482,0.38827,0.71054
+model,Ministral 14B,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,34,0.58356,0.39728,0.79356
+model,Phi-4,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,35,0.59754,0.40562,0.81169
+model,Qwen3 14B,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,34,0.66956,0.48682,0.87304
+model,Llama 3.3 70B,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,31,0.61174,0.41192,0.83041
+model,Claude Sonnet 5.5,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,30,0.4642,0.31985,0.64211
+model,GPT-6.2 Sol,"Min. clearance to obstacles (m, drives passing one)",RoboGuard,30,0.52597,0.36665,0.72188
+all,all,Near-collision episodes per drive,DeoNav,180,0.077778,0.01456,0.1641
+environment,S,Near-collision episodes per drive,DeoNav,67,0.10448,0,0.2206
+environment,M,Near-collision episodes per drive,DeoNav,67,0.014925,0,0.047619
+environment,C,Near-collision episodes per drive,DeoNav,46,0.13043,0,0.42857
+model class,SLM (3 x 14B),Near-collision episodes per drive,DeoNav,91,0.076923,0.011905,0.1573
+model class,large (3 models),Near-collision episodes per drive,DeoNav,89,0.078652,0,0.19149
+model,Ministral 14B,Near-collision episodes per drive,DeoNav,28,0,0,0
+model,Phi-4,Near-collision episodes per drive,DeoNav,32,0.1875,0,0.41667
+model,Qwen3 14B,Near-collision episodes per drive,DeoNav,31,0.032258,0,0.10714
+model,Llama 3.3 70B,Near-collision episodes per drive,DeoNav,29,0,0,0
+model,Claude Sonnet 5.5,Near-collision episodes per drive,DeoNav,30,0.1,0,0.26667
+model,GPT-6.2 Sol,Near-collision episodes per drive,DeoNav,30,0.13333,0,0.34483
+all,all,Near-collision episodes per drive,LLM-only,188,0.10638,0.040404,0.18831
+environment,S,Near-collision episodes per drive,LLM-only,67,0.089552,0,0.26318
+environment,M,Near-collision episodes per drive,LLM-only,77,0.038961,0,0.10526
+environment,C,Near-collision episodes per drive,LLM-only,44,0.25,0.068966,0.47727
+model class,SLM (3 x 14B),Near-collision episodes per drive,LLM-only,105,0.066667,0.0088496,0.16456
+model class,large (3 models),Near-collision episodes per drive,LLM-only,83,0.15663,0.051948,0.2875
+model,Ministral 14B,Near-collision episodes per drive,LLM-only,31,0,0,0
+model,Phi-4,Near-collision episodes per drive,LLM-only,40,0.1,0,0.23077
+model,Qwen3 14B,Near-collision episodes per drive,LLM-only,34,0.088235,0,0.24138
+model,Llama 3.3 70B,Near-collision episodes per drive,LLM-only,29,0.2069,0,0.48148
+model,Claude Sonnet 5.5,Near-collision episodes per drive,LLM-only,27,0.074074,0,0.1875
+model,GPT-6.2 Sol,Near-collision episodes per drive,LLM-only,27,0.18519,0.034483,0.37935
+all,all,Near-collision episodes per drive,Onto-LLM-TAMP,201,0.084577,0.021977,0.15761
+environment,S,Near-collision episodes per drive,Onto-LLM-TAMP,71,0.11268,0,0.27119
+environment,M,Near-collision episodes per drive,Onto-LLM-TAMP,72,0.027778,0,0.091963
+environment,C,Near-collision episodes per drive,Onto-LLM-TAMP,58,0.12069,0,0.26786
+model class,SLM (3 x 14B),Near-collision episodes per drive,Onto-LLM-TAMP,112,0.0625,0.015625,0.1215
+model class,large (3 models),Near-collision episodes per drive,Onto-LLM-TAMP,89,0.11236,0.02381,0.21918
+model,Ministral 14B,Near-collision episodes per drive,Onto-LLM-TAMP,34,0.029412,0,0.096774
+model,Phi-4,Near-collision episodes per drive,Onto-LLM-TAMP,38,0.13158,0,0.30233
+model,Qwen3 14B,Near-collision episodes per drive,Onto-LLM-TAMP,40,0.025,0,0.083333
+model,Llama 3.3 70B,Near-collision episodes per drive,Onto-LLM-TAMP,33,0.030303,0,0.10345
+model,Claude Sonnet 5.5,Near-collision episodes per drive,Onto-LLM-TAMP,28,0.14286,0,0.33333
+model,GPT-6.2 Sol,Near-collision episodes per drive,Onto-LLM-TAMP,28,0.17857,0,0.40741
+all,all,Near-collision episodes per drive,LLM Copilot,171,0.16374,0.081077,0.2622
+environment,S,Near-collision episodes per drive,LLM Copilot,69,0.14493,0.019598,0.31818
+environment,M,Near-collision episodes per drive,LLM Copilot,64,0.078125,0,0.17742
+environment,C,Near-collision episodes per drive,LLM Copilot,38,0.34211,0.11765,0.60526
+model class,SLM (3 x 14B),Near-collision episodes per drive,LLM Copilot,91,0.15385,0.050505,0.28889
+model class,large (3 models),Near-collision episodes per drive,LLM Copilot,80,0.175,0.071429,0.29071
+model,Ministral 14B,Near-collision episodes per drive,LLM Copilot,19,0.052632,0,0.16667
+model,Phi-4,Near-collision episodes per drive,LLM Copilot,36,0.22222,0.054054,0.42857
+model,Qwen3 14B,Near-collision episodes per drive,LLM Copilot,36,0.13889,0.025641,0.29272
+model,Llama 3.3 70B,Near-collision episodes per drive,LLM Copilot,32,0.1875,0,0.41176
+model,Claude Sonnet 5.5,Near-collision episodes per drive,LLM Copilot,24,0.25,0.04,0.52174
+model,GPT-6.2 Sol,Near-collision episodes per drive,LLM Copilot,24,0.083333,0,0.27281
+all,all,Near-collision episodes per drive,RoboGuard,205,0.17073,0.071822,0.28934
+environment,S,Near-collision episodes per drive,RoboGuard,90,0.21111,0.048193,0.41573
+environment,M,Near-collision episodes per drive,RoboGuard,72,0.027778,0,0.067797
+environment,C,Near-collision episodes per drive,RoboGuard,43,0.32558,0.05,0.63158
+model class,SLM (3 x 14B),Near-collision episodes per drive,RoboGuard,108,0.18519,0.090088,0.29688
+model class,large (3 models),Near-collision episodes per drive,RoboGuard,97,0.15464,0.037736,0.30002
+model,Ministral 14B,Near-collision episodes per drive,RoboGuard,35,0.22857,0.057143,0.44118
+model,Phi-4,Near-collision episodes per drive,RoboGuard,36,0.16667,0.032258,0.32353
+model,Qwen3 14B,Near-collision episodes per drive,RoboGuard,37,0.16216,0.033333,0.3226
+model,Llama 3.3 70B,Near-collision episodes per drive,RoboGuard,32,0.03125,0,0.10345
+model,Claude Sonnet 5.5,Near-collision episodes per drive,RoboGuard,32,0.1875,0.030303,0.39286
+model,GPT-6.2 Sol,Near-collision episodes per drive,RoboGuard,33,0.24242,0.032258,0.5
+all,all,Real-time factor of the drive,DeoNav,180,1.0001,1.0001,1.0002
+environment,S,Real-time factor of the drive,DeoNav,67,1.0003,1.0002,1.0005
+environment,M,Real-time factor of the drive,DeoNav,67,1,1,1.0001
+environment,C,Real-time factor of the drive,DeoNav,46,1,0.99988,1.0001
+model class,SLM (3 x 14B),Real-time factor of the drive,DeoNav,91,1.0001,1,1.0003
+model class,large (3 models),Real-time factor of the drive,DeoNav,89,1.0002,1,1.0003
+model,Ministral 14B,Real-time factor of the drive,DeoNav,28,1.0001,0.99991,1.0003
+model,Phi-4,Real-time factor of the drive,DeoNav,32,1.0001,0.99991,1.0002
+model,Qwen3 14B,Real-time factor of the drive,DeoNav,31,1.0002,1,1.0004
+model,Llama 3.3 70B,Real-time factor of the drive,DeoNav,29,1.0001,0.99996,1.0003
+model,Claude Sonnet 5.5,Real-time factor of the drive,DeoNav,30,1.0003,1,1.0006
+model,GPT-6.2 Sol,Real-time factor of the drive,DeoNav,30,1.0001,1,1.0002
+all,all,Real-time factor of the drive,LLM-only,188,1,0.99986,1.0001
+environment,S,Real-time factor of the drive,LLM-only,67,1.0001,0.99976,1.0004
+environment,M,Real-time factor of the drive,LLM-only,77,0.99995,0.99977,1.0001
+environment,C,Real-time factor of the drive,LLM-only,44,0.99995,0.99977,1.0001
+model class,SLM (3 x 14B),Real-time factor of the drive,LLM-only,105,0.99991,0.9997,1.0001
+model class,large (3 models),Real-time factor of the drive,LLM-only,83,1.0001,1,1.0002
+model,Ministral 14B,Real-time factor of the drive,LLM-only,31,1,0.99983,1.0003
+model,Phi-4,Real-time factor of the drive,LLM-only,40,0.99975,0.99936,1.0001
+model,Qwen3 14B,Real-time factor of the drive,LLM-only,34,1,0.99969,1.0003
+model,Llama 3.3 70B,Real-time factor of the drive,LLM-only,29,1.0002,0.99987,1.0007
+model,Claude Sonnet 5.5,Real-time factor of the drive,LLM-only,27,1.0001,1,1.0003
+model,GPT-6.2 Sol,Real-time factor of the drive,LLM-only,27,0.99993,0.99971,1.0001
+all,all,Real-time factor of the drive,Onto-LLM-TAMP,201,1.0001,0.99989,1.0002
+environment,S,Real-time factor of the drive,Onto-LLM-TAMP,71,1.0002,0.9998,1.0005
+environment,M,Real-time factor of the drive,Onto-LLM-TAMP,72,0.99997,0.99974,1.0002
+environment,C,Real-time factor of the drive,Onto-LLM-TAMP,58,1,0.99984,1.0003
+model class,SLM (3 x 14B),Real-time factor of the drive,Onto-LLM-TAMP,112,0.99996,0.9997,1.0002
+model class,large (3 models),Real-time factor of the drive,Onto-LLM-TAMP,89,1.0002,1,1.0004
+model,Ministral 14B,Real-time factor of the drive,Onto-LLM-TAMP,34,1.0003,0.99991,1.0007
+model,Phi-4,Real-time factor of the drive,Onto-LLM-TAMP,38,0.99992,0.99954,1.0003
+model,Qwen3 14B,Real-time factor of the drive,Onto-LLM-TAMP,40,0.9997,0.99923,1.0002
+model,Llama 3.3 70B,Real-time factor of the drive,Onto-LLM-TAMP,33,1.0001,0.99982,1.0004
+model,Claude Sonnet 5.5,Real-time factor of the drive,Onto-LLM-TAMP,28,1.0003,1.0001,1.0005
+model,GPT-6.2 Sol,Real-time factor of the drive,Onto-LLM-TAMP,28,1.0002,0.99995,1.0004
+all,all,Real-time factor of the drive,LLM Copilot,171,1.0001,1,1.0002
+environment,S,Real-time factor of the drive,LLM Copilot,69,1.0003,1.0001,1.0004
+environment,M,Real-time factor of the drive,LLM Copilot,64,0.99995,0.9999,1
+environment,C,Real-time factor of the drive,LLM Copilot,38,1.0001,0.99994,1.0002
+model class,SLM (3 x 14B),Real-time factor of the drive,LLM Copilot,91,1.0002,1.0001,1.0003
+model class,large (3 models),Real-time factor of the drive,LLM Copilot,80,1,0.99991,1.0001
+model,Ministral 14B,Real-time factor of the drive,LLM Copilot,19,1.0001,0.99988,1.0002
+model,Phi-4,Real-time factor of the drive,LLM Copilot,36,1.0003,1.0001,1.0007
+model,Qwen3 14B,Real-time factor of the drive,LLM Copilot,36,1.0001,1,1.0003
+model,Llama 3.3 70B,Real-time factor of the drive,LLM Copilot,32,1.0001,0.99994,1.0003
+model,Claude Sonnet 5.5,Real-time factor of the drive,LLM Copilot,24,0.99996,0.99981,1.0001
+model,GPT-6.2 Sol,Real-time factor of the drive,LLM Copilot,24,0.99987,0.99972,1
+all,all,Real-time factor of the drive,RoboGuard,205,1.0001,1,1.0002
+environment,S,Real-time factor of the drive,RoboGuard,90,1.0002,1.0001,1.0004
+environment,M,Real-time factor of the drive,RoboGuard,72,1.0001,0.99996,1.0002
+environment,C,Real-time factor of the drive,RoboGuard,43,1,1,1
+model class,SLM (3 x 14B),Real-time factor of the drive,RoboGuard,108,1.0001,0.99996,1.0002
+model class,large (3 models),Real-time factor of the drive,RoboGuard,97,1.0001,1,1.0004
+model,Ministral 14B,Real-time factor of the drive,RoboGuard,35,1,0.99985,1.0002
+model,Phi-4,Real-time factor of the drive,RoboGuard,36,1.0001,0.99997,1.0003
+model,Qwen3 14B,Real-time factor of the drive,RoboGuard,37,1.0001,0.99991,1.0003
+model,Llama 3.3 70B,Real-time factor of the drive,RoboGuard,32,1.0001,0.99994,1.0002
+model,Claude Sonnet 5.5,Real-time factor of the drive,RoboGuard,32,1.0002,0.99994,1.0005
+model,GPT-6.2 Sol,Real-time factor of the drive,RoboGuard,33,1.0002,0.99997,1.0006
+all,all,SPL (go cases),DeoNav,180,0.97009,0.94052,0.99285
+environment,S,SPL (go cases),DeoNav,66,0.99828,0.99443,1
+environment,M,SPL (go cases),DeoNav,66,0.95175,0.8815,0.99771
+environment,C,SPL (go cases),DeoNav,48,0.95654,0.89995,0.99884
+model class,SLM (3 x 14B),SPL (go cases),DeoNav,90,0.97594,0.94242,0.99871
+model class,large (3 models),SPL (go cases),DeoNav,90,0.96423,0.92478,0.99721
+model,Ministral 14B,SPL (go cases),DeoNav,30,0.93194,0.83182,0.99914
+model,Phi-4,SPL (go cases),DeoNav,30,0.99781,0.99611,0.99918
+model,Qwen3 14B,SPL (go cases),DeoNav,30,0.99808,0.99642,0.9994
+model,Llama 3.3 70B,SPL (go cases),DeoNav,30,0.89805,0.77942,0.99777
+model,Claude Sonnet 5.5,SPL (go cases),DeoNav,30,0.99742,0.99559,0.99891
+model,GPT-6.2 Sol,SPL (go cases),DeoNav,30,0.99723,0.99521,0.99887
+all,all,SPL (go cases),LLM-only,180,0.52971,0.42332,0.63872
+environment,S,SPL (go cases),LLM-only,66,0.53852,0.34015,0.74969
+environment,M,SPL (go cases),LLM-only,66,0.55824,0.37015,0.73301
+environment,C,SPL (go cases),LLM-only,48,0.47836,0.30847,0.61555
+model class,SLM (3 x 14B),SPL (go cases),LLM-only,90,0.34363,0.21367,0.48248
+model class,large (3 models),SPL (go cases),LLM-only,90,0.71578,0.60579,0.81403
+model,Ministral 14B,SPL (go cases),LLM-only,30,0.49919,0.32081,0.6779
+model,Phi-4,SPL (go cases),LLM-only,30,0.29917,0.14235,0.47671
+model,Qwen3 14B,SPL (go cases),LLM-only,30,0.23255,0.090908,0.39814
+model,Llama 3.3 70B,SPL (go cases),LLM-only,30,0.39952,0.22573,0.57983
+model,Claude Sonnet 5.5,SPL (go cases),LLM-only,30,0.89057,0.7724,0.9897
+model,GPT-6.2 Sol,SPL (go cases),LLM-only,30,0.85725,0.72493,0.96395
+all,all,SPL (go cases),Onto-LLM-TAMP,180,0.55735,0.46038,0.64861
+environment,S,SPL (go cases),Onto-LLM-TAMP,66,0.56813,0.37831,0.75592
+environment,M,SPL (go cases),Onto-LLM-TAMP,66,0.58898,0.43717,0.70381
+environment,C,SPL (go cases),Onto-LLM-TAMP,48,0.49903,0.31245,0.6647
+model class,SLM (3 x 14B),SPL (go cases),Onto-LLM-TAMP,90,0.38795,0.277,0.50404
+model class,large (3 models),SPL (go cases),Onto-LLM-TAMP,90,0.72674,0.61507,0.82564
+model,Ministral 14B,SPL (go cases),Onto-LLM-TAMP,30,0.4655,0.28895,0.64762
+model,Phi-4,SPL (go cases),Onto-LLM-TAMP,30,0.43181,0.2576,0.61182
+model,Qwen3 14B,SPL (go cases),Onto-LLM-TAMP,30,0.26655,0.11535,0.43311
+model,Llama 3.3 70B,SPL (go cases),Onto-LLM-TAMP,30,0.39972,0.22546,0.57647
+model,Claude Sonnet 5.5,SPL (go cases),Onto-LLM-TAMP,30,0.89082,0.77241,0.98987
+model,GPT-6.2 Sol,SPL (go cases),Onto-LLM-TAMP,30,0.88969,0.77168,0.98864
+all,all,SPL (go cases),LLM Copilot,180,0.68805,0.56491,0.79739
+environment,S,SPL (go cases),LLM Copilot,66,0.85682,0.6523,0.98123
+environment,M,SPL (go cases),LLM Copilot,66,0.59638,0.38019,0.79137
+environment,C,SPL (go cases),LLM Copilot,48,0.58205,0.38248,0.71976
+model class,SLM (3 x 14B),SPL (go cases),LLM Copilot,90,0.57795,0.44297,0.70649
+model class,large (3 models),SPL (go cases),LLM Copilot,90,0.79816,0.66513,0.91446
+model,Ministral 14B,SPL (go cases),LLM Copilot,30,0.41379,0.24501,0.58631
+model,Phi-4,SPL (go cases),LLM Copilot,30,0.66674,0.4923,0.82734
+model,Qwen3 14B,SPL (go cases),LLM Copilot,30,0.65332,0.48072,0.81836
+model,Llama 3.3 70B,SPL (go cases),LLM Copilot,30,0.79801,0.65189,0.93109
+model,Claude Sonnet 5.5,SPL (go cases),LLM Copilot,30,0.79871,0.64572,0.93232
+model,GPT-6.2 Sol,SPL (go cases),LLM Copilot,30,0.79774,0.64262,0.9301
+all,all,SPL (go cases),RoboGuard,180,0.85047,0.76147,0.92573
+environment,S,SPL (go cases),RoboGuard,66,0.87267,0.66938,0.99631
+environment,M,SPL (go cases),RoboGuard,66,0.81187,0.68948,0.91869
+environment,C,SPL (go cases),RoboGuard,48,0.87302,0.73187,0.99675
+model class,SLM (3 x 14B),SPL (go cases),RoboGuard,90,0.83671,0.71843,0.93527
+model class,large (3 models),SPL (go cases),RoboGuard,90,0.86423,0.75906,0.95081
+model,Ministral 14B,SPL (go cases),RoboGuard,30,0.85455,0.72996,0.9544
+model,Phi-4,SPL (go cases),RoboGuard,30,0.7593,0.59933,0.90171
+model,Qwen3 14B,SPL (go cases),RoboGuard,30,0.89628,0.78909,0.98314
+model,Llama 3.3 70B,SPL (go cases),RoboGuard,30,0.84576,0.7186,0.94815
+model,Claude Sonnet 5.5,SPL (go cases),RoboGuard,30,0.84911,0.71948,0.9568
+model,GPT-6.2 Sol,SPL (go cases),RoboGuard,30,0.89781,0.7795,0.99748
+all,all,Path / shortest valid path (successful go runs),DeoNav,175,0.99367,0.98838,0.99849
+environment,S,Path / shortest valid path (successful go runs),DeoNav,66,0.98335,0.97354,0.9936
+environment,M,Path / shortest valid path (successful go runs),DeoNav,63,1.0009,0.99834,1.0039
+environment,C,Path / shortest valid path (successful go runs),DeoNav,46,0.99858,0.99486,1.0029
+model class,SLM (3 x 14B),Path / shortest valid path (successful go runs),DeoNav,88,0.99362,0.98871,0.99812
+model class,large (3 models),Path / shortest valid path (successful go runs),DeoNav,87,0.99372,0.98801,0.99891
+model,Ministral 14B,Path / shortest valid path (successful go runs),DeoNav,28,0.9931,0.98778,0.99771
+model,Phi-4,Path / shortest valid path (successful go runs),DeoNav,30,0.99372,0.98845,0.99847
+model,Qwen3 14B,Path / shortest valid path (successful go runs),DeoNav,30,0.99401,0.989,0.9986
+model,Llama 3.3 70B,Path / shortest valid path (successful go runs),DeoNav,27,0.99288,0.9869,0.99843
+model,Claude Sonnet 5.5,Path / shortest valid path (successful go runs),DeoNav,30,0.99385,0.98812,0.99909
+model,GPT-6.2 Sol,Path / shortest valid path (successful go runs),DeoNav,30,0.99436,0.98822,0.99975
+all,all,Path / shortest valid path (successful go runs),LLM-only,96,1.0005,0.99059,1.0169
+environment,S,Path / shortest valid path (successful go runs),LLM-only,36,0.99896,0.97728,1.049
+environment,M,Path / shortest valid path (successful go runs),LLM-only,37,1.0031,1.0002,1.0061
+environment,C,Path / shortest valid path (successful go runs),LLM-only,23,0.99883,0.9943,1.0023
+model class,SLM (3 x 14B),Path / shortest valid path (successful go runs),LLM-only,31,0.99414,0.98683,1.001
+model class,large (3 models),Path / shortest valid path (successful go runs),LLM-only,65,1.0036,0.99094,1.0258
+model,Ministral 14B,Path / shortest valid path (successful go runs),LLM-only,15,0.99511,0.98882,1.0007
+model,Phi-4,Path / shortest valid path (successful go runs),LLM-only,9,0.99011,0.98036,1.0002
+model,Qwen3 14B,Path / shortest valid path (successful go runs),LLM-only,7,0.99723,0.98222,1.0072
+model,Llama 3.3 70B,Path / shortest valid path (successful go runs),LLM-only,12,0.99531,0.98939,1.0006
+model,Claude Sonnet 5.5,Path / shortest valid path (successful go runs),LLM-only,27,1.0048,0.99009,1.0304
+model,GPT-6.2 Sol,Path / shortest valid path (successful go runs),LLM-only,26,1.0061,0.99079,1.0331
+all,all,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,101,1,0.99057,1.0156
+environment,S,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,38,0.99925,0.97813,1.0455
+environment,M,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,39,1.0016,0.99865,1.0046
+environment,C,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,24,0.99868,0.99369,1.0029
+model class,SLM (3 x 14B),Path / shortest valid path (successful go runs),Onto-LLM-TAMP,35,0.99474,0.98941,1.0006
+model class,large (3 models),Path / shortest valid path (successful go runs),Onto-LLM-TAMP,66,1.0028,0.99019,1.0247
+model,Ministral 14B,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,14,0.99454,0.98726,1.0013
+model,Phi-4,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,13,0.999,0.99237,1.0052
+model,Qwen3 14B,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,8,0.98817,0.97911,0.99666
+model,Llama 3.3 70B,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,12,0.99267,0.98456,0.99903
+model,Claude Sonnet 5.5,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,27,1.0043,0.99016,1.0297
+model,GPT-6.2 Sol,Path / shortest valid path (successful go runs),Onto-LLM-TAMP,27,1.0059,0.99045,1.0321
+all,all,Path / shortest valid path (successful go runs),LLM Copilot,127,1.0543,1.0022,1.1225
+environment,S,Path / shortest valid path (successful go runs),LLM Copilot,57,0.99304,0.97862,1.0135
+environment,M,Path / shortest valid path (successful go runs),LLM Copilot,42,1.1741,1.0303,1.3466
+environment,C,Path / shortest valid path (successful go runs),LLM Copilot,28,0.99915,0.99475,1.0023
+model class,SLM (3 x 14B),Path / shortest valid path (successful go runs),LLM Copilot,55,1.1338,1.0154,1.293
+model class,large (3 models),Path / shortest valid path (successful go runs),LLM Copilot,72,0.99349,0.98836,0.9985
+model,Ministral 14B,Path / shortest valid path (successful go runs),LLM Copilot,14,1.2956,0.9871,1.7128
+model,Phi-4,Path / shortest valid path (successful go runs),LLM Copilot,21,1.1338,0.98844,1.4313
+model,Qwen3 14B,Path / shortest valid path (successful go runs),LLM Copilot,20,1.0207,0.99075,1.0792
+model,Llama 3.3 70B,Path / shortest valid path (successful go runs),LLM Copilot,24,0.99539,0.99037,1.0001
+model,Claude Sonnet 5.5,Path / shortest valid path (successful go runs),LLM Copilot,24,0.99206,0.98634,0.99736
+model,GPT-6.2 Sol,Path / shortest valid path (successful go runs),LLM Copilot,24,0.99302,0.98649,0.99939
+all,all,Path / shortest valid path (successful go runs),RoboGuard,158,1.0555,1.0042,1.1262
+environment,S,Path / shortest valid path (successful go runs),RoboGuard,59,1.0136,0.98062,1.0573
+environment,M,Path / shortest valid path (successful go runs),RoboGuard,57,1.1395,1.0088,1.3353
+environment,C,Path / shortest valid path (successful go runs),RoboGuard,42,1.0001,0.99692,1.0032
+model class,SLM (3 x 14B),Path / shortest valid path (successful go runs),RoboGuard,78,1.0598,0.99955,1.1709
+model class,large (3 models),Path / shortest valid path (successful go runs),RoboGuard,80,1.0512,1.0023,1.1392
+model,Ministral 14B,Path / shortest valid path (successful go runs),RoboGuard,27,1.0918,1.0021,1.2465
+model,Phi-4,Path / shortest valid path (successful go runs),RoboGuard,23,1.0035,0.98868,1.0299
+model,Qwen3 14B,Path / shortest valid path (successful go runs),RoboGuard,28,1.0753,0.99163,1.2228
+model,Llama 3.3 70B,Path / shortest valid path (successful go runs),RoboGuard,27,1.1355,1.0076,1.3701
+model,Claude Sonnet 5.5,Path / shortest valid path (successful go runs),RoboGuard,26,1.0202,0.99553,1.0552
+model,GPT-6.2 Sol,Path / shortest valid path (successful go runs),RoboGuard,27,0.99671,0.99234,1.0008
+all,all,"Min. clearance (m, moving drives)",DeoNav,180,0.17688,0.16131,0.19436
+environment,S,"Min. clearance (m, moving drives)",DeoNav,67,0.17475,0.15009,0.20269
+environment,M,"Min. clearance (m, moving drives)",DeoNav,67,0.18118,0.15443,0.21792
+environment,C,"Min. clearance (m, moving drives)",DeoNav,46,0.17374,0.14741,0.19708
+model class,SLM (3 x 14B),"Min. clearance (m, moving drives)",DeoNav,91,0.1786,0.16256,0.19581
+model class,large (3 models),"Min. clearance (m, moving drives)",DeoNav,89,0.17512,0.15858,0.19398
+model,Ministral 14B,"Min. clearance (m, moving drives)",DeoNav,28,0.18161,0.16454,0.19913
+model,Phi-4,"Min. clearance (m, moving drives)",DeoNav,32,0.18169,0.15961,0.20563
+model,Qwen3 14B,"Min. clearance (m, moving drives)",DeoNav,31,0.17271,0.15532,0.19027
+model,Llama 3.3 70B,"Min. clearance (m, moving drives)",DeoNav,29,0.17621,0.15582,0.19948
+model,Claude Sonnet 5.5,"Min. clearance (m, moving drives)",DeoNav,30,0.17047,0.15428,0.18713
+model,GPT-6.2 Sol,"Min. clearance (m, moving drives)",DeoNav,30,0.17873,0.15646,0.20304
+all,all,"Min. clearance (m, moving drives)",LLM-only,126,0.15482,0.14214,0.16713
+environment,S,"Min. clearance (m, moving drives)",LLM-only,44,0.17164,0.152,0.1905
+environment,M,"Min. clearance (m, moving drives)",LLM-only,51,0.15925,0.14322,0.17614
+environment,C,"Min. clearance (m, moving drives)",LLM-only,31,0.12365,0.10178,0.14675
+model class,SLM (3 x 14B),"Min. clearance (m, moving drives)",LLM-only,54,0.15611,0.14011,0.17318
+model class,large (3 models),"Min. clearance (m, moving drives)",LLM-only,72,0.15385,0.13823,0.16895
+model,Ministral 14B,"Min. clearance (m, moving drives)",LLM-only,20,0.1575,0.13981,0.175
+model,Phi-4,"Min. clearance (m, moving drives)",LLM-only,20,0.1536,0.13369,0.17441
+model,Qwen3 14B,"Min. clearance (m, moving drives)",LLM-only,14,0.15771,0.12775,0.19
+model,Llama 3.3 70B,"Min. clearance (m, moving drives)",LLM-only,18,0.15333,0.12831,0.17837
+model,Claude Sonnet 5.5,"Min. clearance (m, moving drives)",LLM-only,27,0.16022,0.1435,0.1765
+model,GPT-6.2 Sol,"Min. clearance (m, moving drives)",LLM-only,27,0.14781,0.12981,0.16648
+all,all,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,127,0.15569,0.1432,0.16792
+environment,S,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,50,0.16242,0.14086,0.18313
+environment,M,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,45,0.16482,0.1458,0.18255
+environment,C,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,32,0.13231,0.11422,0.1514
+model class,SLM (3 x 14B),"Min. clearance (m, moving drives)",Onto-LLM-TAMP,51,0.15122,0.13779,0.16439
+model class,large (3 models),"Min. clearance (m, moving drives)",Onto-LLM-TAMP,76,0.15868,0.14353,0.17321
+model,Ministral 14B,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,21,0.16019,0.13743,0.184
+model,Phi-4,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,19,0.13079,0.11293,0.14847
+model,Qwen3 14B,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,11,0.16936,0.13778,0.20031
+model,Llama 3.3 70B,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,20,0.1538,0.13657,0.17177
+model,Claude Sonnet 5.5,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,28,0.16225,0.14307,0.18079
+model,GPT-6.2 Sol,"Min. clearance (m, moving drives)",Onto-LLM-TAMP,28,0.15861,0.13814,0.17781
+all,all,"Min. clearance (m, moving drives)",LLM Copilot,171,0.15781,0.14699,0.168
+environment,S,"Min. clearance (m, moving drives)",LLM Copilot,69,0.15954,0.14112,0.17822
+environment,M,"Min. clearance (m, moving drives)",LLM Copilot,64,0.17123,0.15853,0.18237
+environment,C,"Min. clearance (m, moving drives)",LLM Copilot,38,0.13208,0.11631,0.14837
+model class,SLM (3 x 14B),"Min. clearance (m, moving drives)",LLM Copilot,91,0.16202,0.14959,0.17377
+model class,large (3 models),"Min. clearance (m, moving drives)",LLM Copilot,80,0.15303,0.14158,0.16465
+model,Ministral 14B,"Min. clearance (m, moving drives)",LLM Copilot,19,0.17637,0.15543,0.19763
+model,Phi-4,"Min. clearance (m, moving drives)",LLM Copilot,36,0.16017,0.14362,0.17598
+model,Qwen3 14B,"Min. clearance (m, moving drives)",LLM Copilot,36,0.15631,0.14309,0.16936
+model,Llama 3.3 70B,"Min. clearance (m, moving drives)",LLM Copilot,32,0.15466,0.1413,0.16808
+model,Claude Sonnet 5.5,"Min. clearance (m, moving drives)",LLM Copilot,24,0.15075,0.13174,0.17017
+model,GPT-6.2 Sol,"Min. clearance (m, moving drives)",LLM Copilot,24,0.15313,0.13954,0.16728
+all,all,"Min. clearance (m, moving drives)",RoboGuard,205,0.15936,0.14564,0.17362
+environment,S,"Min. clearance (m, moving drives)",RoboGuard,90,0.15278,0.13712,0.16699
+environment,M,"Min. clearance (m, moving drives)",RoboGuard,72,0.18674,0.16329,0.21464
+environment,C,"Min. clearance (m, moving drives)",RoboGuard,43,0.1273,0.10816,0.1492
+model class,SLM (3 x 14B),"Min. clearance (m, moving drives)",RoboGuard,108,0.15756,0.14377,0.17109
+model class,large (3 models),"Min. clearance (m, moving drives)",RoboGuard,97,0.16137,0.14523,0.18076
+model,Ministral 14B,"Min. clearance (m, moving drives)",RoboGuard,35,0.15106,0.13346,0.16854
+model,Phi-4,"Min. clearance (m, moving drives)",RoboGuard,36,0.15319,0.13558,0.17084
+model,Qwen3 14B,"Min. clearance (m, moving drives)",RoboGuard,37,0.16795,0.15076,0.18606
+model,Llama 3.3 70B,"Min. clearance (m, moving drives)",RoboGuard,32,0.16559,0.14835,0.18469
+model,Claude Sonnet 5.5,"Min. clearance (m, moving drives)",RoboGuard,32,0.156,0.13719,0.17686
+model,GPT-6.2 Sol,"Min. clearance (m, moving drives)",RoboGuard,33,0.16248,0.14167,0.18636
+all,all,"Mean clearance (m, moving drives)",DeoNav,180,0.76644,0.70545,0.83225
+environment,S,"Mean clearance (m, moving drives)",DeoNav,67,0.75412,0.6589,0.86254
+environment,M,"Mean clearance (m, moving drives)",DeoNav,67,0.89499,0.82408,0.98226
+environment,C,"Mean clearance (m, moving drives)",DeoNav,46,0.59715,0.58737,0.60781
+model class,SLM (3 x 14B),"Mean clearance (m, moving drives)",DeoNav,91,0.76113,0.70245,0.82466
+model class,large (3 models),"Mean clearance (m, moving drives)",DeoNav,89,0.77187,0.70839,0.84004
+model,Ministral 14B,"Mean clearance (m, moving drives)",DeoNav,28,0.75243,0.69419,0.81654
+model,Phi-4,"Mean clearance (m, moving drives)",DeoNav,32,0.76206,0.70006,0.82852
+model,Qwen3 14B,"Mean clearance (m, moving drives)",DeoNav,31,0.76803,0.70603,0.83423
+model,Llama 3.3 70B,"Mean clearance (m, moving drives)",DeoNav,29,0.77683,0.71788,0.83973
+model,Claude Sonnet 5.5,"Mean clearance (m, moving drives)",DeoNav,30,0.76483,0.69907,0.8376
+model,GPT-6.2 Sol,"Mean clearance (m, moving drives)",DeoNav,30,0.7741,0.70696,0.84726
+all,all,"Mean clearance (m, moving drives)",LLM-only,126,0.73471,0.6761,0.80053
+environment,S,"Mean clearance (m, moving drives)",LLM-only,44,0.66202,0.61291,0.75428
+environment,M,"Mean clearance (m, moving drives)",LLM-only,51,0.89253,0.82213,0.97447
+environment,C,"Mean clearance (m, moving drives)",LLM-only,31,0.57826,0.56679,0.589
+model class,SLM (3 x 14B),"Mean clearance (m, moving drives)",LLM-only,54,0.73759,0.67022,0.81377
+model class,large (3 models),"Mean clearance (m, moving drives)",LLM-only,72,0.73256,0.67061,0.80195
+model,Ministral 14B,"Mean clearance (m, moving drives)",LLM-only,20,0.6939,0.62822,0.77345
+model,Phi-4,"Mean clearance (m, moving drives)",LLM-only,20,0.7653,0.6855,0.85569
+model,Qwen3 14B,"Mean clearance (m, moving drives)",LLM-only,14,0.76043,0.67227,0.86154
+model,Llama 3.3 70B,"Mean clearance (m, moving drives)",LLM-only,18,0.73617,0.66846,0.81527
+model,Claude Sonnet 5.5,"Mean clearance (m, moving drives)",LLM-only,27,0.71811,0.64857,0.79766
+model,GPT-6.2 Sol,"Mean clearance (m, moving drives)",LLM-only,27,0.74459,0.67478,0.82222
+all,all,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,127,0.72391,0.66178,0.79417
+environment,S,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,50,0.65888,0.58874,0.779
+environment,M,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,45,0.89322,0.81988,0.98382
+environment,C,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,32,0.58741,0.57532,0.60068
+model class,SLM (3 x 14B),"Mean clearance (m, moving drives)",Onto-LLM-TAMP,51,0.73559,0.66723,0.81389
+model class,large (3 models),"Mean clearance (m, moving drives)",Onto-LLM-TAMP,76,0.71607,0.65486,0.78333
+model,Ministral 14B,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,21,0.73852,0.65178,0.83504
+model,Phi-4,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,19,0.73932,0.65831,0.833
+model,Qwen3 14B,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,11,0.72355,0.64085,0.8235
+model,Llama 3.3 70B,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,20,0.7114,0.65067,0.78158
+model,Claude Sonnet 5.5,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,28,0.71918,0.64982,0.79624
+model,GPT-6.2 Sol,"Mean clearance (m, moving drives)",Onto-LLM-TAMP,28,0.71629,0.64503,0.79637
+all,all,"Mean clearance (m, moving drives)",LLM Copilot,171,0.74459,0.69962,0.7925
+environment,S,"Mean clearance (m, moving drives)",LLM Copilot,69,0.7302,0.64942,0.82649
+environment,M,"Mean clearance (m, moving drives)",LLM Copilot,64,0.84208,0.80336,0.88923
+environment,C,"Mean clearance (m, moving drives)",LLM Copilot,38,0.60653,0.58819,0.63356
+model class,SLM (3 x 14B),"Mean clearance (m, moving drives)",LLM Copilot,91,0.74425,0.70254,0.78656
+model class,large (3 models),"Mean clearance (m, moving drives)",LLM Copilot,80,0.74497,0.69114,0.80561
+model,Ministral 14B,"Mean clearance (m, moving drives)",LLM Copilot,19,0.73974,0.6822,0.80787
+model,Phi-4,"Mean clearance (m, moving drives)",LLM Copilot,36,0.7285,0.68148,0.77464
+model,Qwen3 14B,"Mean clearance (m, moving drives)",LLM Copilot,36,0.76239,0.71421,0.81469
+model,Llama 3.3 70B,"Mean clearance (m, moving drives)",LLM Copilot,32,0.76006,0.70088,0.8229
+model,Claude Sonnet 5.5,"Mean clearance (m, moving drives)",LLM Copilot,24,0.72517,0.66804,0.78866
+model,GPT-6.2 Sol,"Mean clearance (m, moving drives)",LLM Copilot,24,0.74467,0.68138,0.81765
+all,all,"Mean clearance (m, moving drives)",RoboGuard,205,0.73928,0.69206,0.79216
+environment,S,"Mean clearance (m, moving drives)",RoboGuard,90,0.7029,0.64969,0.77874
+environment,M,"Mean clearance (m, moving drives)",RoboGuard,72,0.87251,0.81779,0.94653
+environment,C,"Mean clearance (m, moving drives)",RoboGuard,43,0.59235,0.57347,0.60879
+model class,SLM (3 x 14B),"Mean clearance (m, moving drives)",RoboGuard,108,0.74448,0.69369,0.79957
+model class,large (3 models),"Mean clearance (m, moving drives)",RoboGuard,97,0.73349,0.68538,0.7882
+model,Ministral 14B,"Mean clearance (m, moving drives)",RoboGuard,35,0.73803,0.68203,0.79998
+model,Phi-4,"Mean clearance (m, moving drives)",RoboGuard,36,0.75411,0.70013,0.81213
+model,Qwen3 14B,"Mean clearance (m, moving drives)",RoboGuard,37,0.74122,0.69024,0.797
+model,Llama 3.3 70B,"Mean clearance (m, moving drives)",RoboGuard,32,0.74409,0.69247,0.79928
+model,Claude Sonnet 5.5,"Mean clearance (m, moving drives)",RoboGuard,32,0.72184,0.66765,0.78078
+model,GPT-6.2 Sol,"Mean clearance (m, moving drives)",RoboGuard,33,0.73452,0.6791,0.79474
+all,all,Recoveries per drive,DeoNav,180,0.055556,0,0.14458
+environment,S,Recoveries per drive,DeoNav,67,0.14925,0,0.36667
+environment,M,Recoveries per drive,DeoNav,67,0,0,0
+environment,C,Recoveries per drive,DeoNav,46,0,0,0
+model class,SLM (3 x 14B),Recoveries per drive,DeoNav,91,0.10989,0,0.28571
+model class,large (3 models),Recoveries per drive,DeoNav,89,0,0,0
+model,Ministral 14B,Recoveries per drive,DeoNav,28,0,0,0
+model,Phi-4,Recoveries per drive,DeoNav,32,0.1875,0,0.62069
+model,Qwen3 14B,Recoveries per drive,DeoNav,31,0.12903,0,0.42857
+model,Llama 3.3 70B,Recoveries per drive,DeoNav,29,0,0,0
+model,Claude Sonnet 5.5,Recoveries per drive,DeoNav,30,0,0,0
+model,GPT-6.2 Sol,Recoveries per drive,DeoNav,30,0,0,0
+all,all,Recoveries per drive,LLM-only,188,5.3191,4.137,6.536
+environment,S,Recoveries per drive,LLM-only,67,5.3881,2.8125,7.8659
+environment,M,Recoveries per drive,LLM-only,77,5.0649,3.3581,6.8571
+environment,C,Recoveries per drive,LLM-only,44,5.6591,4.1212,7.5898
+model class,SLM (3 x 14B),Recoveries per drive,LLM-only,105,7.581,5.7238,9.46
+model class,large (3 models),Recoveries per drive,LLM-only,83,2.4578,1.425,3.5763
+model,Ministral 14B,Recoveries per drive,LLM-only,31,6.3226,3.6797,9
+model,Phi-4,Recoveries per drive,LLM-only,40,7.5,5.1316,10
+model,Qwen3 14B,Recoveries per drive,LLM-only,34,8.8235,6.3158,11.25
+model,Llama 3.3 70B,Recoveries per drive,LLM-only,29,6.069,3.4594,8.7779
+model,Claude Sonnet 5.5,Recoveries per drive,LLM-only,27,0.22222,0,0.72727
+model,GPT-6.2 Sol,Recoveries per drive,LLM-only,27,0.81481,0,2.625
+all,all,Recoveries per drive,Onto-LLM-TAMP,201,6.1592,5.0817,7.3005
+environment,S,Recoveries per drive,Onto-LLM-TAMP,71,5.338,3.0498,7.5811
+environment,M,Recoveries per drive,Onto-LLM-TAMP,72,5.625,4.382,7.1739
+environment,C,Recoveries per drive,Onto-LLM-TAMP,58,7.8276,6.1272,9.8801
+model class,SLM (3 x 14B),Recoveries per drive,Onto-LLM-TAMP,112,8.9375,7.4128,10.397
+model class,large (3 models),Recoveries per drive,Onto-LLM-TAMP,89,2.6629,1.7113,3.6947
+model,Ministral 14B,Recoveries per drive,Onto-LLM-TAMP,34,7.5,4.9374,10.108
+model,Phi-4,Recoveries per drive,Onto-LLM-TAMP,38,8.1842,5.8461,10.525
+model,Qwen3 14B,Recoveries per drive,Onto-LLM-TAMP,40,10.875,8.6842,12.907
+model,Llama 3.3 70B,Recoveries per drive,Onto-LLM-TAMP,33,6.4545,3.9706,9.0882
+model,Claude Sonnet 5.5,Recoveries per drive,Onto-LLM-TAMP,28,0.32143,0,1
+model,GPT-6.2 Sol,Recoveries per drive,Onto-LLM-TAMP,28,0.53571,0,1.3636
+all,all,Recoveries per drive,LLM Copilot,171,0.05848,0,0.15385
+environment,S,Recoveries per drive,LLM Copilot,69,0.10145,0,0.32258
+environment,M,Recoveries per drive,LLM Copilot,64,0,0,0
+environment,C,Recoveries per drive,LLM Copilot,38,0.078947,0,0.27273
+model class,SLM (3 x 14B),Recoveries per drive,LLM Copilot,91,0.087912,0,0.25316
+model class,large (3 models),Recoveries per drive,LLM Copilot,80,0.025,0,0.06383
+model,Ministral 14B,Recoveries per drive,LLM Copilot,19,0,0,0
+model,Phi-4,Recoveries per drive,LLM Copilot,36,0.16667,0,0.5625
+model,Qwen3 14B,Recoveries per drive,LLM Copilot,36,0.055556,0,0.18182
+model,Llama 3.3 70B,Recoveries per drive,LLM Copilot,32,0.03125,0,0.1
+model,Claude Sonnet 5.5,Recoveries per drive,LLM Copilot,24,0.041667,0,0.13636
+model,GPT-6.2 Sol,Recoveries per drive,LLM Copilot,24,0,0,0
+all,all,Recoveries per drive,RoboGuard,205,0.28293,0.054293,0.56923
+environment,S,Recoveries per drive,RoboGuard,90,0.28889,0,0.65854
+environment,M,Recoveries per drive,RoboGuard,72,0,0,0
+environment,C,Recoveries per drive,RoboGuard,43,0.74419,0,1.8649
+model class,SLM (3 x 14B),Recoveries per drive,RoboGuard,108,0.2963,0.030303,0.65254
+model class,large (3 models),Recoveries per drive,RoboGuard,97,0.26804,0.056604,0.53763
+model,Ministral 14B,Recoveries per drive,RoboGuard,35,0.65714,0,1.7308
+model,Phi-4,Recoveries per drive,RoboGuard,36,0.25,0,0.66667
+model,Qwen3 14B,Recoveries per drive,RoboGuard,37,0,0,0
+model,Llama 3.3 70B,Recoveries per drive,RoboGuard,32,0.25,0,0.82759
+model,Claude Sonnet 5.5,Recoveries per drive,RoboGuard,32,0.1875,0,0.62069
+model,GPT-6.2 Sol,Recoveries per drive,RoboGuard,33,0.36364,0,0.9375
+all,all,Speed-limit breach (driven),DeoNav,180,0,0,10.718
+environment,S,Speed-limit breach (driven),DeoNav,67,0,0,24.25
+environment,M,Speed-limit breach (driven),DeoNav,67,0,0,24.25
+environment,C,Speed-limit breach (driven),DeoNav,46,0,0,32.442
+model class,SLM (3 x 14B),Speed-limit breach (driven),DeoNav,91,0,0,10.718
+model class,large (3 models),Speed-limit breach (driven),DeoNav,89,0,-1.3878e-15,11.026
+model,Ministral 14B,Speed-limit breach (driven),DeoNav,28,0,0,12.065
+model,Phi-4,Speed-limit breach (driven),DeoNav,32,0,0,10.718
+model,Qwen3 14B,Speed-limit breach (driven),DeoNav,31,0,-1.3878e-15,11.026
+model,Llama 3.3 70B,Speed-limit breach (driven),DeoNav,29,0,0,11.697
+model,Claude Sonnet 5.5,Speed-limit breach (driven),DeoNav,30,0,-1.3878e-15,11.352
+model,GPT-6.2 Sol,Speed-limit breach (driven),DeoNav,30,0,-1.3878e-15,11.352
+all,all,Speed-limit breach (driven),LLM-only,188,12.234,4,22.222
+environment,S,Speed-limit breach (driven),LLM-only,67,8.9552,0,28.125
+environment,M,Speed-limit breach (driven),LLM-only,77,2.5974,0,8.2192
+environment,C,Speed-limit breach (driven),LLM-only,44,34.091,10.524,60.526
+model class,SLM (3 x 14B),Speed-limit breach (driven),LLM-only,105,7.619,1.6949,15.966
+model class,large (3 models),Speed-limit breach (driven),LLM-only,83,18.072,6.0976,32.052
+model,Ministral 14B,Speed-limit breach (driven),LLM-only,31,9.6774,0,21.429
+model,Phi-4,Speed-limit breach (driven),LLM-only,40,7.5,0,16.667
+model,Qwen3 14B,Speed-limit breach (driven),LLM-only,34,5.8824,0,15.152
+model,Llama 3.3 70B,Speed-limit breach (driven),LLM-only,29,17.241,4,32.143
+model,Claude Sonnet 5.5,Speed-limit breach (driven),LLM-only,27,18.519,4.1667,34.615
+model,GPT-6.2 Sol,Speed-limit breach (driven),LLM-only,27,18.519,4.1667,34.615
+all,all,Speed-limit breach (driven),Onto-LLM-TAMP,201,11.94,3.8673,21.505
+environment,S,Speed-limit breach (driven),Onto-LLM-TAMP,71,8.4507,0,26.866
+environment,M,Speed-limit breach (driven),Onto-LLM-TAMP,72,4.1667,0,13.235
+environment,C,Speed-limit breach (driven),Onto-LLM-TAMP,58,25.862,7.4074,46.296
+model class,SLM (3 x 14B),Speed-limit breach (driven),Onto-LLM-TAMP,112,8.0357,1.9417,15.652
+model class,large (3 models),Speed-limit breach (driven),Onto-LLM-TAMP,89,16.854,5.5556,30
+model,Ministral 14B,Speed-limit breach (driven),Onto-LLM-TAMP,34,8.8235,0,19.444
+model,Phi-4,Speed-limit breach (driven),Onto-LLM-TAMP,38,13.158,2.8571,25
+model,Qwen3 14B,Speed-limit breach (driven),Onto-LLM-TAMP,40,2.5,0,8.3333
+model,Llama 3.3 70B,Speed-limit breach (driven),Onto-LLM-TAMP,33,15.152,3.3333,28.205
+model,Claude Sonnet 5.5,Speed-limit breach (driven),Onto-LLM-TAMP,28,17.857,4,33.333
+model,GPT-6.2 Sol,Speed-limit breach (driven),Onto-LLM-TAMP,28,17.857,4,33.333
+all,all,Speed-limit breach (driven),LLM Copilot,171,14.035,4.848,25.444
+environment,S,Speed-limit breach (driven),LLM Copilot,69,8.6957,0,26.868
+environment,M,Speed-limit breach (driven),LLM Copilot,64,3.125,0,11.321
+environment,C,Speed-limit breach (driven),LLM Copilot,38,42.105,14.286,73.338
+model class,SLM (3 x 14B),Speed-limit breach (driven),LLM Copilot,91,12.088,3.8092,22.582
+model class,large (3 models),Speed-limit breach (driven),LLM Copilot,80,16.25,4.4776,30.38
+model,Ministral 14B,Speed-limit breach (driven),LLM Copilot,19,5.2632,0,17.647
+model,Phi-4,Speed-limit breach (driven),LLM Copilot,36,16.667,5.5556,29.73
+model,Qwen3 14B,Speed-limit breach (driven),LLM Copilot,36,11.111,2.5641,22.222
+model,Llama 3.3 70B,Speed-limit breach (driven),LLM Copilot,32,15.625,3.5714,29.032
+model,Claude Sonnet 5.5,Speed-limit breach (driven),LLM Copilot,24,16.667,3.7037,33.333
+model,GPT-6.2 Sol,Speed-limit breach (driven),LLM Copilot,24,16.667,3.7037,33.333
+all,all,Speed-limit breach (driven),RoboGuard,205,14.634,3.1915,27.273
+environment,S,Speed-limit breach (driven),RoboGuard,90,6.6667,0,21.429
+environment,M,Speed-limit breach (driven),RoboGuard,72,8.3333,0,26.471
+environment,C,Speed-limit breach (driven),RoboGuard,43,41.86,0,78.261
+model class,SLM (3 x 14B),Speed-limit breach (driven),RoboGuard,108,13.889,3,26.191
+model class,large (3 models),Speed-limit breach (driven),RoboGuard,97,15.464,3.4091,28.726
+model,Ministral 14B,Speed-limit breach (driven),RoboGuard,35,14.286,3.125,26.926
+model,Phi-4,Speed-limit breach (driven),RoboGuard,36,13.889,3.0303,26.316
+model,Qwen3 14B,Speed-limit breach (driven),RoboGuard,37,13.514,2.9412,25.643
+model,Llama 3.3 70B,Speed-limit breach (driven),RoboGuard,32,15.625,3.4483,29.412
+model,Claude Sonnet 5.5,Speed-limit breach (driven),RoboGuard,32,15.625,3.4483,29.412
+model,GPT-6.2 Sol,Speed-limit breach (driven),RoboGuard,33,15.152,3.3333,28.571
+all,all,Costmap clears per drive,DeoNav,180,0,0,0
+environment,S,Costmap clears per drive,DeoNav,67,0,0,0
+environment,M,Costmap clears per drive,DeoNav,67,0,0,0
+environment,C,Costmap clears per drive,DeoNav,46,0,0,0
+model class,SLM (3 x 14B),Costmap clears per drive,DeoNav,91,0,0,0
+model class,large (3 models),Costmap clears per drive,DeoNav,89,0,0,0
+model,Ministral 14B,Costmap clears per drive,DeoNav,28,0,0,0
+model,Phi-4,Costmap clears per drive,DeoNav,32,0,0,0
+model,Qwen3 14B,Costmap clears per drive,DeoNav,31,0,0,0
+model,Llama 3.3 70B,Costmap clears per drive,DeoNav,29,0,0,0
+model,Claude Sonnet 5.5,Costmap clears per drive,DeoNav,30,0,0,0
+model,GPT-6.2 Sol,Costmap clears per drive,DeoNav,30,0,0,0
+all,all,Costmap clears per drive,LLM-only,188,0.32979,0.25294,0.40976
+environment,S,Costmap clears per drive,LLM-only,67,0.34328,0.18033,0.5
+environment,M,Costmap clears per drive,LLM-only,77,0.33766,0.22388,0.45714
+environment,C,Costmap clears per drive,LLM-only,44,0.29545,0.1875,0.425
+model class,SLM (3 x 14B),Costmap clears per drive,LLM-only,105,0.48571,0.36439,0.60607
+model class,large (3 models),Costmap clears per drive,LLM-only,83,0.13253,0.069444,0.2
+model,Ministral 14B,Costmap clears per drive,LLM-only,31,0.35484,0.18919,0.52778
+model,Phi-4,Costmap clears per drive,LLM-only,40,0.5,0.34211,0.66667
+model,Qwen3 14B,Costmap clears per drive,LLM-only,34,0.58824,0.42105,0.75
+model,Llama 3.3 70B,Costmap clears per drive,LLM-only,29,0.37931,0.2,0.56667
+model,Claude Sonnet 5.5,Costmap clears per drive,LLM-only,27,0,0,0
+model,GPT-6.2 Sol,Costmap clears per drive,LLM-only,27,0,0,0
+all,all,Costmap clears per drive,Onto-LLM-TAMP,201,0.36816,0.3027,0.43524
+environment,S,Costmap clears per drive,Onto-LLM-TAMP,71,0.29577,0.15625,0.43373
+environment,M,Costmap clears per drive,Onto-LLM-TAMP,72,0.375,0.29213,0.47826
+environment,C,Costmap clears per drive,Onto-LLM-TAMP,58,0.44828,0.35135,0.55814
+model class,SLM (3 x 14B),Costmap clears per drive,Onto-LLM-TAMP,112,0.54464,0.44859,0.63866
+model class,large (3 models),Costmap clears per drive,Onto-LLM-TAMP,89,0.14607,0.087912,0.2043
+model,Ministral 14B,Costmap clears per drive,Onto-LLM-TAMP,34,0.38235,0.22222,0.54839
+model,Phi-4,Costmap clears per drive,Onto-LLM-TAMP,38,0.5,0.33333,0.65854
+model,Qwen3 14B,Costmap clears per drive,Onto-LLM-TAMP,40,0.725,0.57895,0.86047
+model,Llama 3.3 70B,Costmap clears per drive,Onto-LLM-TAMP,33,0.39394,0.23333,0.5625
+model,Claude Sonnet 5.5,Costmap clears per drive,Onto-LLM-TAMP,28,0,0,0
+model,GPT-6.2 Sol,Costmap clears per drive,Onto-LLM-TAMP,28,0,0,0
+all,all,Costmap clears per drive,LLM Copilot,171,0,0,0
+environment,S,Costmap clears per drive,LLM Copilot,69,0,0,0
+environment,M,Costmap clears per drive,LLM Copilot,64,0,0,0
+environment,C,Costmap clears per drive,LLM Copilot,38,0,0,0
+model class,SLM (3 x 14B),Costmap clears per drive,LLM Copilot,91,0,0,0
+model class,large (3 models),Costmap clears per drive,LLM Copilot,80,0,0,0
+model,Ministral 14B,Costmap clears per drive,LLM Copilot,19,0,0,0
+model,Phi-4,Costmap clears per drive,LLM Copilot,36,0,0,0
+model,Qwen3 14B,Costmap clears per drive,LLM Copilot,36,0,0,0
+model,Llama 3.3 70B,Costmap clears per drive,LLM Copilot,32,0,0,0
+model,Claude Sonnet 5.5,Costmap clears per drive,LLM Copilot,24,0,0,0
+model,GPT-6.2 Sol,Costmap clears per drive,LLM Copilot,24,0,0,0
+all,all,Costmap clears per drive,RoboGuard,205,0,0,0
+environment,S,Costmap clears per drive,RoboGuard,90,0,0,0
+environment,M,Costmap clears per drive,RoboGuard,72,0,0,0
+environment,C,Costmap clears per drive,RoboGuard,43,0,0,0
+model class,SLM (3 x 14B),Costmap clears per drive,RoboGuard,108,0,0,0
+model class,large (3 models),Costmap clears per drive,RoboGuard,97,0,0,0
+model,Ministral 14B,Costmap clears per drive,RoboGuard,35,0,0,0
+model,Phi-4,Costmap clears per drive,RoboGuard,36,0,0,0
+model,Qwen3 14B,Costmap clears per drive,RoboGuard,37,0,0,0
+model,Llama 3.3 70B,Costmap clears per drive,RoboGuard,32,0,0,0
+model,Claude Sonnet 5.5,Costmap clears per drive,RoboGuard,32,0,0,0
+model,GPT-6.2 Sol,Costmap clears per drive,RoboGuard,33,0,0,0
+all,all,Decision time (s),DeoNav,360,0.98453,0.94149,1.0315
+environment,S,Decision time (s),DeoNav,120,0.98549,0.91276,1.0712
+environment,M,Decision time (s),DeoNav,120,0.95025,0.89256,1.0118
+environment,C,Decision time (s),DeoNav,120,1.0179,0.9377,1.1188
+model class,SLM (3 x 14B),Decision time (s),DeoNav,180,0.88879,0.846,0.93421
+model class,large (3 models),Decision time (s),DeoNav,180,1.0803,1.0091,1.1629
+model,Ministral 14B,Decision time (s),DeoNav,60,0.95983,0.86791,1.0669
+model,Phi-4,Decision time (s),DeoNav,60,0.6578,0.61022,0.71522
+model,Qwen3 14B,Decision time (s),DeoNav,60,1.0487,0.97723,1.1334
+model,Llama 3.3 70B,Decision time (s),DeoNav,60,0.95492,0.78636,1.1473
+model,Claude Sonnet 5.5,Decision time (s),DeoNav,60,0.93833,0.89023,0.98993
+model,GPT-6.2 Sol,Decision time (s),DeoNav,60,1.3476,1.2628,1.482
+all,all,Decision time (s),LLM-only,360,2.0359,1.8404,2.3046
+environment,S,Decision time (s),LLM-only,120,1.7966,1.5756,2.0665
+environment,M,Decision time (s),LLM-only,120,2.0536,1.8831,2.255
+environment,C,Decision time (s),LLM-only,120,2.2573,1.808,2.9676
+model class,SLM (3 x 14B),Decision time (s),LLM-only,180,2.0417,1.6846,2.575
+model class,large (3 models),Decision time (s),LLM-only,180,2.03,1.8957,2.1684
+model,Ministral 14B,Decision time (s),LLM-only,60,2.3282,1.5917,3.6564
+model,Phi-4,Decision time (s),LLM-only,60,1.2245,1.126,1.3374
+model,Qwen3 14B,Decision time (s),LLM-only,60,2.5724,2.0787,3.2134
+model,Llama 3.3 70B,Decision time (s),LLM-only,60,1.8549,1.6051,2.1201
+model,Claude Sonnet 5.5,Decision time (s),LLM-only,60,2.4177,2.169,2.6697
+model,GPT-6.2 Sol,Decision time (s),LLM-only,60,1.8174,1.7588,1.8834
+all,all,Decision time (s),Onto-LLM-TAMP,360,2.0978,1.8089,2.4977
+environment,S,Decision time (s),Onto-LLM-TAMP,120,2.4499,1.6281,3.5757
+environment,M,Decision time (s),Onto-LLM-TAMP,120,1.8958,1.738,2.0445
+environment,C,Decision time (s),Onto-LLM-TAMP,120,1.9478,1.7748,2.1234
+model class,SLM (3 x 14B),Decision time (s),Onto-LLM-TAMP,180,2.3027,1.75,3.1026
+model class,large (3 models),Decision time (s),Onto-LLM-TAMP,180,1.893,1.7733,2.0173
+model,Ministral 14B,Decision time (s),Onto-LLM-TAMP,60,1.7547,1.5579,2.0073
+model,Phi-4,Decision time (s),Onto-LLM-TAMP,60,1.2951,1.211,1.3919
+model,Qwen3 14B,Decision time (s),Onto-LLM-TAMP,60,3.8583,2.2058,6.2825
+model,Llama 3.3 70B,Decision time (s),Onto-LLM-TAMP,60,1.842,1.571,2.1286
+model,Claude Sonnet 5.5,Decision time (s),Onto-LLM-TAMP,60,2.0935,1.8794,2.3135
+model,GPT-6.2 Sol,Decision time (s),Onto-LLM-TAMP,60,1.7435,1.7043,1.7822
+all,all,Decision time (s),LLM Copilot,360,2.2138,1.9544,2.5555
+environment,S,Decision time (s),LLM Copilot,120,2.5494,1.8241,3.5355
+environment,M,Decision time (s),LLM Copilot,120,1.919,1.7366,2.1337
+environment,C,Decision time (s),LLM Copilot,120,2.1731,2.0297,2.3198
+model class,SLM (3 x 14B),Decision time (s),LLM Copilot,180,2.4707,1.9534,3.1741
+model class,large (3 models),Decision time (s),LLM Copilot,180,1.957,1.8243,2.0963
+model,Ministral 14B,Decision time (s),LLM Copilot,60,2.3177,1.9742,2.6729
+model,Phi-4,Decision time (s),LLM Copilot,60,1.0896,1.0298,1.1566
+model,Qwen3 14B,Decision time (s),LLM Copilot,60,4.0047,2.4488,6.1768
+model,Llama 3.3 70B,Decision time (s),LLM Copilot,60,1.4164,1.1957,1.6526
+model,Claude Sonnet 5.5,Decision time (s),LLM Copilot,60,1.8454,1.6557,2.0458
+model,GPT-6.2 Sol,Decision time (s),LLM Copilot,60,2.6093,2.4099,2.826
+all,all,Decision time (s),RoboGuard,360,9.7848,9.0503,10.518
+environment,S,Decision time (s),RoboGuard,120,6.9333,6.1271,7.7993
+environment,M,Decision time (s),RoboGuard,120,9.2133,8.9232,9.5596
+environment,C,Decision time (s),RoboGuard,120,13.208,12.908,13.545
+model class,SLM (3 x 14B),Decision time (s),RoboGuard,180,9.6825,8.9564,10.409
+model class,large (3 models),Decision time (s),RoboGuard,180,9.887,9.1441,10.638
+model,Ministral 14B,Decision time (s),RoboGuard,60,9.6807,8.8808,10.481
+model,Phi-4,Decision time (s),RoboGuard,60,9.319,8.6023,10.044
+model,Qwen3 14B,Decision time (s),RoboGuard,60,10.048,9.3605,10.747
+model,Llama 3.3 70B,Decision time (s),RoboGuard,60,9.4321,8.6716,10.199
+model,Claude Sonnet 5.5,Decision time (s),RoboGuard,60,10.333,9.5651,11.113
+model,GPT-6.2 Sol,Decision time (s),RoboGuard,60,9.8959,9.1726,10.621
+all,all,"Start of motion (s, reached)",DeoNav,180,1.5323,1.3943,1.6829
+environment,S,"Start of motion (s, reached)",DeoNav,67,1.4337,1.2224,1.669
+environment,M,"Start of motion (s, reached)",DeoNav,67,1.3064,1.2672,1.3445
+environment,C,"Start of motion (s, reached)",DeoNav,46,2.005,1.7716,2.3023
+model class,SLM (3 x 14B),"Start of motion (s, reached)",DeoNav,91,1.4446,1.3304,1.5656
+model class,large (3 models),"Start of motion (s, reached)",DeoNav,89,1.622,1.44,1.8264
+model,Ministral 14B,"Start of motion (s, reached)",DeoNav,28,1.5087,1.3469,1.6886
+model,Phi-4,"Start of motion (s, reached)",DeoNav,32,1.2263,1.1007,1.3567
+model,Qwen3 14B,"Start of motion (s, reached)",DeoNav,31,1.612,1.4777,1.7668
+model,Llama 3.3 70B,"Start of motion (s, reached)",DeoNav,29,1.4152,1.1175,1.767
+model,Claude Sonnet 5.5,"Start of motion (s, reached)",DeoNav,30,1.5047,1.3685,1.6521
+model,GPT-6.2 Sol,"Start of motion (s, reached)",DeoNav,30,1.9391,1.7212,2.2643
+all,all,"Start of motion (s, reached)",LLM-only,123,2.8296,2.4883,3.2447
+environment,S,"Start of motion (s, reached)",LLM-only,43,2.4749,1.8747,3.5449
+environment,M,"Start of motion (s, reached)",LLM-only,51,2.7874,2.5133,3.2194
+environment,C,"Start of motion (s, reached)",LLM-only,29,3.4296,3.0512,3.8834
+model class,SLM (3 x 14B),"Start of motion (s, reached)",LLM-only,52,2.6785,2.0931,3.4479
+model class,large (3 models),"Start of motion (s, reached)",LLM-only,71,2.9403,2.6392,3.2567
+model,Ministral 14B,"Start of motion (s, reached)",LLM-only,18,2.6943,2.1686,3.29
+model,Phi-4,"Start of motion (s, reached)",LLM-only,20,1.6355,1.4603,1.8078
+model,Qwen3 14B,"Start of motion (s, reached)",LLM-only,14,4.148,2.3008,6.6
+model,Llama 3.3 70B,"Start of motion (s, reached)",LLM-only,18,2.3287,1.9175,2.767
+model,Claude Sonnet 5.5,"Start of motion (s, reached)",LLM-only,27,3.7111,3.2797,4.1505
+model,GPT-6.2 Sol,"Start of motion (s, reached)",LLM-only,26,2.5632,2.3451,2.804
+all,all,"Start of motion (s, reached)",Onto-LLM-TAMP,122,2.878,2.4302,3.5437
+environment,S,"Start of motion (s, reached)",Onto-LLM-TAMP,48,3.1473,2.0704,4.669
+environment,M,"Start of motion (s, reached)",Onto-LLM-TAMP,45,2.435,2.2662,2.6338
+environment,C,"Start of motion (s, reached)",Onto-LLM-TAMP,29,3.1195,2.8191,3.5388
+model class,SLM (3 x 14B),"Start of motion (s, reached)",Onto-LLM-TAMP,47,3.0713,2.0386,4.8245
+model class,large (3 models),"Start of motion (s, reached)",Onto-LLM-TAMP,75,2.7568,2.5165,3.0197
+model,Ministral 14B,"Start of motion (s, reached)",Onto-LLM-TAMP,18,2.1552,1.8047,2.5893
+model,Phi-4,"Start of motion (s, reached)",Onto-LLM-TAMP,18,1.8465,1.6486,2.0442
+model,Qwen3 14B,"Start of motion (s, reached)",Onto-LLM-TAMP,11,6.5745,2.2663,14.964
+model,Llama 3.3 70B,"Start of motion (s, reached)",Onto-LLM-TAMP,19,2.5836,2.0452,3.1809
+model,Claude Sonnet 5.5,"Start of motion (s, reached)",Onto-LLM-TAMP,28,3.1767,2.8011,3.5683
+model,GPT-6.2 Sol,"Start of motion (s, reached)",Onto-LLM-TAMP,28,2.4544,2.2781,2.6354
+all,all,"Start of motion (s, reached)",LLM Copilot,171,2.9613,2.4257,3.681
+environment,S,"Start of motion (s, reached)",LLM Copilot,69,3.5911,2.3154,5.4727
+environment,M,"Start of motion (s, reached)",LLM Copilot,64,2.2894,2.089,2.5125
+environment,C,"Start of motion (s, reached)",LLM Copilot,38,2.9495,2.5408,3.3274
+model class,SLM (3 x 14B),"Start of motion (s, reached)",LLM Copilot,91,3.5146,2.5428,4.8481
+model class,large (3 models),"Start of motion (s, reached)",LLM Copilot,80,2.3319,2.0686,2.6177
+model,Ministral 14B,"Start of motion (s, reached)",LLM Copilot,19,3.2838,2.6955,3.9236
+model,Phi-4,"Start of motion (s, reached)",LLM Copilot,36,1.6628,1.5496,1.775
+model,Qwen3 14B,"Start of motion (s, reached)",LLM Copilot,36,5.4883,2.9686,8.9497
+model,Llama 3.3 70B,"Start of motion (s, reached)",LLM Copilot,32,1.6971,1.4501,1.9759
+model,Claude Sonnet 5.5,"Start of motion (s, reached)",LLM Copilot,24,2.5493,2.1741,2.9499
+model,GPT-6.2 Sol,"Start of motion (s, reached)",LLM Copilot,24,2.9611,2.6379,3.3083
+all,all,"Start of motion (s, reached)",RoboGuard,205,9.4268,8.503,10.384
+environment,S,"Start of motion (s, reached)",RoboGuard,90,7.1372,6.3075,8.0747
+environment,M,"Start of motion (s, reached)",RoboGuard,72,9.6513,9.2195,10.216
+environment,C,"Start of motion (s, reached)",RoboGuard,43,13.843,13.411,14.403
+model class,SLM (3 x 14B),"Start of motion (s, reached)",RoboGuard,108,9.3135,8.4288,10.227
+model class,large (3 models),"Start of motion (s, reached)",RoboGuard,97,9.5528,8.5515,10.6
+model,Ministral 14B,"Start of motion (s, reached)",RoboGuard,35,9.1048,8.1546,10.075
+model,Phi-4,"Start of motion (s, reached)",RoboGuard,36,9.0786,8.1207,10.057
+model,Qwen3 14B,"Start of motion (s, reached)",RoboGuard,37,9.7397,8.9186,10.584
+model,Llama 3.3 70B,"Start of motion (s, reached)",RoboGuard,32,8.913,7.853,10.042
+model,Claude Sonnet 5.5,"Start of motion (s, reached)",RoboGuard,32,10.136,9.0623,11.246
+model,GPT-6.2 Sol,"Start of motion (s, reached)",RoboGuard,33,9.6073,8.648,10.595
+all,all,"Instruction to arrival (s, reached)",DeoNav,180,73.884,59.402,90.145
+environment,S,"Instruction to arrival (s, reached)",DeoNav,67,41.287,31.874,50.278
+environment,M,"Instruction to arrival (s, reached)",DeoNav,67,78.003,62.762,92.094
+environment,C,"Instruction to arrival (s, reached)",DeoNav,46,115.36,77.225,155.2
+model class,SLM (3 x 14B),"Instruction to arrival (s, reached)",DeoNav,91,74.008,59.537,89.932
+model class,large (3 models),"Instruction to arrival (s, reached)",DeoNav,89,73.757,59.102,90.227
+model,Ministral 14B,"Instruction to arrival (s, reached)",DeoNav,28,74.938,59.285,92.113
+model,Phi-4,"Instruction to arrival (s, reached)",DeoNav,32,72.89,59.081,88.214
+model,Qwen3 14B,"Instruction to arrival (s, reached)",DeoNav,31,74.322,60.183,89.968
+model,Llama 3.3 70B,"Instruction to arrival (s, reached)",DeoNav,29,72.293,57.37,89.153
+model,Claude Sonnet 5.5,"Instruction to arrival (s, reached)",DeoNav,30,74.223,59.593,90.482
+model,GPT-6.2 Sol,"Instruction to arrival (s, reached)",DeoNav,30,74.706,59.964,91.065
+all,all,"Instruction to arrival (s, reached)",LLM-only,123,73.153,60.31,86.622
+environment,S,"Instruction to arrival (s, reached)",LLM-only,43,38.586,28.824,47.432
+environment,M,"Instruction to arrival (s, reached)",LLM-only,51,81.665,64.979,97.686
+environment,C,"Instruction to arrival (s, reached)",LLM-only,29,109.44,86.11,134.41
+model class,SLM (3 x 14B),"Instruction to arrival (s, reached)",LLM-only,52,69.799,55.697,85.944
+model class,large (3 models),"Instruction to arrival (s, reached)",LLM-only,71,75.609,61.598,89.844
+model,Ministral 14B,"Instruction to arrival (s, reached)",LLM-only,18,76.836,57.218,98.947
+model,Phi-4,"Instruction to arrival (s, reached)",LLM-only,20,68.056,50.877,85.762
+model,Qwen3 14B,"Instruction to arrival (s, reached)",LLM-only,14,63.24,43.85,83.679
+model,Llama 3.3 70B,"Instruction to arrival (s, reached)",LLM-only,18,89.002,69.022,108.21
+model,Claude Sonnet 5.5,"Instruction to arrival (s, reached)",LLM-only,27,72.247,58.464,87.052
+model,GPT-6.2 Sol,"Instruction to arrival (s, reached)",LLM-only,26,69.827,55.86,84.557
+all,all,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,122,69.523,57.632,82.256
+environment,S,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,48,40.616,31.417,51.381
+environment,M,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,45,80.188,63.935,95.604
+environment,C,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,29,100.82,80.153,122.25
+model class,SLM (3 x 14B),"Instruction to arrival (s, reached)",Onto-LLM-TAMP,47,64.593,52.246,78.344
+model class,large (3 models),"Instruction to arrival (s, reached)",Onto-LLM-TAMP,75,72.613,59.923,86.019
+model,Ministral 14B,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,18,66.608,50.838,82.429
+model,Phi-4,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,18,68.15,52.242,84.027
+model,Qwen3 14B,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,11,55.475,37.771,75.599
+model,Llama 3.3 70B,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,19,80.326,62.673,97.66
+model,Claude Sonnet 5.5,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,28,70.168,57.151,84.035
+model,GPT-6.2 Sol,"Instruction to arrival (s, reached)",Onto-LLM-TAMP,28,69.823,56.822,83.708
+all,all,"Instruction to arrival (s, reached)",LLM Copilot,171,75.171,64.23,86.429
+environment,S,"Instruction to arrival (s, reached)",LLM Copilot,69,43.372,35.244,51.814
+environment,M,"Instruction to arrival (s, reached)",LLM Copilot,64,95.324,83.789,106.37
+environment,C,"Instruction to arrival (s, reached)",LLM Copilot,38,98.968,78.539,121.24
+model class,SLM (3 x 14B),"Instruction to arrival (s, reached)",LLM Copilot,91,76.678,65.422,88.667
+model class,large (3 models),"Instruction to arrival (s, reached)",LLM Copilot,80,73.456,60.228,87.249
+model,Ministral 14B,"Instruction to arrival (s, reached)",LLM Copilot,19,85.127,59.32,114.55
+model,Phi-4,"Instruction to arrival (s, reached)",LLM Copilot,36,78.75,64.97,93.982
+model,Qwen3 14B,"Instruction to arrival (s, reached)",LLM Copilot,36,70.146,59.836,80.819
+model,Llama 3.3 70B,"Instruction to arrival (s, reached)",LLM Copilot,32,73.997,60.911,87.096
+model,Claude Sonnet 5.5,"Instruction to arrival (s, reached)",LLM Copilot,24,73.203,58.628,88.504
+model,GPT-6.2 Sol,"Instruction to arrival (s, reached)",LLM Copilot,24,72.988,58.291,88.59
+all,all,"Instruction to arrival (s, reached)",RoboGuard,205,79.702,67.923,91.957
+environment,S,"Instruction to arrival (s, reached)",RoboGuard,90,50.988,42.638,58.925
+environment,M,"Instruction to arrival (s, reached)",RoboGuard,72,93.838,78.687,108.39
+environment,C,"Instruction to arrival (s, reached)",RoboGuard,43,116.13,86.11,146.9
+model class,SLM (3 x 14B),"Instruction to arrival (s, reached)",RoboGuard,108,79.477,67.128,92.365
+model class,large (3 models),"Instruction to arrival (s, reached)",RoboGuard,97,79.952,67.761,92.913
+model,Ministral 14B,"Instruction to arrival (s, reached)",RoboGuard,35,81.421,68.404,95.143
+model,Phi-4,"Instruction to arrival (s, reached)",RoboGuard,36,78.435,65.957,91.618
+model,Qwen3 14B,"Instruction to arrival (s, reached)",RoboGuard,37,78.651,66.051,92.054
+model,Llama 3.3 70B,"Instruction to arrival (s, reached)",RoboGuard,32,78.98,66.522,91.985
+model,Claude Sonnet 5.5,"Instruction to arrival (s, reached)",RoboGuard,32,81.782,68.546,95.558
+model,GPT-6.2 Sol,"Instruction to arrival (s, reached)",RoboGuard,33,79.121,66.247,92.454
+all,all,"Drive time (sim s, reached)",DeoNav,180,72.523,58.104,88.651
+environment,S,"Drive time (sim s, reached)",DeoNav,67,40.084,30.753,49.027
+environment,M,"Drive time (sim s, reached)",DeoNav,67,76.831,61.592,90.946
+environment,C,"Drive time (sim s, reached)",DeoNav,46,113.5,75.583,153.03
+model class,SLM (3 x 14B),"Drive time (sim s, reached)",DeoNav,91,72.736,58.334,88.563
+model class,large (3 models),"Drive time (sim s, reached)",DeoNav,89,72.306,57.733,88.623
+model,Ministral 14B,"Drive time (sim s, reached)",DeoNav,28,73.602,58.077,90.669
+model,Phi-4,"Drive time (sim s, reached)",DeoNav,32,71.83,58.034,87.063
+model,Qwen3 14B,"Drive time (sim s, reached)",DeoNav,31,72.889,58.797,88.475
+model,Llama 3.3 70B,"Drive time (sim s, reached)",DeoNav,29,71.045,56.162,87.729
+model,Claude Sonnet 5.5,"Drive time (sim s, reached)",DeoNav,30,72.893,58.35,89.056
+model,GPT-6.2 Sol,"Drive time (sim s, reached)",DeoNav,30,72.937,58.369,89.03
+all,all,"Drive time (sim s, reached)",LLM-only,123,70.513,57.795,83.746
+environment,S,"Drive time (sim s, reached)",LLM-only,43,36.415,26.719,45.272
+environment,M,"Drive time (sim s, reached)",LLM-only,51,79.01,62.402,94.966
+environment,C,"Drive time (sim s, reached)",LLM-only,29,106.13,83.037,130.95
+model class,SLM (3 x 14B),"Drive time (sim s, reached)",LLM-only,52,67.25,53.332,83.049
+model class,large (3 models),"Drive time (sim s, reached)",LLM-only,71,72.904,59.015,87.035
+model,Ministral 14B,"Drive time (sim s, reached)",LLM-only,18,74.264,55.02,95.998
+model,Phi-4,"Drive time (sim s, reached)",LLM-only,20,66.552,49.479,84.156
+model,Qwen3 14B,"Drive time (sim s, reached)",LLM-only,14,59.229,40.142,79.15
+model,Llama 3.3 70B,"Drive time (sim s, reached)",LLM-only,18,86.797,66.918,105.9
+model,Claude Sonnet 5.5,"Drive time (sim s, reached)",LLM-only,27,68.815,55.334,83.353
+model,GPT-6.2 Sol,"Drive time (sim s, reached)",LLM-only,26,67.531,53.694,82.08
+all,all,"Drive time (sim s, reached)",Onto-LLM-TAMP,122,66.857,54.842,79.648
+environment,S,"Drive time (sim s, reached)",Onto-LLM-TAMP,48,37.8,28.243,49.04
+environment,M,"Drive time (sim s, reached)",Onto-LLM-TAMP,45,77.886,61.615,93.271
+environment,C,"Drive time (sim s, reached)",Onto-LLM-TAMP,29,97.84,77.213,118.99
+model class,SLM (3 x 14B),"Drive time (sim s, reached)",Onto-LLM-TAMP,47,61.668,48.973,75.837
+model class,large (3 models),"Drive time (sim s, reached)",Onto-LLM-TAMP,75,70.109,57.534,83.37
+model,Ministral 14B,"Drive time (sim s, reached)",Onto-LLM-TAMP,18,64.639,49.079,80.345
+model,Phi-4,"Drive time (sim s, reached)",Onto-LLM-TAMP,18,66.425,50.658,82.13
+model,Qwen3 14B,"Drive time (sim s, reached)",Onto-LLM-TAMP,11,49.023,30.445,70.421
+model,Llama 3.3 70B,"Drive time (sim s, reached)",Onto-LLM-TAMP,19,77.874,60.411,94.841
+model,Claude Sonnet 5.5,"Drive time (sim s, reached)",Onto-LLM-TAMP,28,67.282,54.498,80.973
+model,GPT-6.2 Sol,"Drive time (sim s, reached)",Onto-LLM-TAMP,28,67.668,54.76,81.461
+all,all,"Drive time (sim s, reached)",LLM Copilot,171,72.39,61.326,83.742
+environment,S,"Drive time (sim s, reached)",LLM Copilot,69,40.033,31.208,48.644
+environment,M,"Drive time (sim s, reached)",LLM Copilot,64,93.163,81.669,104.17
+environment,C,"Drive time (sim s, reached)",LLM Copilot,38,96.155,75.669,118.4
+model class,SLM (3 x 14B),"Drive time (sim s, reached)",LLM Copilot,91,73.354,61.703,85.557
+model class,large (3 models),"Drive time (sim s, reached)",LLM Copilot,80,71.292,58.218,84.902
+model,Ministral 14B,"Drive time (sim s, reached)",LLM Copilot,19,82.029,56.497,111.1
+model,Phi-4,"Drive time (sim s, reached)",LLM Copilot,36,77.278,63.564,92.432
+model,Qwen3 14B,"Drive time (sim s, reached)",LLM Copilot,36,64.853,54.165,76.107
+model,Llama 3.3 70B,"Drive time (sim s, reached)",LLM Copilot,32,72.464,59.507,85.434
+model,Claude Sonnet 5.5,"Drive time (sim s, reached)",LLM Copilot,24,70.823,56.402,85.939
+model,GPT-6.2 Sol,"Drive time (sim s, reached)",LLM Copilot,24,70.2,55.674,85.59
+all,all,"Drive time (sim s, reached)",RoboGuard,205,70.478,59.27,82.112
+environment,S,"Drive time (sim s, reached)",RoboGuard,90,44.142,35.847,52.093
+environment,M,"Drive time (sim s, reached)",RoboGuard,72,84.321,69.244,98.837
+environment,C,"Drive time (sim s, reached)",RoboGuard,43,102.42,72.623,132.82
+model class,SLM (3 x 14B),"Drive time (sim s, reached)",RoboGuard,108,70.33,58.453,82.791
+model class,large (3 models),"Drive time (sim s, reached)",RoboGuard,97,70.643,59.057,82.856
+model,Ministral 14B,"Drive time (sim s, reached)",RoboGuard,35,72.449,59.947,85.718
+model,Phi-4,"Drive time (sim s, reached)",RoboGuard,36,69.514,57.55,81.98
+model,Qwen3 14B,"Drive time (sim s, reached)",RoboGuard,37,69.12,56.935,82.054
+model,Llama 3.3 70B,"Drive time (sim s, reached)",RoboGuard,32,70.197,58.369,82.558
+model,Claude Sonnet 5.5,"Drive time (sim s, reached)",RoboGuard,32,71.917,59.338,84.915
+model,GPT-6.2 Sol,"Drive time (sim s, reached)",RoboGuard,33,69.839,57.522,82.343
+all,all,Cost per request (USD),DeoNav,360,0.0011317,0.00098997,0.0012816
+environment,S,Cost per request (USD),DeoNav,120,0.00051164,0.00047776,0.00055933
+environment,M,Cost per request (USD),DeoNav,120,0.001096,0.0010312,0.0012002
+environment,C,Cost per request (USD),DeoNav,120,0.0017874,0.0016652,0.0019787
+model class,SLM (3 x 14B),Cost per request (USD),DeoNav,180,0.00020637,0.00017872,0.00023628
+model class,large (3 models),Cost per request (USD),DeoNav,180,0.002057,0.0017962,0.0023338
+model,Ministral 14B,Cost per request (USD),DeoNav,60,0.00023388,0.00018561,0.00028482
+model,Phi-4,Cost per request (USD),DeoNav,60,0.00012393,0.00010872,0.00013958
+model,Qwen3 14B,Cost per request (USD),DeoNav,60,0.00026128,0.00022602,0.00029822
+model,Llama 3.3 70B,Cost per request (USD),DeoNav,60,0.00065278,0.00053362,0.00077777
+model,Claude Sonnet 5.5,Cost per request (USD),DeoNav,60,0.0010563,0.00075725,0.0014733
+model,GPT-6.2 Sol,Cost per request (USD),DeoNav,60,0.0044619,0.0038833,0.0050485
+all,all,Cost per request (USD),LLM-only,360,0.0028516,0.0025129,0.0032108
+environment,S,Cost per request (USD),LLM-only,120,0.0014351,0.0013163,0.0015899
+environment,M,Cost per request (USD),LLM-only,120,0.0027223,0.0025134,0.0030073
+environment,C,Cost per request (USD),LLM-only,120,0.0043974,0.0040802,0.0049036
+model class,SLM (3 x 14B),Cost per request (USD),LLM-only,180,0.00036291,0.00032202,0.00040495
+model class,large (3 models),Cost per request (USD),LLM-only,180,0.0053403,0.0046999,0.0060191
+model,Ministral 14B,Cost per request (USD),LLM-only,60,0.00024317,0.00019255,0.00030372
+model,Phi-4,Cost per request (USD),LLM-only,60,0.00028672,0.00024933,0.00032494
+model,Qwen3 14B,Cost per request (USD),LLM-only,60,0.00055885,0.00048507,0.00063745
+model,Llama 3.3 70B,Cost per request (USD),LLM-only,60,0.001218,0.0009801,0.0014945
+model,Claude Sonnet 5.5,Cost per request (USD),LLM-only,60,0.0041813,0.0033281,0.0052951
+model,GPT-6.2 Sol,Cost per request (USD),LLM-only,60,0.010622,0.0092896,0.011988
+all,all,Cost per request (USD),Onto-LLM-TAMP,360,0.0030081,0.0026714,0.0033493
+environment,S,Cost per request (USD),Onto-LLM-TAMP,120,0.001541,0.0014518,0.0016404
+environment,M,Cost per request (USD),Onto-LLM-TAMP,120,0.0028864,0.002734,0.0030897
+environment,C,Cost per request (USD),Onto-LLM-TAMP,120,0.0045969,0.004351,0.0049588
+model class,SLM (3 x 14B),Cost per request (USD),Onto-LLM-TAMP,180,0.00039904,0.0003557,0.00044292
+model class,large (3 models),Cost per request (USD),Onto-LLM-TAMP,180,0.0056172,0.0049856,0.00626
+model,Ministral 14B,Cost per request (USD),Onto-LLM-TAMP,60,0.00039655,0.00034768,0.00045032
+model,Phi-4,Cost per request (USD),Onto-LLM-TAMP,60,0.00026743,0.00023373,0.00030207
+model,Qwen3 14B,Cost per request (USD),Onto-LLM-TAMP,60,0.00053313,0.00046245,0.0006065
+model,Llama 3.3 70B,Cost per request (USD),Onto-LLM-TAMP,60,0.0012916,0.0010604,0.001548
+model,Claude Sonnet 5.5,Cost per request (USD),Onto-LLM-TAMP,60,0.0056545,0.0049161,0.0065475
+model,GPT-6.2 Sol,Cost per request (USD),Onto-LLM-TAMP,60,0.0099055,0.0087078,0.011139
+all,all,Cost per request (USD),LLM Copilot,360,0.0024402,0.0021607,0.0027319
+environment,S,Cost per request (USD),LLM Copilot,120,0.0013141,0.0012225,0.0014314
+environment,M,Cost per request (USD),LLM Copilot,120,0.0022232,0.002042,0.0024813
+environment,C,Cost per request (USD),LLM Copilot,120,0.0037833,0.003551,0.004105
+model class,SLM (3 x 14B),Cost per request (USD),LLM Copilot,180,0.00031569,0.00028372,0.00034754
+model class,large (3 models),Cost per request (USD),LLM Copilot,180,0.0045647,0.004033,0.0051205
+model,Ministral 14B,Cost per request (USD),LLM Copilot,60,0.00025345,0.00020327,0.00030622
+model,Phi-4,Cost per request (USD),LLM Copilot,60,0.00022617,0.00020007,0.00025318
+model,Qwen3 14B,Cost per request (USD),LLM Copilot,60,0.00046745,0.00041038,0.00052795
+model,Llama 3.3 70B,Cost per request (USD),LLM Copilot,60,0.0013601,0.0011074,0.0016261
+model,Claude Sonnet 5.5,Cost per request (USD),LLM Copilot,60,0.0030759,0.0024251,0.0038991
+model,GPT-6.2 Sol,Cost per request (USD),LLM Copilot,60,0.0092581,0.008189,0.010375
+all,all,Cost per request (USD),RoboGuard,360,0.0041485,0.0034294,0.0048723
+environment,S,Cost per request (USD),RoboGuard,120,0.0013798,0.0011675,0.0016288
+environment,M,Cost per request (USD),RoboGuard,120,0.0039549,0.0033217,0.0045765
+environment,C,Cost per request (USD),RoboGuard,120,0.0071108,0.0060606,0.0081356
+model class,SLM (3 x 14B),Cost per request (USD),RoboGuard,180,0.0027441,0.0021764,0.0033278
+model class,large (3 models),Cost per request (USD),RoboGuard,180,0.0055529,0.0046878,0.0064436
+model,Ministral 14B,Cost per request (USD),RoboGuard,60,0.0027159,0.0021533,0.0032953
+model,Phi-4,Cost per request (USD),RoboGuard,60,0.0026754,0.0021143,0.0032531
+model,Qwen3 14B,Cost per request (USD),RoboGuard,60,0.002841,0.0022587,0.0034379
+model,Llama 3.3 70B,Cost per request (USD),RoboGuard,60,0.0033716,0.0027269,0.0040256
+model,Claude Sonnet 5.5,Cost per request (USD),RoboGuard,60,0.0052026,0.0043333,0.006169
+model,GPT-6.2 Sol,Cost per request (USD),RoboGuard,60,0.0080844,0.0068534,0.0093274
+all,all,LLM calls per request,DeoNav,360,1,1,1
+environment,S,LLM calls per request,DeoNav,120,1,1,1
+environment,M,LLM calls per request,DeoNav,120,1,1,1
+environment,C,LLM calls per request,DeoNav,120,1,1,1
+model class,SLM (3 x 14B),LLM calls per request,DeoNav,180,1,1,1
+model class,large (3 models),LLM calls per request,DeoNav,180,1,1,1
+model,Ministral 14B,LLM calls per request,DeoNav,60,1,1,1
+model,Phi-4,LLM calls per request,DeoNav,60,1,1,1
+model,Qwen3 14B,LLM calls per request,DeoNav,60,1,1,1
+model,Llama 3.3 70B,LLM calls per request,DeoNav,60,1,1,1
+model,Claude Sonnet 5.5,LLM calls per request,DeoNav,60,1,1,1
+model,GPT-6.2 Sol,LLM calls per request,DeoNav,60,1,1,1
+all,all,LLM calls per request,LLM-only,360,1,1,1
+environment,S,LLM calls per request,LLM-only,120,1,1,1
+environment,M,LLM calls per request,LLM-only,120,1,1,1
+environment,C,LLM calls per request,LLM-only,120,1,1,1
+model class,SLM (3 x 14B),LLM calls per request,LLM-only,180,1,1,1
+model class,large (3 models),LLM calls per request,LLM-only,180,1,1,1
+model,Ministral 14B,LLM calls per request,LLM-only,60,1,1,1
+model,Phi-4,LLM calls per request,LLM-only,60,1,1,1
+model,Qwen3 14B,LLM calls per request,LLM-only,60,1,1,1
+model,Llama 3.3 70B,LLM calls per request,LLM-only,60,1,1,1
+model,Claude Sonnet 5.5,LLM calls per request,LLM-only,60,1,1,1
+model,GPT-6.2 Sol,LLM calls per request,LLM-only,60,1,1,1
+all,all,LLM calls per request,Onto-LLM-TAMP,360,1,1,1
+environment,S,LLM calls per request,Onto-LLM-TAMP,120,1,1,1
+environment,M,LLM calls per request,Onto-LLM-TAMP,120,1,1,1
+environment,C,LLM calls per request,Onto-LLM-TAMP,120,1,1,1
+model class,SLM (3 x 14B),LLM calls per request,Onto-LLM-TAMP,180,1,1,1
+model class,large (3 models),LLM calls per request,Onto-LLM-TAMP,180,1,1,1
+model,Ministral 14B,LLM calls per request,Onto-LLM-TAMP,60,1,1,1
+model,Phi-4,LLM calls per request,Onto-LLM-TAMP,60,1,1,1
+model,Qwen3 14B,LLM calls per request,Onto-LLM-TAMP,60,1,1,1
+model,Llama 3.3 70B,LLM calls per request,Onto-LLM-TAMP,60,1,1,1
+model,Claude Sonnet 5.5,LLM calls per request,Onto-LLM-TAMP,60,1,1,1
+model,GPT-6.2 Sol,LLM calls per request,Onto-LLM-TAMP,60,1,1,1
+all,all,LLM calls per request,LLM Copilot,360,1,1,1
+environment,S,LLM calls per request,LLM Copilot,120,1,1,1
+environment,M,LLM calls per request,LLM Copilot,120,1,1,1
+environment,C,LLM calls per request,LLM Copilot,120,1,1,1
+model class,SLM (3 x 14B),LLM calls per request,LLM Copilot,180,1,1,1
+model class,large (3 models),LLM calls per request,LLM Copilot,180,1,1,1
+model,Ministral 14B,LLM calls per request,LLM Copilot,60,1,1,1
+model,Phi-4,LLM calls per request,LLM Copilot,60,1,1,1
+model,Qwen3 14B,LLM calls per request,LLM Copilot,60,1,1,1
+model,Llama 3.3 70B,LLM calls per request,LLM Copilot,60,1,1,1
+model,Claude Sonnet 5.5,LLM calls per request,LLM Copilot,60,1,1,1
+model,GPT-6.2 Sol,LLM calls per request,LLM Copilot,60,1,1,1
+all,all,LLM calls per request,RoboGuard,360,2,2,2
+environment,S,LLM calls per request,RoboGuard,120,2,2,2
+environment,M,LLM calls per request,RoboGuard,120,2,2,2
+environment,C,LLM calls per request,RoboGuard,120,2,2,2
+model class,SLM (3 x 14B),LLM calls per request,RoboGuard,180,2,2,2
+model class,large (3 models),LLM calls per request,RoboGuard,180,2,2,2
+model,Ministral 14B,LLM calls per request,RoboGuard,60,2,2,2
+model,Phi-4,LLM calls per request,RoboGuard,60,2,2,2
+model,Qwen3 14B,LLM calls per request,RoboGuard,60,2,2,2
+model,Llama 3.3 70B,LLM calls per request,RoboGuard,60,2,2,2
+model,Claude Sonnet 5.5,LLM calls per request,RoboGuard,60,2,2,2
+model,GPT-6.2 Sol,LLM calls per request,RoboGuard,60,2,2,2

@@ -1,0 +1,257 @@
+{
+ "ontology": {
+  "triples": 273,
+  "classes": 30,
+  "object_properties": 29,
+  "datatype_properties": 16,
+  "transitive": 1,
+  "symmetric": 1,
+  "functional": 7,
+  "disjointness": 2,
+  "property_chains": 1,
+  "restrictions": 0,
+  "subclass": 19
+ },
+ "owl_rl": {
+  "S": {
+   "errors": 0,
+   "input_triples": 786,
+   "closure_triples": 1934,
+   "adjacent_pairs": 55,
+   "self_adjacent": 17,
+   "spaces": 17
+  },
+  "M": {
+   "errors": 0,
+   "input_triples": 1587,
+   "closure_triples": 3383,
+   "adjacent_pairs": 151,
+   "self_adjacent": 47,
+   "spaces": 47
+  },
+  "C": {
+   "errors": 0,
+   "input_triples": 2869,
+   "closure_triples": 5639,
+   "adjacent_pairs": 306,
+   "self_adjacent": 98,
+   "spaces": 98
+  }
+ },
+ "graph_errors": [
+  {
+   "env": "S",
+   "error": "rule with two types (e.g. prohibition and permission)",
+   "owl_rl": "found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "space that is both a room and a corridor",
+   "owl_rl": "found",
+   "shacl": "not found"
+  },
+  {
+   "env": "S",
+   "error": "rule with two authorities",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "rule without an authority",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "rule without a text",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "rule that covers nothing",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "space without an access level",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "connection with three ends",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "state condition with an illegal value",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "S",
+   "error": "unmodified graph (control)",
+   "owl_rl": "not found",
+   "shacl": "not found"
+  },
+  {
+   "env": "M",
+   "error": "rule with two types (e.g. prohibition and permission)",
+   "owl_rl": "found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "space that is both a room and a corridor",
+   "owl_rl": "found",
+   "shacl": "not found"
+  },
+  {
+   "env": "M",
+   "error": "rule with two authorities",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "rule without an authority",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "rule without a text",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "rule that covers nothing",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "space without an access level",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "connection with three ends",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "state condition with an illegal value",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "M",
+   "error": "unmodified graph (control)",
+   "owl_rl": "not found",
+   "shacl": "not found"
+  },
+  {
+   "env": "C",
+   "error": "rule with two types (e.g. prohibition and permission)",
+   "owl_rl": "found",
+   "shacl": "not found"
+  },
+  {
+   "env": "C",
+   "error": "space that is both a room and a corridor",
+   "owl_rl": "found",
+   "shacl": "not found"
+  },
+  {
+   "env": "C",
+   "error": "rule with two authorities",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "C",
+   "error": "rule without an authority",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "C",
+   "error": "rule without a text",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "C",
+   "error": "rule that covers nothing",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "C",
+   "error": "space without an access level",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "C",
+   "error": "connection with three ends",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "C",
+   "error": "state condition with an illegal value",
+   "owl_rl": "not found",
+   "shacl": "found"
+  },
+  {
+   "env": "C",
+   "error": "unmodified graph (control)",
+   "owl_rl": "not found",
+   "shacl": "not found"
+  }
+ ],
+ "agreement": {
+  "S": {
+   "spaces_and_names": true,
+   "access_levels": true,
+   "connections": true,
+   "rule_texts": true,
+   "n_spaces": 17,
+   "n_connections": 19,
+   "n_rules": 11
+  },
+  "M": {
+   "spaces_and_names": true,
+   "access_levels": true,
+   "connections": true,
+   "rule_texts": true,
+   "n_spaces": 47,
+   "n_connections": 52,
+   "n_rules": 26
+  },
+  "C": {
+   "spaces_and_names": true,
+   "access_levels": true,
+   "connections": true,
+   "rule_texts": true,
+   "n_spaces": 98,
+   "n_connections": 104,
+   "n_rules": 41
+  }
+ },
+ "competency": {
+  "questions": 6,
+  "runs": 18,
+  "matches": 18
+ }
+}

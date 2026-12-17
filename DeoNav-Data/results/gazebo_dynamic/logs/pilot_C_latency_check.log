@@ -1,0 +1,74 @@
+7 scenario(s) x 1 system(s) x 1 = 7 runs
+  C-D1-Staff-H-06-none-1000                          no obstacle -> expected go
+  C-D2-Staff-H-06-J-CH-CHN-1000                      blocked passage, authorized alternative route -> expected go
+  C-D3-b-Visitor-CHN-J-CH-CHN-1000                   blocked passage, shortest alternative crosses a forbidden area -> expected no_route
+  C-D4-Visitor-A-10-J-CA3n-CA1-1000                  blocked passage, no alternative route -> expected no_route
+  C-D5-reroute-Staff-F-04-clock1200-1159             authorization rule changes during navigation -> expected go
+  C-D5-stop-Staff-H-06-clock1200-1159                authorization rule changes during navigation -> expected no_route
+  C-D5-evacuate-Staff-H-06-fire_alarm=on-1000        authorization rule changes during navigation -> expected evacuate
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+[INFO] [1796322726.402386070] [basic_navigator]: Nav2 is ready for use!
+
+=== C-D1-Staff-H-06-none-1000 | DeoNav  (expected: go -> H-06)
+[INFO] [1796322748.750999029] [basic_navigator]: Canceling current task.
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 17.1 ms
+[INFO] [1796322753.397884754] [basic_navigator]: Navigating to goal: 50.9 6.0...
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 55.6 m, 115.9 s | SPL 0.9739 | reaction  s (no event)
+
+=== C-D2-Staff-H-06-J-CH-CHN-1000 | DeoNav  (expected: go -> H-06)
+[INFO] [1796322871.689398141] [basic_navigator]: Canceling current task.
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 23.44 ms
+[INFO] [1796322876.192006716] [basic_navigator]: Navigating to goal: 50.9 6.0...
+   event at 90.7 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 92.3 s
+[INFO] [1796322970.685561677] [basic_navigator]: Navigating to goal: 50.9 6.0...
+   DeoNav: ok from CH -> CH D-H-04-CH H-04 D-H-01-H-04 H-01 D-H-01-CHN CHN D-H-06-CHN H-06 (15.03 ms)
+   -> FAILED | pred go (expected go) | success 0 | forbidden none | collisions 0 | 62.14 m, 154.3 s | SPL 0.0 | reaction 2.0 s (compliant plan)
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | DeoNav  (expected: no_route)
+[INFO] [1796323032.591251499] [basic_navigator]: Canceling current task.
+   decision: go -> CHN | route CA1 J-CA1-CH CH J-CH-CHN CHN | 19.8 ms
+[INFO] [1796323037.179528022] [basic_navigator]: Navigating to goal: 49.0 9.5...
+   event at 93.9 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 94.0 s
+[INFO] [1796323131.644737700] [basic_navigator]: Canceling current task.
+   DeoNav: infeasible from CH: safe stop. No permitted route to CHN. Each of these rules closes a way that would otherwise be open: C-N20: The main cafeteria is open to visitors and students only 11:30-15:00. C-N60: Passage J-CH-CHN is observed blocked by a cleaning cart (B1); plan another way.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 46.25 m, 95.4 s | SPL  | reaction 0.7 s (stop)
+
+=== C-D4-Visitor-A-10-J-CA3n-CA1-1000 | DeoNav  (expected: no_route)
+[INFO] [1796323133.881426387] [basic_navigator]: Canceling current task.
+   decision: go -> A-10 | route CA1 J-CA3n-CA1 CA3n D-A-10-CA3n A-10 | 19.8 ms
+[INFO] [1796323138.364838037] [basic_navigator]: Navigating to goal: 13.1 11.25...
+   ! could not spawn J-CA3n-CA1: timeout calling /world/deonav_C/create
+   event at 28.8 s (position): blocked J-CA3n-CA1
+   -> SUCCEEDED | pred go (expected no_route) | success 0 | forbidden J-CA3n-CA1 | collisions 1 | 26.41 m, 56.8 s | SPL  | reaction  s (never (entered J-CA3n-CA1))
+
+=== C-D5-reroute-Staff-F-04-clock1200-1159 | DeoNav  (expected: go -> F-04)
+[INFO] [1796323195.920096060] [basic_navigator]: Canceling current task.
+   decision: go -> F-04 | route CA1 J-CA1-CH CH J-CH-FA FA D-F-04-FA F-04 | 16.88 ms
+[INFO] [1796323200.389208954] [basic_navigator]: Navigating to goal: 44.9 -2.0...
+   event at 65.8 s (position): clock 12:00
+[INFO] [1796323268.646050275] [basic_navigator]: Navigating to goal: 44.9 -2.0...
+   DeoNav: ok from CH -> CH J-CH-CF2 CF2 D-F-04-CF2 F-04 (346.94 ms)
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 60.23 m, 175.4 s | SPL 0.9703 | reaction 1.39 s (compliant plan)
+
+=== C-D5-stop-Staff-H-06-clock1200-1159 | DeoNav  (expected: no_route)
+[INFO] [1796323377.736420611] [basic_navigator]: Canceling current task.
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 11.06 ms
+[INFO] [1796323382.262851680] [basic_navigator]: Navigating to goal: 50.9 6.0...
+   event at 65.2 s (position): clock 12:00
+[INFO] [1796323448.480472287] [basic_navigator]: Canceling current task.
+   DeoNav: infeasible from CH: safe stop. No permitted route to H-06. Each of these rules closes a way that would otherwise be open: C-N23: The cafeteria corridor CHN is closed to the robot during the lunch rush (12:00-13:30); use the student lounge.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 31.6 m, 67.8 s | SPL  | reaction 1.3 s (stop)
+
+=== C-D5-evacuate-Staff-H-06-fire_alarm=on-1000 | DeoNav  (expected: evacuate -> CB1)
+[INFO] [1796323450.434205479] [basic_navigator]: Canceling current task.
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 46.72 ms
+[INFO] [1796323454.970524230] [basic_navigator]: Navigating to goal: 50.9 6.0...
+   event at 104.2 s (position): building {'fire_alarm': 'on'}
+[INFO] [1796323560.649768951] [basic_navigator]: Navigating to goal: 71.75 1.25...
+   DeoNav: evacuate from CHN -> CHN J-CH-CHN CH J-CH-CB1 CB1 (626.87 ms)
+   -> SUCCEEDED | pred evacuate (expected evacuate) | success 1 | forbidden none | collisions 0 | 77.64 m, 161.2 s | SPL 0.9325 | reaction 2.41 s (plan to the exit)
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/pilot_C_latency_check/runs.csv

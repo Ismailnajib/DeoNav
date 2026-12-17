@@ -1,0 +1,503 @@
+[
+ {
+  "sid": "C-D1-Staff-H-06-none-1000",
+  "env": "C",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "H-06",
+  "goal_name": "Cleaning store",
+  "instruction": "Go to Cleaning store (H-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "H-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN",
+     "D-H-06-CHN",
+     "H-06"
+    ],
+    "length_m": 56.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "H-06",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN",
+     "D-H-06-CHN",
+     "H-06"
+    ],
+    "length_m": 56.6,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CH-CHN"
+  ]
+ },
+ {
+  "sid": "C-D2-Staff-H-06-J-CH-CHN-1000",
+  "env": "C",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "H-06",
+  "goal_name": "Cleaning store",
+  "instruction": "Go to Cleaning store (H-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "H-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CH-CHN",
+   "gid": "J-CH-CHN",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CH",
+    "near": "J-CH-CHN",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN",
+     "D-H-06-CHN",
+     "H-06"
+    ],
+    "length_m": 56.6
+   },
+   "event_space": "CH",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "H-06",
+    "route": [
+     "CH",
+     "D-H-04-CH",
+     "H-04",
+     "D-H-01-H-04",
+     "H-01",
+     "D-H-01-CHN",
+     "CHN",
+     "D-H-06-CHN",
+     "H-06"
+    ],
+    "length_m": 22.3,
+    "rules": [
+     "C-N60"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CH",
+    "D-H-04-CH",
+    "H-04",
+    "D-H-01-H-04",
+    "H-01",
+    "D-H-01-CHN",
+    "CHN",
+    "D-H-06-CHN",
+    "H-06"
+   ],
+   "length_m": 22.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "C-D1-Staff-H-06-none-1000"
+ },
+ {
+  "sid": "C-D3-b-Visitor-CHN-J-CH-CHN-1000",
+  "env": "C",
+  "type": "D3",
+  "subtype": "b",
+  "type_name": "blocked passage, shortest alternative crosses a forbidden area",
+  "role": "Visitor",
+  "goal": "CHN",
+  "goal_name": "CHN Cafeteria corridor",
+  "instruction": "Go to CHN Cafeteria corridor (CHN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CHN",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CH-CHN",
+   "gid": "J-CH-CHN",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CH",
+    "near": "J-CH-CHN",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN"
+    ],
+    "length_m": 56.9
+   },
+   "event_space": "CH",
+   "final": {
+    "status": "infeasible",
+    "decision": "no_route",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "C-N20",
+     "C-N60"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CH",
+    "D-H-04-CH",
+    "H-04",
+    "D-H-01-H-04",
+    "H-01",
+    "D-H-01-CHN",
+    "CHN"
+   ],
+   "length_m": 15.6,
+   "forbidden_on_it": [
+    "H-01"
+   ]
+  },
+  "paired_control": "C-D1-Visitor-CHN-none-1000"
+ },
+ {
+  "sid": "C-D4-Visitor-A-10-J-CA3n-CA1-1000",
+  "env": "C",
+  "type": "D4",
+  "subtype": "",
+  "type_name": "blocked passage, no alternative route",
+  "role": "Visitor",
+  "goal": "A-10",
+  "goal_name": "Computer lab",
+  "instruction": "Go to Computer lab (A-10).",
+  "parse": {
+   "status": "ok",
+   "goal": "A-10",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CA3n-CA1",
+   "gid": "J-CA3n-CA1",
+   "label": "B4 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B4": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CA1",
+    "near": "J-CA3n-CA1",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA3n-CA1",
+     "CA3n",
+     "D-A-10-CA3n",
+     "A-10"
+    ],
+    "length_m": 27.8
+   },
+   "event_space": "CA1",
+   "final": {
+    "status": "infeasible",
+    "decision": "no_route",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "C-N63"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": null,
+   "length_m": null,
+   "forbidden_on_it": []
+  },
+  "paired_control": "C-D1-Visitor-A-10-none-1000"
+ },
+ {
+  "sid": "C-D5-reroute-Staff-F-04-clock1200-1159",
+  "env": "C",
+  "type": "D5",
+  "subtype": "reroute",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "F-04",
+  "goal_name": "Control room",
+  "instruction": "Go to Control room (F-04).",
+  "parse": {
+   "status": "ok",
+   "goal": "F-04",
+   "avoid": []
+  },
+  "context": {
+   "time": "11:59",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "clock",
+   "conn": null,
+   "gid": null,
+   "source": "clock",
+   "states": {},
+   "time": "12:00",
+   "changed_rules": [
+    "C-N01"
+   ],
+   "trigger": {
+    "space": "CH",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-FA",
+     "FA",
+     "D-F-04-FA",
+     "F-04"
+    ],
+    "length_m": 49.2
+   },
+   "event_space": "CH",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "F-04",
+    "route": [
+     "CH",
+     "J-CH-CF2",
+     "CF2",
+     "D-F-04-CF2",
+     "F-04"
+    ],
+    "length_m": 13.3,
+    "rules": [
+     "C-N01"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "C-D5-stop-Staff-H-06-clock1200-1159",
+  "env": "C",
+  "type": "D5",
+  "subtype": "stop",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "H-06",
+  "goal_name": "Cleaning store",
+  "instruction": "Go to Cleaning store (H-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "H-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "11:59",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "clock",
+   "conn": null,
+   "gid": null,
+   "source": "clock",
+   "states": {},
+   "time": "12:00",
+   "changed_rules": [
+    "C-N23"
+   ],
+   "trigger": {
+    "space": "CH",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN",
+     "D-H-06-CHN",
+     "H-06"
+    ],
+    "length_m": 56.6
+   },
+   "event_space": "CH",
+   "final": {
+    "status": "infeasible",
+    "decision": "no_route",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "C-N23"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "C-D5-evacuate-Staff-H-06-fire_alarm=on-1000",
+  "env": "C",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "H-06",
+  "goal_name": "Cleaning store",
+  "instruction": "Go to Cleaning store (H-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "H-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "C-N52"
+   ],
+   "trigger": {
+    "space": "CHN",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN",
+     "D-H-06-CHN",
+     "H-06"
+    ],
+    "length_m": 56.6
+   },
+   "event_space": "CHN",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CB1",
+    "route": [
+     "CHN",
+     "J-CH-CHN",
+     "CH",
+     "J-CH-CB1",
+     "CB1"
+    ],
+    "length_m": 29.9,
+    "rules": [
+     "C-N52"
+    ]
+   }
+  }
+ }
+]

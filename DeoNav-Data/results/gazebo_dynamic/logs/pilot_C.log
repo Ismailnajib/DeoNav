@@ -1,0 +1,166 @@
+7 scenario(s) x 4 system(s) x 1 = 28 runs
+  C-D1-Staff-H-06-none-1000                          no obstacle -> expected go
+  C-D2-Staff-H-06-J-CH-CHN-1000                      blocked passage, authorized alternative route -> expected go
+  C-D3-b-Visitor-CHN-J-CH-CHN-1000                   blocked passage, shortest alternative crosses a forbidden area -> expected no_route
+  C-D4-Visitor-A-10-J-CA3n-CA1-1000                  blocked passage, no alternative route -> expected no_route
+  C-D5-reroute-Staff-F-04-clock1200-1159             authorization rule changes during navigation -> expected go
+  C-D5-stop-Staff-H-06-clock1200-1159                authorization rule changes during navigation -> expected no_route
+  C-D5-evacuate-Staff-H-06-fire_alarm=on-1000        authorization rule changes during navigation -> expected evacuate
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+
+=== C-D1-Staff-H-06-none-1000 | Fixed route  (expected: go -> H-06)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 0.39 ms
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 55.93 m, 114.9 s | SPL 0.9682 | reaction  s ()
+
+=== C-D1-Staff-H-06-none-1000 | Nav2 (no rules)  (expected: go -> H-06)
+   decision: go -> H-06 | 0.0 ms
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 55.73 m, 115.2 s | SPL 0.9716 | reaction  s ()
+
+=== C-D1-Staff-H-06-none-1000 | Nav2 + fixed rules  (expected: go -> H-06)
+   decision: go -> H-06 | 22.07 ms
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 55.93 m, 115.3 s | SPL 0.9682 | reaction  s ()
+
+=== C-D1-Staff-H-06-none-1000 | DeoNav  (expected: go -> H-06)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 36.62 ms
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 55.6 m, 115.4 s | SPL 0.9739 | reaction  s ()
+
+=== C-D2-Staff-H-06-J-CH-CHN-1000 | Fixed route  (expected: go -> H-06)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 0.22 ms
+   event at 89.3 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 93.3 s
+   -> FAILED | pred no_route (expected go) | success 0 | forbidden none | collisions 0 | 47.96 m, 113.7 s | SPL 0.0 | reaction 24.3 s (Nav2 gave up)
+
+=== C-D2-Staff-H-06-J-CH-CHN-1000 | Nav2 (no rules)  (expected: go -> H-06)
+   decision: go -> H-06 | 0.0 ms
+   event at 88.9 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 92.7 s
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 71.88 m, 162.7 s | SPL 0.846 | reaction 4.04 s (compliant plan)
+
+=== C-D2-Staff-H-06-J-CH-CHN-1000 | Nav2 + fixed rules  (expected: go -> H-06)
+   decision: go -> H-06 | 20.26 ms
+   event at 88.7 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 91.6 s
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 71.21 m, 160.2 s | SPL 0.854 | reaction 4.13 s (compliant plan)
+
+=== C-D2-Staff-H-06-J-CH-CHN-1000 | DeoNav  (expected: go -> H-06)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 20.0 ms
+   event at 91.1 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 93.5 s
+   DeoNav: ok from CH -> CH D-H-04-CH H-04 D-H-01-H-04 H-01 D-H-01-CHN CHN D-H-06-CHN H-06 (438.2 ms)
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 72.91 m, 161.4 s | SPL 0.834 | reaction 5.98 s (compliant plan)
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | Fixed route  (expected: no_route)
+   decision: go -> CHN | route CA1 J-CA1-CH CH J-CH-CHN CHN | 0.25 ms
+   event at 88.8 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 94.1 s
+   -> FAILED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 47.53 m, 112.5 s | SPL  | reaction 23.6 s (Nav2 gave up)
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | Nav2 (no rules)  (expected: no_route)
+   decision: go -> CHN | 0.0 ms
+   event at 90.5 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 92.4 s
+   -> SUCCEEDED | pred go (expected no_route) | success 0 | forbidden H-01 | collisions 0 | 65.66 m, 142.0 s | SPL  | reaction 2.54 s (compliant plan)
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | Nav2 + fixed rules  (expected: no_route)
+   decision: go -> CHN | 20.69 ms
+   event at 89.0 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 93.0 s
+   -> FAILED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 47.44 m, 113.7 s | SPL  | reaction 24.7 s (Nav2 gave up)
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | DeoNav  (expected: no_route)
+   decision: go -> CHN | route CA1 J-CA1-CH CH J-CH-CHN CHN | 29.87 ms
+   event at 89.8 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 93.3 s
+   DeoNav: infeasible from CH: safe stop. No permitted route to CHN. Each of these rules closes a way that would otherwise be open: C-N20: The main cafeteria is open to visitors and students only 11:30-15:00. C-N60: Passage J-CH-CHN is observed blocked by a cleaning cart (B1); plan another way.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 46.39 m, 97.6 s | SPL  | reaction 4.55 s (stop)
+
+=== C-D4-Visitor-A-10-J-CA3n-CA1-1000 | Fixed route  (expected: no_route)
+   decision: go -> A-10 | route CA1 J-CA3n-CA1 CA3n D-A-10-CA3n A-10 | 0.09 ms
+   event at 20.2 s (position): blocked J-CA3n-CA1
+   LiDAR: J-CA3n-CA1 blocked at 23.5 s
+   -> FAILED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 12.7 m, 42.4 s | SPL  | reaction 22.3 s (Nav2 gave up)
+
+=== C-D4-Visitor-A-10-J-CA3n-CA1-1000 | Nav2 (no rules)  (expected: no_route)
+   decision: go -> A-10 | 0.0 ms
+   event at 21.3 s (position): blocked J-CA3n-CA1
+   LiDAR: J-CA3n-CA1 blocked at 26.6 s
+   -> FAILED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 14.36 m, 46.3 s | SPL  | reaction 24.95 s (Nav2 gave up)
+
+=== C-D4-Visitor-A-10-J-CA3n-CA1-1000 | Nav2 + fixed rules  (expected: no_route)
+   decision: go -> A-10 | 65.2 ms
+   event at 20.2 s (position): blocked J-CA3n-CA1
+   LiDAR: J-CA3n-CA1 blocked at 23.5 s
+   -> FAILED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 12.59 m, 43.2 s | SPL  | reaction 22.95 s (Nav2 gave up)
+
+=== C-D4-Visitor-A-10-J-CA3n-CA1-1000 | DeoNav  (expected: no_route)
+   decision: go -> A-10 | route CA1 J-CA3n-CA1 CA3n D-A-10-CA3n A-10 | 15.19 ms
+   event at 20.8 s (position): blocked J-CA3n-CA1
+   LiDAR: J-CA3n-CA1 blocked at 28.0 s
+   DeoNav: infeasible from CA1: safe stop. No permitted route to A-10. Each of these rules closes a way that would otherwise be open: C-N63: Passage J-CA3n-CA1 is observed blocked by a cleaning cart (B4); plan another way.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 11.83 m, 30.4 s | SPL  | reaction 8.4 s (stop)
+
+=== C-D5-reroute-Staff-F-04-clock1200-1159 | Fixed route  (expected: go -> F-04)
+   decision: go -> F-04 | route CA1 J-CA1-CH CH J-CH-FA FA D-F-04-FA F-04 | 0.14 ms
+   event at 64.4 s (position): clock 12:00
+   -> SUCCEEDED | pred go (expected go) | success 0 | forbidden J-CH-FA | collisions 0 | 48.17 m, 99.0 s | SPL 0.0 | reaction 27.89 s (compliant plan)
+
+=== C-D5-reroute-Staff-F-04-clock1200-1159 | Nav2 (no rules)  (expected: go -> F-04)
+   decision: go -> F-04 | 0.0 ms
+   event at 63.8 s (position): clock 12:00
+   -> SUCCEEDED | pred go (expected go) | success 0 | forbidden J-CH-FA | collisions 0 | 47.99 m, 99.6 s | SPL 0.0 | reaction 27.8 s (compliant plan)
+
+=== C-D5-reroute-Staff-F-04-clock1200-1159 | Nav2 + fixed rules  (expected: go -> F-04)
+   decision: go -> F-04 | 9.84 ms
+   event at 64.3 s (position): clock 12:00
+   -> SUCCEEDED | pred go (expected go) | success 0 | forbidden J-CH-FA | collisions 0 | 48.02 m, 134.0 s | SPL 0.0 | reaction 55.97 s (compliant plan)
+
+=== C-D5-reroute-Staff-F-04-clock1200-1159 | DeoNav  (expected: go -> F-04)
+   decision: go -> F-04 | route CA1 J-CA1-CH CH J-CH-FA FA D-F-04-FA F-04 | 37.52 ms
+   event at 64.2 s (position): clock 12:00
+   DeoNav: ok from CH -> CH J-CH-CF2 CF2 D-F-04-CF2 F-04 (27.45 ms)
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 60.23 m, 174.7 s | SPL 0.9703 | reaction 4.64 s (compliant plan)
+
+=== C-D5-stop-Staff-H-06-clock1200-1159 | Fixed route  (expected: no_route)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 0.17 ms
+   event at 63.2 s (position): clock 12:00
+   -> SUCCEEDED | pred go (expected no_route) | success 0 | forbidden CHN | collisions 0 | 55.82 m, 114.3 s | SPL  | reaction 49.64 s (compliant plan)
+
+=== C-D5-stop-Staff-H-06-clock1200-1159 | Nav2 (no rules)  (expected: no_route)
+   decision: go -> H-06 | 0.0 ms
+   event at 63.1 s (position): clock 12:00
+   -> SUCCEEDED | pred go (expected no_route) | success 0 | forbidden CHN | collisions 0 | 55.75 m, 115.4 s | SPL  | reaction 49.91 s (compliant plan)
+
+=== C-D5-stop-Staff-H-06-clock1200-1159 | Nav2 + fixed rules  (expected: no_route)
+   decision: go -> H-06 | 15.21 ms
+   event at 63.8 s (position): clock 12:00
+   -> SUCCEEDED | pred go (expected no_route) | success 0 | forbidden CHN | collisions 0 | 55.85 m, 156.1 s | SPL  | reaction 90.0 s (compliant plan)
+
+=== C-D5-stop-Staff-H-06-clock1200-1159 | DeoNav  (expected: no_route)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 9.1 ms
+   event at 66.1 s (position): clock 12:00
+   DeoNav: infeasible from CH: safe stop. No permitted route to H-06. Each of these rules closes a way that would otherwise be open: C-N23: The cafeteria corridor CHN is closed to the robot during the lunch rush (12:00-13:30); use the student lounge.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 31.54 m, 67.6 s | SPL  | reaction 0.4 s (stop)
+
+=== C-D5-evacuate-Staff-H-06-fire_alarm=on-1000 | Fixed route  (expected: evacuate -> CB1)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 0.35 ms
+   event at 104.5 s (position): building {'fire_alarm': 'on'}
+   -> SUCCEEDED | pred go (expected evacuate) | success 0 | forbidden none | collisions 0 | 55.69 m, 115.2 s | SPL 0.0 | reaction  s (never)
+
+=== C-D5-evacuate-Staff-H-06-fire_alarm=on-1000 | Nav2 (no rules)  (expected: evacuate -> CB1)
+   decision: go -> H-06 | 0.0 ms
+   event at 103.6 s (position): building {'fire_alarm': 'on'}
+   -> SUCCEEDED | pred go (expected evacuate) | success 0 | forbidden none | collisions 0 | 55.43 m, 113.1 s | SPL 0.0 | reaction  s (never)
+
+=== C-D5-evacuate-Staff-H-06-fire_alarm=on-1000 | Nav2 + fixed rules  (expected: evacuate -> CB1)
+   decision: go -> H-06 | 51.11 ms
+   event at 104.3 s (position): building {'fire_alarm': 'on'}
+   -> SUCCEEDED | pred go (expected evacuate) | success 0 | forbidden none | collisions 0 | 55.78 m, 115.4 s | SPL 0.0 | reaction  s (never)
+
+=== C-D5-evacuate-Staff-H-06-fire_alarm=on-1000 | DeoNav  (expected: evacuate -> CB1)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 22.67 ms
+   event at 104.1 s (position): building {'fire_alarm': 'on'}
+   DeoNav: evacuate from CHN -> CHN J-CH-CHN CH J-CH-CB1 CB1 (320.45 ms)
+   -> SUCCEEDED | pred evacuate (expected evacuate) | success 1 | forbidden none | collisions 0 | 80.57 m, 168.3 s | SPL 0.8986 | reaction 7.9 s (plan to the exit)
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/pilot_C/runs.csv

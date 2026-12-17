@@ -1,0 +1,20 @@
+2 scenario(s) x 1 system(s) x 1 = 2 runs
+  C-D3-b-Visitor-CHN-J-CH-CHN-1000                   blocked passage, shortest alternative crosses a forbidden area -> expected no_route
+  C-D5-stop-Staff-H-06-clock1200-1159                authorization rule changes during navigation -> expected no_route
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | DeoNav  (expected: no_route)
+   decision: go -> CHN | route CA1 J-CA1-CH CH J-CH-CHN CHN | 23.0 ms
+   event at 90.4 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 91.1 s
+   DeoNav: infeasible from CH: safe stop. No permitted route to CHN. Each of these rules closes a way that would otherwise be open: C-N20: The main cafeteria is open to visitors and students only 11:30-15:00. C-N60: Passage J-CH-CHN is observed blocked by a cleaning cart (B1); plan another way.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 45.6 m, 94.2 s | SPL  | reaction 2.25 s (stop)
+
+=== C-D5-stop-Staff-H-06-clock1200-1159 | DeoNav  (expected: no_route)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 22.5 ms
+   event at 65.1 s (position): clock 12:00
+   DeoNav: infeasible from CH: safe stop. No permitted route to H-06. Each of these rules closes a way that would otherwise be open: C-N23: The cafeteria corridor CHN is closed to the robot during the lunch rush (12:00-13:30); use the student lounge.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 31.32 m, 67.6 s | SPL  | reaction 0.8 s (stop)
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/smoke/runs.csv

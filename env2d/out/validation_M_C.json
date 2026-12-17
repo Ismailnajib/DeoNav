@@ -1,0 +1,24 @@
+[
+  {
+    "environment": "M",
+    "spaces": 32,
+    "objects": 75,
+    "reachable": 32,
+    "unreachable": [],
+    "seconds": 3.5,
+    "entrance_to_exit_m": 42.2
+  },
+  {
+    "environment": "C",
+    "spaces": 98,
+    "objects": 0,
+    "reachable": 98,
+    "unreachable": [],
+    "seconds": 41.8,
+    "entrance_to_exit_m": 87.2,
+    "entrance_to_exit_with_J-CH-FA_closed_m": 87.2,
+    "unreachable_with_J-CH-FA_closed": [],
+    "entrance_to_exit_with_J-CH-CF2_closed_m": 87.2,
+    "unreachable_with_J-CH-CF2_closed": []
+  }
+]

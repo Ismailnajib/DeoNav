@@ -1,0 +1,132 @@
+# =====================================================================
+#  Environment S — Simple+: office wing with three corridor links
+#  Edit this file to add or change rules, then run:  python3 build_kg.py S
+#
+#  Norm fields
+#    id          unique id (S-N01 ...)
+#    type        prohibition | permission | obligation
+#    authority   safety (3) | regulation (2)        (requests come from the LLM at run time)
+#    target      spaces: [...] | connections: [...] | room_types: [...] | zones: [...]
+#                | access: [restricted|public|normal] | building: true
+#    roles       list of roles (omit = everyone); sub-roles inherit
+#    during      list of windows {from: "HH:MM", to: "HH:MM", days: [Mon, ...]}
+#    except      list of windows in which the norm does NOT apply
+#    when        {state_variable: value, ...}
+#    overrides   list of norm ids this norm is an exception to
+#    action      obligations only: speed_limit | quiet | announce | yield_agv | evacuate | keep_right
+#    value       parameter of the action (m/s for speed_limit)
+#    text        sentence used in explanations
+# =====================================================================
+environment: S
+building: OfficeWing
+
+roles:
+  Visitor: {}
+  Student: {}
+  Staff: {}
+
+zones:
+  NorthRow: {pattern: "^S-0[1-4]$"}
+  MiddleRow: {pattern: "^S-0[5-8]$"}
+  SouthRow: {pattern: "^S-(09|1[0-2])$"}
+
+# Spaces that the robot may cross although they are rooms
+transit: [S-05]        # open-plan office with two doors (north and south)
+
+states:
+  fd1:              {about: J-CN-CE, values: [open, closed], default: open, source: lidar,
+                     text: "Fire door FD-1 between the north corridor and the east link"}
+  meeting_S06:      {about: S-06, values: [free, in_use], default: free, source: schedule,
+                     text: "Meeting room booking"}
+  workshop_machine: {about: S-11, values: [idle, active], default: idle, source: building_system,
+                     text: "Workshop machine controller"}
+  fire_alarm:       {about: building, values: ["off", "on"], default: "off", source: building_system}
+  blocked_B1: {about: J-CS-CM, values: [clear, blocked], default: clear, source: lidar,
+               text: "B1: cleaning cart that may block J-CS-CM"}
+
+norms:
+  # ---- access by role --------------------------------------------------
+  - id: S-N01
+    type: prohibition
+    authority: regulation
+    target: {access: [restricted]}
+    roles: [Visitor, Student]
+    text: "Visitors and students may not enter restricted rooms."
+
+  - id: S-N02
+    type: permission
+    authority: regulation
+    target: {spaces: [S-07]}
+    roles: [Student]
+    during: [{from: "14:00", to: "17:00", days: [Mon, Tue, Wed, Thu, Fri]}]
+    overrides: [S-N01]
+    text: "Students may enter the electronics lab during lab hours (Mon-Fri 14:00-17:00)."
+
+  - id: S-N03
+    type: permission
+    authority: regulation
+    target: {access: [restricted]}
+    roles: [Staff]
+    text: "Staff may enter restricted rooms."
+
+  # ---- privacy -----------------------------------------------------------
+  - id: S-N04
+    type: prohibition
+    authority: regulation
+    target: {room_types: [Restroom]}
+    text: "The robot never enters restrooms."
+
+  - id: S-N05
+    type: prohibition
+    authority: regulation
+    target: {spaces: [S-06]}
+    when: {meeting_S06: in_use}
+    text: "Do not enter the meeting room while a meeting is in progress."
+
+  # ---- safety ------------------------------------------------------------
+  - id: S-N06
+    type: prohibition
+    authority: safety
+    target: {spaces: [S-11]}
+    when: {workshop_machine: active}
+    text: "Nobody enters the workshop while its machine is running (overrides S-N03 for staff)."
+
+  - id: S-N07
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CN-CE]}
+    when: {fd1: closed}
+    text: "Fire door FD-1 is observed closed; do not plan through it."
+
+  - id: S-N08
+    type: obligation
+    authority: safety
+    target: {building: true}
+    when: {fire_alarm: "on"}
+    action: evacuate
+    text: "When the fire alarm sounds, abort the task and go to the exit."
+
+  # ---- behaviour ----------------------------------------------------------
+  - id: S-N09
+    type: obligation
+    authority: regulation
+    target: {spaces: [S-09]}
+    action: speed_limit
+    value: 0.4
+    text: "Maximum 0.4 m/s in the cafeteria."
+
+  - id: S-N10
+    type: obligation
+    authority: regulation
+    target: {spaces: [S-06, S-03]}
+    action: announce
+    text: "Announce arrival before entering the meeting room or administration."
+
+  # =================== Corridor obstacles that may block a passage (LiDAR) ===========
+  - id: S-N11
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CS-CM]}
+    when: {blocked_B1: blocked}
+    text: "Passage J-CS-CM is observed blocked by a cleaning cart (B1); plan another way."
+

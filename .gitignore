@@ -1,0 +1,34 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# virtual environment (not part of the repository: create it from requirements.txt)
+.venv/
+venv/
+/bin/
+/lib/
+/lib64
+/include/
+/share/
+/etc/
+pyvenv.cfg
+
+# ROS 2 / colcon build products
+Gazebo-jazzy_ROS2_3D-Env/build/
+Gazebo-jazzy_ROS2_3D-Env/install/
+Gazebo-jazzy_ROS2_3D-Env/log/
+
+# editors, OS
+.vscode/
+.idea/
+.DS_Store
+
+# NOTE: nothing under DeoNav-Data/ is ignored: it holds the research data of the paper.

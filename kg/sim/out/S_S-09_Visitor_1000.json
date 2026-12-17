@@ -1,0 +1,67 @@
+{
+  "request": {
+    "env": "S",
+    "role": "Visitor",
+    "goal": "S-09",
+    "time": "10:00",
+    "day": "Tue",
+    "avoid": [
+      "CE"
+    ],
+    "state": [],
+    "fps": 12,
+    "speedup": 8.0
+  },
+  "status": "ok",
+  "explanation": [],
+  "route": [
+    "CS",
+    "D-S-09-CS",
+    "S-09"
+  ],
+  "gates_used": [],
+  "obligations": [
+    {
+      "norm": "S-N09",
+      "action": "speed_limit",
+      "value": 0.4,
+      "spaces": [
+        "S-09"
+      ]
+    }
+  ],
+  "closed_connections": [
+    "D-S-05-CN",
+    "D-S-05-CS",
+    "D-S-06-CM",
+    "D-S-07-CM",
+    "D-S-08-CS",
+    "D-S-01-CN",
+    "D-S-02-CN",
+    "D-S-03-CN",
+    "D-S-04-CN",
+    "D-S-10-CS",
+    "D-S-11-CS",
+    "D-S-12-CS",
+    "J-CS-CW",
+    "J-CS-CE",
+    "J-CS-CM",
+    "J-CN-CW",
+    "J-CN-CE",
+    "J-CN-CM"
+  ],
+  "metric_path_m": 3.97,
+  "planning_s": 0.009,
+  "travel_time_s": 6.4,
+  "execution": "SUCCESS",
+  "waypoints": [
+    [
+      3.25,
+      0
+    ],
+    [
+      3.25,
+      -2.5
+    ]
+  ]
+}

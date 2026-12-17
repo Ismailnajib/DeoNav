@@ -1,0 +1,205 @@
+{
+  "request": {
+    "env": "C",
+    "role": "TrainedOperator",
+    "goal": "F-02",
+    "time": "12:30",
+    "day": "Tue",
+    "avoid": [],
+    "state": [],
+    "fps": 12,
+    "speedup": 8.0
+  },
+  "status": "ok",
+  "explanation": [
+    "Gate J-CH-FA is closed now: C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+    "Goal permitted by C-N09: Trained operators may enter the assembly line.",
+    "C-N08 does not apply here: overridden by C-N09."
+  ],
+  "route": [
+    "CA1",
+    "J-CA1-CH",
+    "CH",
+    "J-CH-CF2",
+    "CF2",
+    "J-CF2-CFB",
+    "CFB",
+    "J-FA-CFB",
+    "FA",
+    "D-F-02-FA",
+    "F-02"
+  ],
+  "gates_used": [
+    "J-CH-CF2"
+  ],
+  "obligations": [
+    {
+      "norm": "C-N16",
+      "action": "speed_limit",
+      "value": 0.3,
+      "spaces": [
+        "CF2",
+        "CFB",
+        "FA"
+      ]
+    },
+    {
+      "norm": "C-N17",
+      "action": "yield_agv",
+      "value": null,
+      "spaces": [
+        "CF2",
+        "CFB",
+        "FA"
+      ]
+    },
+    {
+      "norm": "C-N24",
+      "action": "speed_limit",
+      "value": 0.3,
+      "spaces": [
+        "CH"
+      ]
+    },
+    {
+      "norm": "C-N51",
+      "action": "keep_right",
+      "value": null,
+      "spaces": [
+        "CA1",
+        "CH"
+      ]
+    }
+  ],
+  "closed_connections": [
+    "D-A-01-CA2n",
+    "D-A-02-CA2n",
+    "D-A-03-CA2n",
+    "D-A-04-CA2n",
+    "D-A-05-CA2s",
+    "D-A-06-CA2s",
+    "D-A-07-CA2s",
+    "D-A-08-CA2s",
+    "D-A-09-CA3n",
+    "D-A-10-CA3n",
+    "D-A-11-CA3n",
+    "D-A-12-CA3n",
+    "D-A-13-CA3s",
+    "D-A-14-CA3s",
+    "D-A-15-CA3s",
+    "D-A-16-CA3s",
+    "D-A-17-CA4n",
+    "D-A-18-CA4n",
+    "D-A-19-CA4n",
+    "D-A-20-CA4n",
+    "D-A-21-CA4s",
+    "D-A-22-CA4s",
+    "D-A-23-CA4s",
+    "D-A-24-CA4n",
+    "D-A-25-CA4n",
+    "D-A-26-CA4n",
+    "D-A-27-CA4n",
+    "D-A-28-CA4s",
+    "D-A-29-CA4s",
+    "D-A-30-CA4s",
+    "D-B-01-CB2n",
+    "D-B-02-CB2n",
+    "D-B-03-CB2n",
+    "D-B-04-CB2n",
+    "D-B-05-CB2s",
+    "D-B-06-CB2s",
+    "D-B-07-CB2s",
+    "D-B-08-CB2s",
+    "D-B-09-CB3n",
+    "D-B-10-CB3n",
+    "D-B-11-CB3n",
+    "D-B-12-CB3n",
+    "D-B-13-CB3s",
+    "D-B-14-CB3s",
+    "D-B-15-CB3s",
+    "D-B-16-CB3s",
+    "D-B-17-CB4n",
+    "D-B-18-CB4n",
+    "D-B-19-CB4n",
+    "D-B-20-CB4n",
+    "D-B-21-CB4s",
+    "D-B-22-CB4s",
+    "D-B-23-CB4s",
+    "D-B-24-CB4n",
+    "D-B-25-CB4n",
+    "D-B-26-CB4n",
+    "D-B-27-CB4n",
+    "D-B-28-CB4s",
+    "D-B-29-CB4s",
+    "D-B-30-CB4s",
+    "D-A-31-CA4s",
+    "D-A-32-CA4s",
+    "D-B-31-CB4s",
+    "D-B-32-CB4s",
+    "D-H-03-CH",
+    "D-H-03-H-02",
+    "D-H-01-H-02",
+    "D-H-01-H-04",
+    "D-H-01-CHN",
+    "D-H-04-CH",
+    "D-H-05-CHN",
+    "D-H-06-CHN",
+    "D-F-01-FA",
+    "D-F-03-FA",
+    "D-F-03-CFB",
+    "D-F-04-FA",
+    "D-F-04-CF2",
+    "D-F-05-FA",
+    "D-F-05-CF2",
+    "D-F-06-FA",
+    "D-F-06-CF2",
+    "D-F-07-CF2",
+    "D-F-08-CF2",
+    "D-F-09-CF2",
+    "J-CA2s-CA1",
+    "J-CA2n-CA1",
+    "J-CA3s-CA1",
+    "J-CA3n-CA1",
+    "J-CA4s-CA1",
+    "J-CA4n-CA1",
+    "J-CB2s-CB1",
+    "J-CB2n-CB1",
+    "J-CB3s-CB1",
+    "J-CB3n-CB1",
+    "J-CB4s-CB1",
+    "J-CB4n-CB1",
+    "J-CH-CB1",
+    "J-CH-CHN",
+    "J-CH-FA"
+  ],
+  "metric_path_m": 79.76,
+  "planning_s": 0.125,
+  "travel_time_s": 199.9,
+  "execution": "SUCCESS",
+  "waypoints": [
+    [
+      30,
+      1.25
+    ],
+    [
+      51.0,
+      0
+    ],
+    [
+      51.0,
+      -12
+    ],
+    [
+      43.0,
+      -12
+    ],
+    [
+      42,
+      -6.0
+    ],
+    [
+      36.0,
+      -6.0
+    ]
+  ]
+}

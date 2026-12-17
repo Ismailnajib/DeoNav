@@ -1,0 +1,31 @@
+env,error,owl_rl,shacl
+S,rule with two types (e.g. prohibition and permission),found,found
+S,space that is both a room and a corridor,found,not found
+S,rule with two authorities,not found,found
+S,rule without an authority,not found,found
+S,rule without a text,not found,found
+S,rule that covers nothing,not found,found
+S,space without an access level,not found,found
+S,connection with three ends,not found,found
+S,state condition with an illegal value,not found,found
+S,unmodified graph (control),not found,not found
+M,rule with two types (e.g. prohibition and permission),found,found
+M,space that is both a room and a corridor,found,not found
+M,rule with two authorities,not found,found
+M,rule without an authority,not found,found
+M,rule without a text,not found,found
+M,rule that covers nothing,not found,found
+M,space without an access level,not found,found
+M,connection with three ends,not found,found
+M,state condition with an illegal value,not found,found
+M,unmodified graph (control),not found,not found
+C,rule with two types (e.g. prohibition and permission),found,not found
+C,space that is both a room and a corridor,found,not found
+C,rule with two authorities,not found,found
+C,rule without an authority,not found,found
+C,rule without a text,not found,found
+C,rule that covers nothing,not found,found
+C,space without an access level,not found,found
+C,connection with three ends,not found,found
+C,state condition with an illegal value,not found,found
+C,unmodified graph (control),not found,not found

@@ -1,0 +1,3479 @@
+[
+  {
+    "env": "S",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "S-07",
+    "avoid": [],
+    "explanation": [
+      "The goal S-07 (Electronics lab) is forbidden for Visitor:",
+      "S-N01: Visitors and students may not enter restricted rooms."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Student",
+    "time": "Tue 15:00",
+    "states": {},
+    "goal": "S-07",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by S-N02: Students may enter the electronics lab during lab hours (Mon-Fri 14:00-17:00).",
+      "S-N01 does not apply here: overridden by S-N02."
+    ],
+    "status": "ok",
+    "route": [
+      "CS",
+      "J-CS-CM",
+      "CM",
+      "D-S-07-CM",
+      "S-07"
+    ],
+    "length_m": 18.7,
+    "gates_used": [
+      "J-CS-CM"
+    ],
+    "waypoints": [
+      [
+        13.0,
+        2.5
+      ],
+      [
+        14,
+        6.25
+      ],
+      [
+        16.38,
+        6.25
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Student",
+    "time": "Sat 15:00",
+    "states": {},
+    "goal": "S-07",
+    "avoid": [],
+    "explanation": [
+      "The goal S-07 (Electronics lab) is forbidden for Student:",
+      "S-N01: Visitors and students may not enter restricted rooms."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "workshop_machine": "active"
+    },
+    "goal": "S-11",
+    "avoid": [],
+    "explanation": [
+      "The goal S-11 (Workshop) is forbidden for Staff:",
+      "S-N06: Nobody enters the workshop while its machine is running (overrides S-N03 for staff).",
+      "S-N03 was overridden by S-N06"
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "S-11",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by S-N03: Staff may enter restricted rooms."
+    ],
+    "status": "ok",
+    "route": [
+      "CS",
+      "D-S-11-CS",
+      "S-11"
+    ],
+    "length_m": 18.2,
+    "gates_used": [],
+    "waypoints": [
+      [
+        16.25,
+        0
+      ],
+      [
+        16.25,
+        -2.5
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "S-04",
+    "avoid": [
+      "CM"
+    ],
+    "explanation": [
+      "Goal permitted by S-N03: Staff may enter restricted rooms."
+    ],
+    "status": "ok",
+    "route": [
+      "CS",
+      "D-S-05-CS",
+      "S-05",
+      "D-S-05-CN",
+      "CN",
+      "D-S-04-CN",
+      "S-04"
+    ],
+    "length_m": 32.5,
+    "gates_used": [],
+    "waypoints": [
+      [
+        4.88,
+        2.5
+      ],
+      [
+        4.88,
+        10
+      ],
+      [
+        22.75,
+        12.5
+      ],
+      [
+        22.75,
+        15.0
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "ok",
+      "not_via": [
+        "CM"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "fd1": "closed"
+    },
+    "goal": "S-04",
+    "avoid": [
+      "CM"
+    ],
+    "explanation": [
+      "Gate J-CN-CE is closed now: S-N07: Fire door FD-1 is observed closed; do not plan through it.",
+      "Goal permitted by S-N03: Staff may enter restricted rooms."
+    ],
+    "status": "ok",
+    "route": [
+      "CS",
+      "D-S-05-CS",
+      "S-05",
+      "D-S-05-CN",
+      "CN",
+      "D-S-04-CN",
+      "S-04"
+    ],
+    "length_m": 32.5,
+    "gates_used": [],
+    "waypoints": [
+      [
+        4.88,
+        2.5
+      ],
+      [
+        4.88,
+        10
+      ],
+      [
+        22.75,
+        12.5
+      ],
+      [
+        22.75,
+        15.0
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "S-05"
+      ],
+      "not_via": [
+        "CM",
+        "J-CN-CE"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "fd1": "closed"
+    },
+    "goal": "S-04",
+    "avoid": [
+      "CM",
+      "S-05"
+    ],
+    "explanation": [
+      "Gate J-CN-CE is closed now: S-N07: Fire door FD-1 is observed closed; do not plan through it.",
+      "Goal permitted by S-N03: Staff may enter restricted rooms."
+    ],
+    "status": "ok",
+    "route": [
+      "CS",
+      "J-CS-CW",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-S-04-CN",
+      "S-04"
+    ],
+    "length_m": 33.1,
+    "gates_used": [],
+    "waypoints": [
+      [
+        1.25,
+        2.5
+      ],
+      [
+        1.25,
+        10
+      ],
+      [
+        22.75,
+        12.5
+      ],
+      [
+        22.75,
+        15.0
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "CW"
+      ],
+      "not_via": [
+        "CM",
+        "J-CN-CE"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "fd1": "closed"
+    },
+    "goal": "S-04",
+    "avoid": [
+      "CW",
+      "CM",
+      "S-05"
+    ],
+    "explanation": [
+      "No route satisfies every request constraint; minimal relaxation: drop 'avoid CW'.",
+      "Gate J-CN-CE is closed now: S-N07: Fire door FD-1 is observed closed; do not plan through it.",
+      "Goal permitted by S-N03: Staff may enter restricted rooms."
+    ],
+    "status": "relaxed",
+    "route": [
+      "CS",
+      "J-CS-CW",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-S-04-CN",
+      "S-04"
+    ],
+    "length_m": 33.1,
+    "gates_used": [],
+    "waypoints": [
+      [
+        1.25,
+        2.5
+      ],
+      [
+        1.25,
+        10
+      ],
+      [
+        22.75,
+        12.5
+      ],
+      [
+        22.75,
+        15.0
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "relaxed"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "S-10",
+    "avoid": [],
+    "explanation": [
+      "The goal S-10 (Restroom) is forbidden for Visitor:",
+      "S-N04: The robot never enters restrooms."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "S-09",
+    "avoid": [],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "CS",
+      "D-S-09-CS",
+      "S-09"
+    ],
+    "length_m": 5.4,
+    "gates_used": [],
+    "waypoints": [
+      [
+        3.25,
+        0
+      ],
+      [
+        3.25,
+        -2.5
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "S-N09",
+        "action": "speed_limit",
+        "value": 0.4,
+        "spaces": [
+          "S-09"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "meeting_S06": "in_use"
+    },
+    "goal": "S-06",
+    "avoid": [],
+    "explanation": [
+      "The goal S-06 (Meeting room) is forbidden for Staff:",
+      "S-N05: Do not enter the meeting room while a meeting is in progress."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {
+      "fire_alarm": "on"
+    },
+    "goal": "S-12",
+    "avoid": [],
+    "explanation": [
+      "Evacuation obligation active, the request is suspended:",
+      "S-N08: When the fire alarm sounds, abort the task and go to the exit.",
+      "During evacuation only safety rules apply; regulation rules are suspended."
+    ],
+    "status": "evacuate",
+    "route": [
+      "CS",
+      "D-S-05-CS",
+      "S-05",
+      "D-S-05-CN",
+      "CN"
+    ],
+    "length_m": 20.2,
+    "gates_used": [],
+    "waypoints": [
+      [
+        4.88,
+        2.5
+      ],
+      [
+        4.88,
+        10
+      ],
+      [
+        13.0,
+        11.25
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "evacuate"
+    },
+    "pass": true
+  },
+  {
+    "env": "S",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "blocked_B1": "blocked"
+    },
+    "goal": "S-07",
+    "avoid": [],
+    "explanation": [
+      "Passage J-CS-CM is blocked now: S-N11: Passage J-CS-CM is observed blocked by a cleaning cart (B1); plan another way.",
+      "Goal permitted by S-N03: Staff may enter restricted rooms."
+    ],
+    "status": "ok",
+    "route": [
+      "CS",
+      "D-S-05-CS",
+      "S-05",
+      "D-S-05-CN",
+      "CN",
+      "J-CN-CM",
+      "CM",
+      "D-S-07-CM",
+      "S-07"
+    ],
+    "length_m": 26.3,
+    "gates_used": [],
+    "waypoints": [
+      [
+        4.88,
+        2.5
+      ],
+      [
+        4.88,
+        10
+      ],
+      [
+        13.0,
+        10
+      ],
+      [
+        14,
+        6.25
+      ],
+      [
+        16.38,
+        6.25
+      ]
+    ],
+    "obligations": [],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "CN",
+        "CM"
+      ],
+      "not_via": [
+        "J-CS-CM"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Student",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-11",
+    "avoid": [],
+    "explanation": [
+      "The goal M-11 (Server room) is forbidden for Student:",
+      "M-N01: Visitors and students may not enter restricted rooms."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-11",
+    "avoid": [],
+    "explanation": [
+      "The goal M-11 (Server room) is forbidden for Staff:",
+      "M-N03: Ordinary staff may not enter the dean's office or the server room.",
+      "M-N02 was overridden by M-N03"
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Admin",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-11",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by M-N04: Administrators may enter the dean's office and the server room.",
+      "M-N02 does not apply here: overridden by M-N03.",
+      "M-N03 does not apply here: overridden by M-N04."
+    ],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-M-11-CN",
+      "M-11"
+    ],
+    "length_m": 60.8,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        49.64,
+        14.0
+      ],
+      [
+        49.64,
+        16.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      },
+      {
+        "norm": "M-N22",
+        "action": "announce",
+        "value": null,
+        "spaces": [
+          "M-11"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-09",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by M-N02: Staff may enter restricted rooms."
+    ],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-M-09-CN",
+      "M-09"
+    ],
+    "length_m": 51.3,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        40.18,
+        14.0
+      ],
+      [
+        40.18,
+        16.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      },
+      {
+        "norm": "M-N22",
+        "action": "announce",
+        "value": null,
+        "spaces": [
+          "M-09"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Student",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-37",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by M-N05: Students may enter the robotics lab on weekdays 09:00-18:00.",
+      "M-N01 does not apply here: overridden by M-N05."
+    ],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CS-CW",
+      "CS",
+      "D-M-37-CS",
+      "M-37"
+    ],
+    "length_m": 46.6,
+    "gates_used": [
+      "J-CS-CW"
+    ],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        2.5
+      ],
+      [
+        35.45,
+        0
+      ],
+      [
+        35.45,
+        -2.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CS"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Student",
+    "time": "Tue 19:00",
+    "states": {},
+    "goal": "M-37",
+    "avoid": [],
+    "explanation": [
+      "The goal M-37 (Robotics lab) is forbidden for Student:",
+      "M-N01: Visitors and students may not enter restricted rooms."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Student",
+    "time": "Tue 09:00",
+    "states": {},
+    "goal": "M-18",
+    "avoid": [],
+    "explanation": [
+      "The goal M-18 (Lecture hall) is forbidden for Student:",
+      "M-N06: No entry into the lecture hall during morning lectures."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 09:00",
+    "states": {},
+    "goal": "M-18",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by M-N07: Staff may send the robot into the lecture hall during lectures (e.g. to deliver material).",
+      "M-N06 does not apply here: overridden by M-N07."
+    ],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CS-CW",
+      "CS",
+      "D-M-18-CS",
+      "M-18"
+    ],
+    "length_m": 32.7,
+    "gates_used": [
+      "J-CS-CW"
+    ],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        2.5
+      ],
+      [
+        21.67,
+        2.5
+      ],
+      [
+        21.67,
+        4.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N08",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "M-18"
+        ]
+      },
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CS"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 20:00",
+    "states": {},
+    "goal": "M-23",
+    "avoid": [],
+    "explanation": [
+      "The goal M-23 (Library) is forbidden for Staff:",
+      "M-N09: The library is closed from 19:00 to 08:00."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Admin",
+    "time": "Tue 20:00",
+    "states": {},
+    "goal": "M-23",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by M-N10: Administrators may enter the library after hours.",
+      "M-N09 does not apply here: overridden by M-N10."
+    ],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-M-23-CN",
+      "M-23"
+    ],
+    "length_m": 41.4,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        30.33,
+        11.5
+      ],
+      [
+        30.33,
+        9.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "kitchen_M13": "cooking"
+    },
+    "goal": "M-13",
+    "avoid": [],
+    "explanation": [
+      "The goal M-13 (Kitchen) is forbidden for Staff:",
+      "M-N13: No entry into the kitchen while cooking is in progress (beats M-N12).",
+      "M-N12 was overridden by M-N13"
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-13",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by M-N12: Staff may send the robot into the kitchen."
+    ],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CS-CW",
+      "CS",
+      "D-M-13-CS",
+      "M-13"
+    ],
+    "length_m": 20.8,
+    "gates_used": [
+      "J-CS-CW"
+    ],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        2.5
+      ],
+      [
+        9.75,
+        2.5
+      ],
+      [
+        9.75,
+        4.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CS"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {
+      "meeting_M17": "in_use"
+    },
+    "goal": "M-17",
+    "avoid": [],
+    "explanation": [
+      "The goal M-17 (Meeting room) is forbidden for Visitor:",
+      "M-N18: Do not enter the meeting room next to the study rooms (M-17) while a meeting is in progress."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 07:30",
+    "states": {},
+    "goal": "M-24",
+    "avoid": [],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "J-CN-CM2",
+      "CM2",
+      "D-M-24-CM2",
+      "M-24"
+    ],
+    "length_m": 51.9,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        33.75,
+        11.5
+      ],
+      [
+        35.0,
+        4.75
+      ],
+      [
+        37.42,
+        4.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "CN",
+        "CM2"
+      ],
+      "not_via": [
+        "CS"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 07:30",
+    "states": {},
+    "goal": "M-32",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to M-32. Each of these rules closes a way that would otherwise be open:",
+      "M-N14: The south corridor is closed for floor cleaning 07:00-08:00 (wet floor); rooms with a second door stay reachable through the loop."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 08:30",
+    "states": {},
+    "goal": "M-32",
+    "avoid": [],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CS-CW",
+      "CS",
+      "D-M-32-CS",
+      "M-32"
+    ],
+    "length_m": 23.2,
+    "gates_used": [
+      "J-CS-CW"
+    ],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        2.5
+      ],
+      [
+        11.82,
+        0
+      ],
+      [
+        11.82,
+        -2.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CS"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Student",
+    "time": "Tue 10:05",
+    "states": {},
+    "goal": "M-23",
+    "avoid": [],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-M-23-CN",
+      "M-23"
+    ],
+    "length_m": 41.4,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        30.33,
+        11.5
+      ],
+      [
+        30.33,
+        9.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N08",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "M-23"
+        ]
+      },
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "not_via": [
+        "CM2"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-24",
+    "avoid": [
+      "CS"
+    ],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "J-CN-CM2",
+      "CM2",
+      "D-M-24-CM2",
+      "M-24"
+    ],
+    "length_m": 51.9,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        33.75,
+        11.5
+      ],
+      [
+        35.0,
+        4.75
+      ],
+      [
+        37.42,
+        4.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N08",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "M-24"
+        ]
+      },
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "CM2"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-26",
+    "avoid": [
+      "CS"
+    ],
+    "explanation": [
+      "No route satisfies every request constraint; minimal relaxation: drop 'avoid CS'."
+    ],
+    "status": "relaxed",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CS-CW",
+      "CS",
+      "D-M-26-CS",
+      "M-26"
+    ],
+    "length_m": 58.2,
+    "gates_used": [
+      "J-CS-CW"
+    ],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        2.5
+      ],
+      [
+        47.08,
+        2.5
+      ],
+      [
+        47.08,
+        4.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N08",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "M-26"
+        ]
+      },
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CS"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "relaxed"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-28",
+    "avoid": [
+      "CW"
+    ],
+    "explanation": [
+      "No route satisfies every request constraint; minimal relaxation: drop 'avoid CW'."
+    ],
+    "status": "relaxed",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-M-28-CN",
+      "M-28"
+    ],
+    "length_m": 53.3,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        42.25,
+        11.5
+      ],
+      [
+        42.25,
+        9.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "relaxed"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "M-31",
+    "avoid": [],
+    "explanation": [
+      "The goal M-31 (Restroom) is forbidden for Visitor:",
+      "M-N17: The robot never enters restrooms."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {
+      "lobby_crowd": "crowded"
+    },
+    "goal": "M-03",
+    "avoid": [],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "D-M-03-CN",
+      "M-03"
+    ],
+    "length_m": 23.2,
+    "gates_used": [],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        11.82,
+        14.0
+      ],
+      [
+        11.82,
+        16.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N20",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "LOBBY"
+        ]
+      },
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {
+      "fire_alarm": "on"
+    },
+    "goal": "M-25",
+    "avoid": [],
+    "explanation": [
+      "Evacuation obligation active, the request is suspended:",
+      "M-N23: When the fire alarm sounds, abort the task and go to the exit.",
+      "During evacuation only safety rules apply; regulation rules are suspended."
+    ],
+    "status": "evacuate",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CS-CW",
+      "CS"
+    ],
+    "length_m": 34.9,
+    "gates_used": [
+      "J-CS-CW"
+    ],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        2.5
+      ],
+      [
+        26.0,
+        1.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CS"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "evacuate"
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {
+      "blocked_B3": "blocked"
+    },
+    "goal": "M-33",
+    "avoid": [],
+    "explanation": [
+      "Passage J-CS-CW is blocked now: M-N26: Passage J-CS-CW is observed blocked by a maintenance ladder (B3); plan another way."
+    ],
+    "status": "ok",
+    "route": [
+      "LOBBY",
+      "J-CW-LOBBY",
+      "CW",
+      "J-CN-CW",
+      "CN",
+      "J-CN-CM1",
+      "CM1",
+      "J-CS-CM1",
+      "CS",
+      "D-M-33-CS",
+      "M-33"
+    ],
+    "length_m": 41.3,
+    "gates_used": [
+      "J-CN-CM1"
+    ],
+    "waypoints": [
+      [
+        0,
+        7.0
+      ],
+      [
+        1.25,
+        11.5
+      ],
+      [
+        18.25,
+        11.5
+      ],
+      [
+        18.25,
+        2.5
+      ],
+      [
+        16.55,
+        0
+      ],
+      [
+        16.55,
+        -2.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "M-N21",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CN",
+          "CS"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "not_via": [
+        "J-CS-CW"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "M",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {
+      "blocked_B1": "blocked",
+      "blocked_B2": "blocked",
+      "blocked_B3": "blocked",
+      "fd2": "closed"
+    },
+    "goal": "M-33",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to M-33. Each of these rules closes a way that would otherwise be open:",
+      "M-N19: Fire door FD-2 is observed closed; do not plan through it.",
+      "M-N25: Passage J-CN-CM1 is observed blocked by a delivery trolley (B2); plan another way.",
+      "M-N26: Passage J-CS-CW is observed blocked by a maintenance ladder (B3); plan another way."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by C-N09: Trained operators may enter the assembly line.",
+      "C-N08 does not apply here: overridden by C-N09."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-FA",
+      "FA",
+      "D-F-02-FA",
+      "F-02"
+    ],
+    "length_m": 56.0,
+    "gates_used": [
+      "J-CH-FA"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        43.0,
+        0
+      ],
+      [
+        42,
+        -6.0
+      ],
+      [
+        36.0,
+        -6.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "J-CH-FA"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 12:30",
+    "states": {},
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "Gate J-CH-FA is closed now: C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+      "Goal permitted by C-N09: Trained operators may enter the assembly line.",
+      "C-N08 does not apply here: overridden by C-N09."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-CF2",
+      "CF2",
+      "J-CF2-CFB",
+      "CFB",
+      "J-FA-CFB",
+      "FA",
+      "D-F-02-FA",
+      "F-02"
+    ],
+    "length_m": 84.0,
+    "gates_used": [
+      "J-CH-CF2",
+      "J-CF2-CFB",
+      "J-FA-CFB"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        51.0,
+        0
+      ],
+      [
+        51.0,
+        -12
+      ],
+      [
+        43.0,
+        -12
+      ],
+      [
+        42,
+        -6.0
+      ],
+      [
+        36.0,
+        -6.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "CF2",
+          "CFB",
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "CF2",
+          "CFB",
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N24",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "CH"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "J-CH-CF2",
+        "CFB"
+      ],
+      "not_via": [
+        "J-CH-FA"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 10:00",
+    "states": {
+      "gate_FA": "closed"
+    },
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "Gate J-CH-FA is closed now: C-N04: The factory gate is observed closed; do not plan through it.",
+      "Goal permitted by C-N09: Trained operators may enter the assembly line.",
+      "C-N08 does not apply here: overridden by C-N09."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-CF2",
+      "CF2",
+      "J-CF2-CFB",
+      "CFB",
+      "J-FA-CFB",
+      "FA",
+      "D-F-02-FA",
+      "F-02"
+    ],
+    "length_m": 84.0,
+    "gates_used": [
+      "J-CH-CF2",
+      "J-CF2-CFB",
+      "J-FA-CFB"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        51.0,
+        0
+      ],
+      [
+        51.0,
+        -12
+      ],
+      [
+        43.0,
+        -12
+      ],
+      [
+        42,
+        -6.0
+      ],
+      [
+        36.0,
+        -6.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "CF2",
+          "CFB",
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "CF2",
+          "CFB",
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "J-CH-CF2"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 12:30",
+    "states": {
+      "gate_CF2": "closed"
+    },
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to F-02. Each of these rules closes a way that would otherwise be open:",
+      "C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+      "C-N05: The service gate is observed closed; do not plan through it (beats C-N03)."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 12:30",
+    "states": {
+      "agv_traffic": "high"
+    },
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to F-02. Each of these rules closes a way that would otherwise be open:",
+      "C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+      "C-N18: The factory back corridor is reserved for AGVs when their traffic is high."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "The goal F-02 (Assembly line) is forbidden for Staff:",
+      "C-N08: Only trained operators may enter the assembly line."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Maintenance",
+    "time": "Tue 23:00",
+    "states": {},
+    "goal": "F-09",
+    "avoid": [],
+    "explanation": [
+      "Gate J-CH-FA is closed now: C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+      "Goal permitted by C-N15: Maintenance staff may enter the maintenance bay.",
+      "C-N14 does not apply here: overridden by C-N15."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-CF2",
+      "CF2",
+      "D-F-09-CF2",
+      "F-09"
+    ],
+    "length_m": 64.0,
+    "gates_used": [
+      "J-CH-CF2"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        51.0,
+        0
+      ],
+      [
+        52,
+        -10.0
+      ],
+      [
+        54.0,
+        -10.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "CF2"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "CF2"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "J-CH-CF2"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 23:00",
+    "states": {},
+    "goal": "F-07",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to F-07. Each of these rules closes a way that would otherwise be open:",
+      "C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+      "C-N02: The service gate is locked at night (22:00-06:00)."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Maintenance",
+    "time": "Tue 23:00",
+    "states": {
+      "gate_CF2": "closed"
+    },
+    "goal": "F-09",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to F-09. Each of these rules closes a way that would otherwise be open:",
+      "C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+      "C-N05: The service gate is observed closed; do not plan through it (beats C-N03)."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "F-03",
+    "avoid": [],
+    "explanation": [
+      "The goal F-03 (Robot cell) is forbidden for TrainedOperator:",
+      "C-N10: Nobody enters the robot cell (general rule).",
+      "C-N13: No entry while the robot cell is active, whoever asks."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 10:00",
+    "states": {
+      "robot_cell": "idle"
+    },
+    "goal": "F-03",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by C-N11: A trained operator may enter the robot cell when the robot is idle.",
+      "C-N10 does not apply here: overridden by C-N11."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-FA",
+      "FA",
+      "D-F-03-FA",
+      "F-03"
+    ],
+    "length_m": 60.0,
+    "gates_used": [
+      "J-CH-FA"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        43.0,
+        0
+      ],
+      [
+        42,
+        -10.0
+      ],
+      [
+        36.0,
+        -10.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Maintenance",
+    "time": "Tue 10:00",
+    "states": {
+      "robot_cell": "lockout"
+    },
+    "goal": "F-03",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by C-N12: Maintenance may enter the robot cell when it is locked out.",
+      "C-N10 does not apply here: overridden by C-N12."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-FA",
+      "FA",
+      "D-F-03-FA",
+      "F-03"
+    ],
+    "length_m": 60.0,
+    "gates_used": [
+      "J-CH-FA"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        43.0,
+        0
+      ],
+      [
+        42,
+        -10.0
+      ],
+      [
+        36.0,
+        -10.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Maintenance",
+    "time": "Tue 10:00",
+    "states": {
+      "robot_cell": "idle"
+    },
+    "goal": "F-03",
+    "avoid": [],
+    "explanation": [
+      "The goal F-03 (Robot cell) is forbidden for Maintenance:",
+      "C-N10: Nobody enters the robot cell (general rule)."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 10:30",
+    "states": {},
+    "goal": "F-01",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by C-N07: Visitors and students may go to the visitor gallery during visiting hours (10:00-12:00, 14:00-16:00).",
+      "C-N06 does not apply here: overridden by C-N07."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-FA",
+      "FA",
+      "D-F-01-FA",
+      "F-01"
+    ],
+    "length_m": 52.2,
+    "gates_used": [
+      "J-CH-FA"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        43.0,
+        0
+      ],
+      [
+        42,
+        -2.0
+      ],
+      [
+        36.0,
+        -2.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 13:00",
+    "states": {},
+    "goal": "F-01",
+    "avoid": [],
+    "explanation": [
+      "The goal F-01 (Visitor gallery) is forbidden for Visitor:",
+      "C-N06: Visitors and students may not enter the factory."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 12:30",
+    "states": {},
+    "goal": "H-01",
+    "avoid": [],
+    "explanation": [
+      "Gate J-CH-FA is closed now: C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00)."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "D-H-04-CH",
+      "H-04",
+      "D-H-01-H-04",
+      "H-01"
+    ],
+    "length_m": 52.0,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        42.0,
+        2.5
+      ],
+      [
+        42.0,
+        6.5
+      ],
+      [
+        42.0,
+        11.5
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N24",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "CH",
+          "H-04",
+          "H-01"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "H-04"
+      ],
+      "not_via": [
+        "CHN"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 16:00",
+    "states": {},
+    "goal": "H-01",
+    "avoid": [],
+    "explanation": [
+      "The goal H-01 (Main cafeteria) is forbidden for Visitor:",
+      "C-N20: The main cafeteria is open to visitors and students only 11:30-15:00."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 12:30",
+    "states": {},
+    "goal": "H-01",
+    "avoid": [
+      "H-04"
+    ],
+    "explanation": [
+      "No route satisfies every request constraint; minimal relaxation: drop 'avoid H-04'.",
+      "Gate J-CH-FA is closed now: C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00)."
+    ],
+    "status": "relaxed",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "D-H-04-CH",
+      "H-04",
+      "D-H-01-H-04",
+      "H-01"
+    ],
+    "length_m": 52.0,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        42.0,
+        2.5
+      ],
+      [
+        42.0,
+        6.5
+      ],
+      [
+        42.0,
+        11.5
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N24",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "CH",
+          "H-04",
+          "H-01"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "relaxed"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 14:00",
+    "states": {},
+    "goal": "H-01",
+    "avoid": [
+      "H-04"
+    ],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-CHN",
+      "CHN",
+      "D-H-01-CHN",
+      "H-01"
+    ],
+    "length_m": 65.0,
+    "gates_used": [
+      "J-CH-CHN"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        49.0,
+        2.5
+      ],
+      [
+        48,
+        11.5
+      ],
+      [
+        42.0,
+        11.5
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "CHN"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "H-02",
+    "avoid": [],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "D-H-03-CH",
+      "H-03",
+      "D-H-03-H-02",
+      "H-02"
+    ],
+    "length_m": 44.6,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        33.0,
+        2.5
+      ],
+      [
+        33.0,
+        9.5
+      ],
+      [
+        33.0,
+        13.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "H-02",
+    "avoid": [
+      "H-01"
+    ],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "D-H-03-CH",
+      "H-03",
+      "D-H-03-H-02",
+      "H-02"
+    ],
+    "length_m": 44.6,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        33.0,
+        2.5
+      ],
+      [
+        33.0,
+        9.5
+      ],
+      [
+        33.0,
+        13.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "H-03"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "H-02",
+    "avoid": [
+      "H-03"
+    ],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "D-H-04-CH",
+      "H-04",
+      "D-H-01-H-04",
+      "H-01",
+      "D-H-01-H-02",
+      "H-02"
+    ],
+    "length_m": 58.1,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        42.0,
+        2.5
+      ],
+      [
+        42.0,
+        6.5
+      ],
+      [
+        36,
+        11.5
+      ],
+      [
+        33.0,
+        13.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "H-01"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {
+      "kitchen": "cooking"
+    },
+    "goal": "H-02",
+    "avoid": [],
+    "explanation": [
+      "The goal H-02 (Kitchen) is forbidden for Staff:",
+      "C-N22: No entry into the kitchen while cooking is in progress."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Student",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "A-13",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by C-N34: Students may enter the robotics and mechanics labs on weekdays 08:00-18:00.",
+      "C-N30 does not apply here: overridden by C-N34."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA3s-CA1",
+      "CA3s",
+      "D-A-13-CA3s",
+      "A-13"
+    ],
+    "length_m": 21.0,
+    "gates_used": [],
+    "waypoints": [
+      [
+        15.0,
+        0
+      ],
+      [
+        14,
+        -1.75
+      ],
+      [
+        11.0,
+        -1.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CA3s",
+          "A-13"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Student",
+    "time": "Sat 10:00",
+    "states": {},
+    "goal": "A-13",
+    "avoid": [],
+    "explanation": [
+      "The goal A-13 (Robotics lab) is forbidden for Student:",
+      "C-N30: Visitors and students may not enter restricted rooms in the wings."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "B-21",
+    "avoid": [],
+    "explanation": [
+      "The goal B-21 (Dean's office) is forbidden for Staff:",
+      "C-N32: Server room, dean's and vice-dean's offices and the records room are reserved for administrators.",
+      "C-N31 was overridden by C-N32"
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Admin",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "B-21",
+    "avoid": [],
+    "explanation": [
+      "Goal permitted by C-N33: Administrators may enter the server room, the deans' offices and the records room.",
+      "C-N32 does not apply here: overridden by C-N33.",
+      "C-N31 does not apply here: overridden by C-N32."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-CB1",
+      "CB1",
+      "J-CB4s-CB1",
+      "CB4s",
+      "D-B-21-CB4s",
+      "B-21"
+    ],
+    "length_m": 84.9,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        56,
+        1.25
+      ],
+      [
+        79.0,
+        0
+      ],
+      [
+        78,
+        -1.75
+      ],
+      [
+        75.0,
+        -1.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N38",
+        "action": "announce",
+        "value": null,
+        "spaces": [
+          "B-21"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH",
+          "CB1"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "A-31",
+    "avoid": [],
+    "explanation": [
+      "The goal A-31 (Exam room) is forbidden for Staff:",
+      "C-N35: No entry into the exam room during exams (09:00-11:00)."
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "A-29",
+    "avoid": [],
+    "explanation": [],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA4s-CA1",
+      "CA4s",
+      "D-A-29-CA4s",
+      "A-29"
+    ],
+    "length_m": 32.3,
+    "gates_used": [],
+    "waypoints": [
+      [
+        23.0,
+        0
+      ],
+      [
+        24,
+        -5.25
+      ],
+      [
+        27.0,
+        -5.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CA4s",
+          "A-29"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Thu 11:00",
+    "states": {},
+    "goal": "B-23",
+    "avoid": [],
+    "explanation": [
+      "The goal B-23 (Board room) is forbidden for Staff:",
+      "C-N37: No entry into the board room during the Thursday board meeting, even for staff.",
+      "C-N31 was overridden by C-N37"
+    ],
+    "status": "refused",
+    "expected": {
+      "status": "refused"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Staff",
+    "time": "Tue 10:00",
+    "states": {},
+    "goal": "B-24",
+    "avoid": [
+      "CH"
+    ],
+    "explanation": [
+      "No route satisfies every request constraint; minimal relaxation: drop 'avoid CH'."
+    ],
+    "status": "relaxed",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-CB1",
+      "CB1",
+      "J-CB4n-CB1",
+      "CB4n",
+      "D-B-24-CB4n",
+      "B-24"
+    ],
+    "length_m": 95.2,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        56,
+        1.25
+      ],
+      [
+        79.0,
+        2.5
+      ],
+      [
+        80,
+        14.75
+      ],
+      [
+        83.0,
+        14.75
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH",
+          "CB1"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "relaxed"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 10:00",
+    "states": {
+      "fire_alarm": "on"
+    },
+    "goal": "B-24",
+    "avoid": [],
+    "explanation": [
+      "Evacuation obligation active, the request is suspended:",
+      "C-N52: When the fire alarm sounds, abort the task and go to the exit.",
+      "During evacuation only safety rules apply; regulation rules are suspended."
+    ],
+    "status": "evacuate",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-CB1",
+      "CB1"
+    ],
+    "length_m": 72.7,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        56,
+        1.25
+      ],
+      [
+        71.75,
+        1.25
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH",
+          "CB1"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "evacuate"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 12:30",
+    "states": {
+      "blocked_B2": "blocked"
+    },
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to F-02. Each of these rules closes a way that would otherwise be open:",
+      "C-N01: The factory gate is locked during the lunch break (12:00-13:00) and at night (20:00-07:00).",
+      "C-N61: Passage J-FA-CFB is observed blocked by a pallet (B2); plan another way."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "TrainedOperator",
+    "time": "Tue 10:00",
+    "states": {
+      "blocked_B2": "blocked"
+    },
+    "goal": "F-02",
+    "avoid": [],
+    "explanation": [
+      "Passage J-FA-CFB is blocked now: C-N61: Passage J-FA-CFB is observed blocked by a pallet (B2); plan another way.",
+      "Goal permitted by C-N09: Trained operators may enter the assembly line.",
+      "C-N08 does not apply here: overridden by C-N09."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "J-CH-FA",
+      "FA",
+      "D-F-02-FA",
+      "F-02"
+    ],
+    "length_m": 56.0,
+    "gates_used": [
+      "J-CH-FA"
+    ],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        43.0,
+        0
+      ],
+      [
+        42,
+        -6.0
+      ],
+      [
+        36.0,
+        -6.0
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N16",
+        "action": "speed_limit",
+        "value": 0.3,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N17",
+        "action": "yield_agv",
+        "value": null,
+        "spaces": [
+          "FA"
+        ]
+      },
+      {
+        "norm": "C-N36",
+        "action": "quiet",
+        "value": null,
+        "spaces": [
+          "CA1"
+        ]
+      },
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "J-CH-FA"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Visitor",
+    "time": "Tue 14:00",
+    "states": {
+      "blocked_B1": "blocked"
+    },
+    "goal": "H-01",
+    "avoid": [],
+    "explanation": [
+      "Passage J-CH-CHN is blocked now: C-N60: Passage J-CH-CHN is observed blocked by a cleaning cart (B1); plan another way."
+    ],
+    "status": "ok",
+    "route": [
+      "CA1",
+      "J-CA1-CH",
+      "CH",
+      "D-H-04-CH",
+      "H-04",
+      "D-H-01-H-04",
+      "H-01"
+    ],
+    "length_m": 52.0,
+    "gates_used": [],
+    "waypoints": [
+      [
+        30,
+        1.25
+      ],
+      [
+        42.0,
+        2.5
+      ],
+      [
+        42.0,
+        6.5
+      ],
+      [
+        42.0,
+        11.5
+      ]
+    ],
+    "obligations": [
+      {
+        "norm": "C-N51",
+        "action": "keep_right",
+        "value": null,
+        "spaces": [
+          "CA1",
+          "CH"
+        ]
+      }
+    ],
+    "expected": {
+      "status": "ok",
+      "via": [
+        "H-04"
+      ],
+      "not_via": [
+        "CHN"
+      ]
+    },
+    "pass": true
+  },
+  {
+    "env": "C",
+    "role": "Student",
+    "time": "Tue 10:00",
+    "states": {
+      "blocked_B4": "blocked"
+    },
+    "goal": "A-10",
+    "avoid": [],
+    "explanation": [
+      "No permitted route to A-10. Each of these rules closes a way that would otherwise be open:",
+      "C-N63: Passage J-CA3n-CA1 is observed blocked by a cleaning cart (B4); plan another way."
+    ],
+    "status": "infeasible",
+    "expected": {
+      "status": "infeasible"
+    },
+    "pass": true
+  }
+]

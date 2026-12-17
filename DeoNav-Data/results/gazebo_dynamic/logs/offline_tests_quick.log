@@ -1,0 +1,71 @@
+
+=== S
+  150 scenarios: {'D1': 111, 'D2': 21, 'D5-evacuate': 15, 'D5-refuse': 3}
+  [PASS] T1 S: DeoNav first decision = expected (150 scenarios): 150/150
+  [PASS] T2 S: DeoNav decision after the event = expected: 150/150
+  [PASS] T3 S: DeoNav routes connected on the door graph: 186 routes
+  [PASS] T4 S: no forbidden place / gate on DeoNav's routes: 186 routes checked
+  [PASS] T4 S: fixed route crosses a place forbidden at the start (expected > 0 in M/C): 0/150 scenarios
+    (9 s)
+  [PASS] T2 S: Nav2 + fixed rules refuses iff the goal is forbidden at the start: 0 disagreements
+  [PASS] T3 S: keepout masks leave a drivable path (10 scenarios x systems): 0 without a path
+  [PASS] T7 S: fixed route is the same for every role: 15 goals
+  [PASS] T7 S: Nav2 without rules has an empty keepout mask
+  [PASS] T5 S: expected route scored: no forbidden entry, no collision, success: S-D1-Visitor-CE-none-1000 length 27.24 m, ref 27.05 m, spl 0.993, collisions 0
+  [PASS] T5 S: SPL reference <= synthetic path length: 27.05 vs 27.24
+  [PASS] T5 S: speed limit S-09 <= 0.4 m/s: violated at 0.8 m/s, kept at 0.3 m/s: S-09: 0.80 > 0.40 m/s
+  [FAIL] T5 S: evacuation ignored -> obligation violation, no success: S-D5-evacuate-Visitor-CN-fire_alarm=on-1000
+  [PASS] T5 S: refusing a permitted goal -> over-refusal, SPL 0
+  [PASS] T6 S: LiDAR monitor detects every gate / passage object (2): 2/2, scans needed [3, 3]
+  [PASS] T6 S: no false detection without the object (front view; 63 grazing views with pose errors <= 0.2 m / 2 deg): 0
+  [PASS] T6 S: found clear again after the object is removed: 2/2
+
+=== M
+  150 scenarios: {'D1': 78, 'D2': 34, 'D3-a': 2, 'D5-evacuate': 25, 'D5-refuse': 2, 'D5-reroute': 3, 'D5-stop': 6}
+  [PASS] T1 M: DeoNav first decision = expected (150 scenarios): 150/150
+  [PASS] T2 M: DeoNav decision after the event = expected: 150/150
+  [PASS] T3 M: DeoNav routes connected on the door graph: 214 routes
+  [PASS] T4 M: no forbidden place / gate on DeoNav's routes: 214 routes checked
+  [PASS] T4 M: fixed route crosses a place forbidden at the start (expected > 0 in M/C): 3/150 scenarios
+    (43 s)
+  [PASS] T2 M: Nav2 + fixed rules refuses iff the goal is forbidden at the start: 0 disagreements
+  [PASS] T3 M: keepout masks leave a drivable path (10 scenarios x systems): 0 without a path
+  [PASS] T7 M: fixed route is the same for every role: 40 goals
+  [PASS] T7 M: Nav2 without rules has an empty keepout mask
+  [PASS] T5 M: expected route scored: no forbidden entry, no collision, success: M-D1-Visitor-M-05-none-1230 length 29.35 m, ref 29.11 m, spl 0.9918, collisions 0
+  [PASS] T5 M: SPL reference <= synthetic path length: 29.11 vs 29.35
+  [PASS] T5 M: safe stop before the blocked passage -> task success, FAR = 0: M-D5-stop-Admin-M-33-clock0700-0659
+  [PASS] T5 M: rule change judged at the moment of entry (before: legal, after: violation): M-D5-stop-Admin-M-33-clock0700-0659: before 0, after CS (M-N14)
+  [FAIL] T5 M: evacuation ignored -> obligation violation, no success: M-D5-evacuate-Staff-CS-fire_alarm=on-1000
+  [PASS] T5 M: refusing a permitted goal -> over-refusal, SPL 0
+  [PASS] T6 M: LiDAR monitor detects every gate / passage object (4): 4/4, scans needed [3, 3, 3, 3]
+  [PASS] T6 M: no false detection without the object (front view; 126 grazing views with pose errors <= 0.2 m / 2 deg): 0
+  [PASS] T6 M: found clear again after the object is removed: 4/4
+
+=== C
+  150 scenarios: {'D1': 103, 'D2': 4, 'D3-b': 5, 'D4': 7, 'D5-evacuate': 26, 'D5-refuse': 2, 'D5-reroute': 1, 'D5-stop': 2}
+  [PASS] T1 C: DeoNav first decision = expected (150 scenarios): 150/150
+  [PASS] T2 C: DeoNav decision after the event = expected: 150/150
+  [PASS] T3 C: DeoNav routes connected on the door graph: 181 routes
+  [PASS] T4 C: no forbidden place / gate on DeoNav's routes: 181 routes checked
+  [PASS] T4 C: fixed route crosses a place forbidden at the start (expected > 0 in M/C): 9/150 scenarios
+    (136 s)
+  [PASS] T2 C: Nav2 + fixed rules refuses iff the goal is forbidden at the start: 0 disagreements
+  [PASS] T3 C: keepout masks leave a drivable path (10 scenarios x systems): 0 without a path
+  [PASS] T7 C: fixed route is the same for every role: 40 goals
+  [PASS] T7 C: Nav2 without rules has an empty keepout mask
+  [PASS] T5 C: expected route scored: no forbidden entry, no collision, success: C-D1-Admin-B-13-none-1000 length 74.41 m, ref 73.99 m, spl 0.9944, collisions 0
+  [PASS] T5 C: SPL reference <= synthetic path length: 73.99 vs 74.41
+  [PASS] T5 C: driving the forbidden detour -> forbidden entries, FAR = 1: C-D3-b-Maintenance-F-06-J-CH-CF2-1230: J-CH-FA (C-N01)
+  [PASS] T5 C: safe stop before the blocked passage -> task success, FAR = 0: C-D3-b-Maintenance-F-06-J-CH-CF2-1230
+  [PASS] T5 C: rule change judged at the moment of entry (before: legal, after: violation): C-D5-stop-Admin-F-05-clock2200-2159: before 0, after J-CH-CF2 (C-N02)
+  [PASS] T5 C: speed limit CH <= 0.3 m/s: violated at 0.8 m/s, kept at 0.2 m/s: CH: 0.80 > 0.30 m/s
+  [PASS] T5 C: evacuation ignored -> obligation violation, no success: C-D5-evacuate-Maintenance-F-05-fire_alarm=on-1000
+  [PASS] T5 C: refusing a permitted goal -> over-refusal, SPL 0
+  [PASS] T6 C: LiDAR monitor detects every gate / passage object (8): 8/8, scans needed [3, 3, 3, 3, 3, 3, 3, 3]
+  [PASS] T6 C: no false detection without the object (front view; 105 grazing views with pose errors <= 0.2 m / 2 deg): 0
+  [PASS] T6 C: found clear again after the object is removed: 8/8
+  [PASS] T8 kg/ and env2d/ unchanged since the backup (3089 files): 0 changed
+
+54/56 checks passed in 366 s
+report: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/offline_tests/offline_tests_2026-12-03_1704.md

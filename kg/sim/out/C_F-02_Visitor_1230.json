@@ -1,0 +1,18 @@
+{
+  "request": {
+    "env": "C",
+    "role": "Visitor",
+    "goal": "F-02",
+    "time": "12:30",
+    "day": "Tue",
+    "avoid": [],
+    "state": [],
+    "fps": 12,
+    "speedup": 8.0
+  },
+  "status": "refused",
+  "explanation": [
+    "The goal F-02 (Assembly line) is forbidden for Visitor:",
+    "C-N06: Visitors and students may not enter the factory."
+  ]
+}

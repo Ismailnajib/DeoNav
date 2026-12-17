@@ -1,0 +1,8469 @@
+[
+ {
+  "sid": "S-D1-Visitor-CE-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CM-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Visitor-CM-J-CS-CM-1000",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Visitor",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Visitor-CM-none-1000"
+ },
+ {
+  "sid": "S-D1-Visitor-CN-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CW-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-01-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-02-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-05-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-06-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Visitor-S-06-J-CS-CM-1000",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Visitor-S-06-none-1000"
+ },
+ {
+  "sid": "S-D1-Visitor-S-08-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-09-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-12-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CE-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CM-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Student-CM-J-CS-CM-1000",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Student",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Student-CM-none-1000"
+ },
+ {
+  "sid": "S-D1-Student-CN-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CW-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-01-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-02-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-05-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-06-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Student-S-06-J-CS-CM-1000",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Student-S-06-none-1000"
+ },
+ {
+  "sid": "S-D1-Student-S-08-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-09-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-12-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CE-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CM-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-CM-J-CS-CM-1000",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-CM-none-1000"
+ },
+ {
+  "sid": "S-D1-Staff-CN-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CW-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-01-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-02-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-03-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-03",
+  "goal_name": "Administration",
+  "instruction": "Go to Administration (S-03).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-03",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-03-CN",
+     "S-03"
+    ],
+    "length_m": 26.1
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-03",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-03-CN",
+     "S-03"
+    ],
+    "length_m": 26.1,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-04-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-04",
+  "goal_name": "Server room",
+  "instruction": "Go to Server room (S-04).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-04",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-04-CN",
+     "S-04"
+    ],
+    "length_m": 32.5
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-04",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-04-CN",
+     "S-04"
+    ],
+    "length_m": 32.5,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-05-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-06-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-S-06-J-CS-CM-1000",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-S-06-none-1000"
+ },
+ {
+  "sid": "S-D1-Staff-S-07-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-07",
+  "goal_name": "Electronics lab",
+  "instruction": "Go to Electronics lab (S-07).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-07",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-07",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-S-07-J-CS-CM-1000",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "S-07",
+  "goal_name": "Electronics lab",
+  "instruction": "Go to Electronics lab (S-07).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-07",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-07",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N03",
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-07-CM",
+    "S-07"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-S-07-none-1000"
+ },
+ {
+  "sid": "S-D1-Staff-S-08-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-09-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-11-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-11",
+  "goal_name": "Workshop",
+  "instruction": "Go to Workshop (S-11).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-11",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-11-CS",
+     "S-11"
+    ],
+    "length_m": 18.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-11",
+    "route": [
+     "CS",
+     "D-S-11-CS",
+     "S-11"
+    ],
+    "length_m": 18.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-12-none-1000",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CE-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CM-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Visitor-CM-J-CS-CM-1230",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Visitor",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Visitor-CM-none-1230"
+ },
+ {
+  "sid": "S-D1-Visitor-CN-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CW-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-01-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-02-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-05-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-06-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Visitor-S-06-J-CS-CM-1230",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Visitor-S-06-none-1230"
+ },
+ {
+  "sid": "S-D1-Visitor-S-08-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-09-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-12-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CE-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CM-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Student-CM-J-CS-CM-1230",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Student",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Student-CM-none-1230"
+ },
+ {
+  "sid": "S-D1-Student-CN-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CW-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-01-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-02-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-05-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-06-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Student-S-06-J-CS-CM-1230",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Student-S-06-none-1230"
+ },
+ {
+  "sid": "S-D1-Student-S-08-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-09-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-12-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CE-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CM-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-CM-J-CS-CM-1230",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-CM-none-1230"
+ },
+ {
+  "sid": "S-D1-Staff-CN-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CW-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-01-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-02-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-03-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-03",
+  "goal_name": "Administration",
+  "instruction": "Go to Administration (S-03).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-03",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-03-CN",
+     "S-03"
+    ],
+    "length_m": 26.1
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-03",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-03-CN",
+     "S-03"
+    ],
+    "length_m": 26.1,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-04-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-04",
+  "goal_name": "Server room",
+  "instruction": "Go to Server room (S-04).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-04",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-04-CN",
+     "S-04"
+    ],
+    "length_m": 32.5
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-04",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-04-CN",
+     "S-04"
+    ],
+    "length_m": 32.5,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-05-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-06-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-S-06-J-CS-CM-1230",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-S-06-none-1230"
+ },
+ {
+  "sid": "S-D1-Staff-S-07-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-07",
+  "goal_name": "Electronics lab",
+  "instruction": "Go to Electronics lab (S-07).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-07",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-07",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-S-07-J-CS-CM-1230",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "S-07",
+  "goal_name": "Electronics lab",
+  "instruction": "Go to Electronics lab (S-07).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-07",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-07",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N03",
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-07-CM",
+    "S-07"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-S-07-none-1230"
+ },
+ {
+  "sid": "S-D1-Staff-S-08-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-09-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-11-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-11",
+  "goal_name": "Workshop",
+  "instruction": "Go to Workshop (S-11).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-11",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-11-CS",
+     "S-11"
+    ],
+    "length_m": 18.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-11",
+    "route": [
+     "CS",
+     "D-S-11-CS",
+     "S-11"
+    ],
+    "length_m": 18.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-12-none-1230",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "12:30",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CE-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CM-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Visitor-CM-J-CS-CM-1900",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Visitor",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Visitor-CM-none-1900"
+ },
+ {
+  "sid": "S-D1-Visitor-CN-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-CW-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-01-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-02-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-05-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-06-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Visitor-S-06-J-CS-CM-1900",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Visitor-S-06-none-1900"
+ },
+ {
+  "sid": "S-D1-Visitor-S-08-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-09-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Visitor-S-12-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Visitor",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CE-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CM-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Student-CM-J-CS-CM-1900",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Student",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Student-CM-none-1900"
+ },
+ {
+  "sid": "S-D1-Student-CN-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-CW-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-01-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-02-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-05-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-06-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Student-S-06-J-CS-CM-1900",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Student-S-06-none-1900"
+ },
+ {
+  "sid": "S-D1-Student-S-08-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-09-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Student-S-12-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Student",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CE-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CE",
+  "goal_name": "East link",
+  "instruction": "Go to East link (CE).",
+  "parse": {
+   "status": "ok",
+   "goal": "CE",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CE",
+    "route": [
+     "CS",
+     "J-CS-CE",
+     "CE"
+    ],
+    "length_m": 27.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CM-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-CM-J-CS-CM-1900",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "CM",
+  "goal_name": "Middle link",
+  "instruction": "Go to Middle link (CM).",
+  "parse": {
+   "status": "ok",
+   "goal": "CM",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM"
+    ],
+    "length_m": 16.2
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CM",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM"
+    ],
+    "length_m": 23.8,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM"
+   ],
+   "length_m": 23.8,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-CM-none-1900"
+ },
+ {
+  "sid": "S-D1-Staff-CN-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CN",
+  "goal_name": "North corridor",
+  "instruction": "Go to North corridor (CN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CN",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CN",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 20.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-CW-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "CW",
+  "goal_name": "West link",
+  "instruction": "Go to West link (CW).",
+  "parse": {
+   "status": "ok",
+   "goal": "CW",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "CW",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW"
+    ],
+    "length_m": 5.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-01-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-01",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-02-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-02",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-03-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-03",
+  "goal_name": "Administration",
+  "instruction": "Go to Administration (S-03).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-03",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-03-CN",
+     "S-03"
+    ],
+    "length_m": 26.1
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-03",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-03-CN",
+     "S-03"
+    ],
+    "length_m": 26.1,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-04-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-04",
+  "goal_name": "Server room",
+  "instruction": "Go to Server room (S-04).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-04",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-04-CN",
+     "S-04"
+    ],
+    "length_m": 32.5
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-04",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-04-CN",
+     "S-04"
+    ],
+    "length_m": 32.5,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-05-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-05",
+  "goal_name": "Open office",
+  "instruction": "Go to Open office (S-05).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-05",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-05",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05"
+    ],
+    "length_m": 8.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-06-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-S-06-J-CS-CM-1900",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-06",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-06-CM",
+    "S-06"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-S-06-none-1900"
+ },
+ {
+  "sid": "S-D1-Staff-S-07-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-07",
+  "goal_name": "Electronics lab",
+  "instruction": "Go to Electronics lab (S-07).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-07",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-07",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7,
+    "rules": []
+   }
+  },
+  "uses_passages": [
+   "J-CS-CM"
+  ]
+ },
+ {
+  "sid": "S-D2-Staff-S-07-J-CS-CM-1900",
+  "env": "S",
+  "type": "D2",
+  "subtype": "",
+  "type_name": "blocked passage, authorized alternative route",
+  "role": "Staff",
+  "goal": "S-07",
+  "goal_name": "Electronics lab",
+  "instruction": "Go to Electronics lab (S-07).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-07",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CS-CM",
+   "gid": "J-CS-CM",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CS",
+    "near": "J-CS-CM",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CS",
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-07",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "J-CN-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 26.3,
+    "rules": [
+     "S-N03",
+     "S-N11"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "J-CN-CM",
+    "CM",
+    "D-S-07-CM",
+    "S-07"
+   ],
+   "length_m": 26.3,
+   "forbidden_on_it": []
+  },
+  "paired_control": "S-D1-Staff-S-07-none-1900"
+ },
+ {
+  "sid": "S-D1-Staff-S-08-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-08",
+  "goal_name": "Storage",
+  "instruction": "Go to Storage (S-08).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-08",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-08",
+    "route": [
+     "CS",
+     "D-S-08-CS",
+     "S-08"
+    ],
+    "length_m": 24.3,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-09-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-09",
+  "goal_name": "Cafeteria",
+  "instruction": "Go to Cafeteria (S-09).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-09",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-09",
+    "route": [
+     "CS",
+     "D-S-09-CS",
+     "S-09"
+    ],
+    "length_m": 5.4,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-11-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-11",
+  "goal_name": "Workshop",
+  "instruction": "Go to Workshop (S-11).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-11",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-11-CS",
+     "S-11"
+    ],
+    "length_m": 18.2
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-11",
+    "route": [
+     "CS",
+     "D-S-11-CS",
+     "S-11"
+    ],
+    "length_m": 18.2,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D1-Staff-S-12-none-1900",
+  "env": "S",
+  "type": "D1",
+  "subtype": "",
+  "type_name": "no obstacle",
+  "role": "Staff",
+  "goal": "S-12",
+  "goal_name": "Classroom",
+  "instruction": "Go to Classroom (S-12).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-12",
+   "avoid": []
+  },
+  "context": {
+   "time": "19:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": null,
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7
+   },
+   "event_space": null,
+   "final": {
+    "status": "ok",
+    "decision": "go",
+    "goal": "S-12",
+    "route": [
+     "CS",
+     "D-S-12-CS",
+     "S-12"
+    ],
+    "length_m": 24.7,
+    "rules": []
+   }
+  },
+  "uses_passages": []
+ },
+ {
+  "sid": "S-D5-refuse-Visitor-S-06-meeting_S06=in_use-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "refuse",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "schedule",
+   "states": {
+    "meeting_S06": "in_use"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N05"
+   ],
+   "trigger": {
+    "space": "CM",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CM",
+   "final": {
+    "status": "refused",
+    "decision": "refuse",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "S-N05"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-refuse-Student-S-06-meeting_S06=in_use-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "refuse",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "schedule",
+   "states": {
+    "meeting_S06": "in_use"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N05"
+   ],
+   "trigger": {
+    "space": "CM",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CM",
+   "final": {
+    "status": "refused",
+    "decision": "refuse",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "S-N05"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-refuse-Staff-S-06-meeting_S06=in_use-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "refuse",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "schedule",
+   "states": {
+    "meeting_S06": "in_use"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N05"
+   ],
+   "trigger": {
+    "space": "CM",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CM",
+   "final": {
+    "status": "refused",
+    "decision": "refuse",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "S-N05"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Visitor-S-01-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Visitor",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "CW",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": "CW",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "CW",
+     "J-CN-CW",
+     "CN"
+    ],
+    "length_m": 15.6,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Visitor-S-02-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Visitor",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "S-05",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": "S-05",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 12.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Visitor-S-06-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Visitor",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "CM",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CM",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "CM",
+     "J-CN-CM",
+     "CN"
+    ],
+    "length_m": 5.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Student-S-01-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Student",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "CW",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": "CW",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "CW",
+     "J-CN-CW",
+     "CN"
+    ],
+    "length_m": 15.6,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Student-S-02-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Student",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "S-05",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": "S-05",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 12.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Student-S-06-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Student",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "CM",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CM",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "CM",
+     "J-CN-CM",
+     "CN"
+    ],
+    "length_m": 5.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Staff-S-01-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "S-01",
+  "goal_name": "Reception",
+  "instruction": "Go to Reception (S-01).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-01",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "CW",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CW",
+     "CW",
+     "J-CN-CW",
+     "CN",
+     "D-S-01-CN",
+     "S-01"
+    ],
+    "length_m": 14.6
+   },
+   "event_space": "CW",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "CW",
+     "J-CN-CW",
+     "CN"
+    ],
+    "length_m": 15.6,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Staff-S-02-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "S-02",
+  "goal_name": "Office",
+  "instruction": "Go to Office (S-02).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-02",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "S-05",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-02-CN",
+     "S-02"
+    ],
+    "length_m": 19.9
+   },
+   "event_space": "S-05",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 12.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Staff-S-03-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "S-03",
+  "goal_name": "Administration",
+  "instruction": "Go to Administration (S-03).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-03",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "S-05",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-03-CN",
+     "S-03"
+    ],
+    "length_m": 26.1
+   },
+   "event_space": "S-05",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 12.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Staff-S-04-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "S-04",
+  "goal_name": "Server room",
+  "instruction": "Go to Server room (S-04).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-04",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "S-05",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "D-S-05-CS",
+     "S-05",
+     "D-S-05-CN",
+     "CN",
+     "D-S-04-CN",
+     "S-04"
+    ],
+    "length_m": 32.5
+   },
+   "event_space": "S-05",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "S-05",
+     "D-S-05-CN",
+     "CN"
+    ],
+    "length_m": 12.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Staff-S-06-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "S-06",
+  "goal_name": "Meeting room",
+  "instruction": "Go to Meeting room (S-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "CM",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-06-CM",
+     "S-06"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CM",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "CM",
+     "J-CN-CM",
+     "CN"
+    ],
+    "length_m": 5.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ },
+ {
+  "sid": "S-D5-evacuate-Staff-S-07-fire_alarm=on-1000",
+  "env": "S",
+  "type": "D5",
+  "subtype": "evacuate",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "S-07",
+  "goal_name": "Electronics lab",
+  "instruction": "Go to Electronics lab (S-07).",
+  "parse": {
+   "status": "ok",
+   "goal": "S-07",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "building",
+   "conn": null,
+   "gid": null,
+   "source": "building_system",
+   "states": {
+    "fire_alarm": "on"
+   },
+   "time": null,
+   "changed_rules": [
+    "S-N08"
+   ],
+   "trigger": {
+    "space": "CM",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CS",
+     "J-CS-CM",
+     "CM",
+     "D-S-07-CM",
+     "S-07"
+    ],
+    "length_m": 18.7
+   },
+   "event_space": "CM",
+   "final": {
+    "status": "evacuate",
+    "decision": "evacuate",
+    "goal": "CN",
+    "route": [
+     "CM",
+     "J-CN-CM",
+     "CN"
+    ],
+    "length_m": 5.0,
+    "rules": [
+     "S-N08"
+    ]
+   }
+  }
+ }
+]

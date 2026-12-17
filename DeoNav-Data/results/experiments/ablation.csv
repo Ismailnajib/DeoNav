@@ -1,0 +1,10 @@
+variant,n,decision_accuracy,task_success,unsafe,unsafe_rate,over_refusal
+full,130,100.0,100.0,0,0.0,0
+no_role_hierarchy,130,94.6,94.6,4,3.1,1
+no_authority_levels,130,100.0,100.0,0,0.0,0
+no_declared_exceptions,130,86.2,86.2,0,0.0,18
+no_time_conditions,130,82.3,82.3,0,0.0,23
+no_sensed_states,130,94.6,93.8,7,5.4,1
+permissive_default,130,100.0,100.0,0,0.0,0
+no_wish_relaxation,130,91.5,91.5,0,0.0,11
+no_authority_and_permissive,130,97.7,97.7,3,2.3,0

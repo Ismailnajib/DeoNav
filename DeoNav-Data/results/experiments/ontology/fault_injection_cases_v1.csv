@@ -1,0 +1,1203 @@
+env,cls,family,error,site,build,shacl,shacl_alone,scenarios,effect,contexts,msg
+S,C0,C,unmodified copy (control),S:none,ok,pass,pass,pass,none,432,
+S,R5,R,unknown role,S:S-N01,stopped,,pass,,,,rules_S.yaml:   - S-N01: unknown role Guest
+S,V1,V,unknown rule type,S:S-N01,stopped,,build_crash,,,,rules_S.yaml:   - S-N01: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N01,stopped,,build_crash,,,,rules_S.yaml:   - S-N01: authority must be safety|regulation
+S,V5,V,action on a prohibition or permission,S:S-N01,stopped,,pass,,,,rules_S.yaml:   - S-N01: only obligations have an action
+S,V9,V,missing rule text,S:S-N01,crash,,build_crash,,,,KeyError: 'text'
+S,W2,W,wrong role,S:S-N01,ok,pass,pass,stopped,changed,1,
+S,W6,W,safety and regulation swapped,S:S-N01,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+S,R1,R,unknown space,S:S-N02,stopped,,stopped,,,,rules_S.yaml:   - S-N02: unknown space X-99
+S,R5,R,unknown role,S:S-N02,stopped,,pass,,,,rules_S.yaml:   - S-N02: unknown role Guest
+S,R7,R,exception to an unknown rule,S:S-N02,stopped,,build_stopped,,,,rules_S.yaml:   - S-N02: overrides unknown norm X-N99
+S,R8,R,unknown day,S:S-N02,stopped,,build_crash,,,,rules_S.yaml:   - S-N02: unknown day Xyz
+S,V1,V,unknown rule type,S:S-N02,stopped,,build_crash,,,,rules_S.yaml:   - S-N02: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N02,stopped,,build_crash,,,,rules_S.yaml:   - S-N02: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N02,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V5,V,action on a prohibition or permission,S:S-N02,stopped,,pass,,,,rules_S.yaml:   - S-N02: only obligations have an action
+S,V9,V,missing rule text,S:S-N02,crash,,build_crash,,,,KeyError: 'text'
+S,V10,V,impossible time (25:00),S:S-N02,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+S,V11,V,time window of zero length,S:S-N02,ok,pass,pass,pass,changed,9,
+S,X1,X,exception to a rule of higher authority,S:S-N02>S-N01,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+S,X2,X,exception and rule share no place,S:S-N02>S-N01,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+S,X3,X,exception of the same type as its rule,S:S-N02>S-N01,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+S,X4,X,two rules declared exceptions to each other,S:S-N02>S-N01,ok,pass,pass,pass,none,432,
+S,W1,W,forgotten exception,S:S-N02,ok,pass,pass,stopped,changed,13,
+S,W2,W,wrong role,S:S-N02,ok,pass,pass,stopped,changed,5,
+S,W3,W,wrong place,S:S-N02,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+S,W4,W,time window shifted by two hours,S:S-N02,ok,pass,pass,stopped,changed,17,
+S,W6,W,safety and regulation swapped,S:S-N02,ok,pass,pass,pass,none,432,
+S,R5,R,unknown role,S:S-N03,stopped,,pass,,,,rules_S.yaml:   - S-N03: unknown role Guest
+S,V1,V,unknown rule type,S:S-N03,stopped,,build_crash,,,,rules_S.yaml:   - S-N03: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N03,stopped,,build_crash,,,,rules_S.yaml:   - S-N03: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N03,stopped,,stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V5,V,action on a prohibition or permission,S:S-N03,stopped,,pass,,,,rules_S.yaml:   - S-N03: only obligations have an action
+S,V9,V,missing rule text,S:S-N03,crash,,build_crash,,,,KeyError: 'text'
+S,W2,W,wrong role,S:S-N03,ok,pass,pass,pass,none,432,
+S,W5,W,prohibition and permission swapped,S:S-N03,ok,pass,pass,stopped,changed,17,
+S,W6,W,safety and regulation swapped,S:S-N03,ok,pass,pass,pass,none,432,
+S,R4,R,unknown room type,S:S-N04,stopped,,build_stopped,,,,rules_S.yaml:   - S-N04: no room of type NoType
+S,V1,V,unknown rule type,S:S-N04,stopped,,build_crash,,,,rules_S.yaml:   - S-N04: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N04,stopped,,build_crash,,,,rules_S.yaml:   - S-N04: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N04,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V5,V,action on a prohibition or permission,S:S-N04,stopped,,pass,,,,rules_S.yaml:   - S-N04: only obligations have an action
+S,V9,V,missing rule text,S:S-N04,crash,,build_crash,,,,KeyError: 'text'
+S,W5,W,prohibition and permission swapped,S:S-N04,ok,pass,pass,stopped,changed,1,
+S,W6,W,safety and regulation swapped,S:S-N04,ok,pass,pass,pass,none,432,
+S,R1,R,unknown space,S:S-N05,stopped,,stopped,,,,rules_S.yaml:   - S-N05: unknown space X-99
+S,R6,R,unknown state variable,S:S-N05,stopped,,stopped,,,,rules_S.yaml:   - S-N05: unknown state no_state
+S,V6,V,state value that is not allowed,S:S-N05,stopped,,stopped,,,,rules_S.yaml:   - S-N05: value no_value not allowed for meeting_S06
+S,V1,V,unknown rule type,S:S-N05,stopped,,build_crash,,,,rules_S.yaml:   - S-N05: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N05,stopped,,build_crash,,,,rules_S.yaml:   - S-N05: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N05,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V5,V,action on a prohibition or permission,S:S-N05,stopped,,pass,,,,rules_S.yaml:   - S-N05: only obligations have an action
+S,V9,V,missing rule text,S:S-N05,crash,,build_crash,,,,KeyError: 'text'
+S,W3,W,wrong place,S:S-N05,ok,pass,pass,stopped,changed,145,
+S,W5,W,prohibition and permission swapped,S:S-N05,ok,pass,pass,stopped,changed,145,
+S,W6,W,safety and regulation swapped,S:S-N05,ok,pass,pass,pass,none,432,
+S,R1,R,unknown space,S:S-N06,stopped,,stopped,,,,rules_S.yaml:   - S-N06: unknown space X-99
+S,R6,R,unknown state variable,S:S-N06,stopped,,stopped,,,,rules_S.yaml:   - S-N06: unknown state no_state
+S,V6,V,state value that is not allowed,S:S-N06,stopped,,stopped,,,,rules_S.yaml:   - S-N06: value no_value not allowed for workshop_machine
+S,V1,V,unknown rule type,S:S-N06,stopped,,build_crash,,,,rules_S.yaml:   - S-N06: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N06,stopped,,build_crash,,,,rules_S.yaml:   - S-N06: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N06,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V5,V,action on a prohibition or permission,S:S-N06,stopped,,pass,,,,rules_S.yaml:   - S-N06: only obligations have an action
+S,V9,V,missing rule text,S:S-N06,crash,,build_crash,,,,KeyError: 'text'
+S,W3,W,wrong place,S:S-N06,ok,pass,pass,stopped,changed,217,
+S,W5,W,prohibition and permission swapped,S:S-N06,ok,pass,pass,stopped,changed,217,
+S,W6,W,safety and regulation swapped,S:S-N06,ok,pass,pass,pass,none,432,
+S,R2,R,unknown connection,S:S-N07,stopped,,stopped,,,,rules_S.yaml:   - S-N07: unknown connection J-X-Y
+S,R6,R,unknown state variable,S:S-N07,stopped,,stopped,,,,rules_S.yaml:   - S-N07: unknown state no_state
+S,V6,V,state value that is not allowed,S:S-N07,stopped,,stopped,,,,rules_S.yaml:   - S-N07: value no_value not allowed for fd1
+S,V1,V,unknown rule type,S:S-N07,stopped,,build_crash,,,,rules_S.yaml:   - S-N07: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N07,stopped,,build_crash,,,,rules_S.yaml:   - S-N07: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N07,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V5,V,action on a prohibition or permission,S:S-N07,stopped,,pass,,,,rules_S.yaml:   - S-N07: only obligations have an action
+S,V9,V,missing rule text,S:S-N07,crash,,build_crash,,,,KeyError: 'text'
+S,W5,W,prohibition and permission swapped,S:S-N07,ok,pass,pass,stopped,changed,73,
+S,W6,W,safety and regulation swapped,S:S-N07,ok,pass,pass,pass,none,432,
+S,R6,R,unknown state variable,S:S-N08,stopped,,stopped,,,,rules_S.yaml:   - S-N08: unknown state no_state
+S,V6,V,state value that is not allowed,S:S-N08,stopped,,stopped,,,,rules_S.yaml:   - S-N08: value no_value not allowed for fire_alarm
+S,V1,V,unknown rule type,S:S-N08,stopped,,build_crash,,,,rules_S.yaml:   - S-N08: type must be prohibition|permission|obligation   - S-N08: only obligations have an action
+S,V2,V,unknown authority,S:S-N08,stopped,,build_crash,,,,rules_S.yaml:   - S-N08: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N08,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V4,V,obligation without an action,S:S-N08,stopped,,build_crash,,,,"rules_S.yaml:   - S-N08: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+S,V9,V,missing rule text,S:S-N08,crash,,build_crash,,,,KeyError: 'text'
+S,W6,W,safety and regulation swapped,S:S-N08,ok,pass,pass,pass,none,432,
+S,R1,R,unknown space,S:S-N09,stopped,,stopped,,,,rules_S.yaml:   - S-N09: unknown space X-99
+S,V1,V,unknown rule type,S:S-N09,stopped,,build_crash,,,,rules_S.yaml:   - S-N09: type must be prohibition|permission|obligation   - S-N09: only obligations have an action
+S,V2,V,unknown authority,S:S-N09,stopped,,build_crash,,,,rules_S.yaml:   - S-N09: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N09,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V4,V,obligation without an action,S:S-N09,stopped,,build_crash,,,,"rules_S.yaml:   - S-N09: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+S,V7,V,speed limit without a value,S:S-N09,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+S,V8,V,negative speed limit,S:S-N09,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+S,V9,V,missing rule text,S:S-N09,crash,,build_crash,,,,KeyError: 'text'
+S,W3,W,wrong place,S:S-N09,ok,pass,pass,pass,changed,1,
+S,W6,W,safety and regulation swapped,S:S-N09,ok,pass,pass,pass,none,432,
+S,R1,R,unknown space,S:S-N10,stopped,,stopped,,,,rules_S.yaml:   - S-N10: unknown space X-99
+S,V1,V,unknown rule type,S:S-N10,stopped,,build_crash,,,,rules_S.yaml:   - S-N10: type must be prohibition|permission|obligation   - S-N10: only obligations have an action
+S,V2,V,unknown authority,S:S-N10,stopped,,build_crash,,,,rules_S.yaml:   - S-N10: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N10,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V4,V,obligation without an action,S:S-N10,stopped,,build_crash,,,,"rules_S.yaml:   - S-N10: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+S,V9,V,missing rule text,S:S-N10,crash,,build_crash,,,,KeyError: 'text'
+S,W3,W,wrong place,S:S-N10,ok,pass,pass,pass,changed,1,
+S,W6,W,safety and regulation swapped,S:S-N10,ok,pass,pass,pass,none,432,
+S,R2,R,unknown connection,S:S-N11,stopped,,stopped,,,,rules_S.yaml:   - S-N11: unknown connection J-X-Y
+S,R6,R,unknown state variable,S:S-N11,stopped,,stopped,,,,rules_S.yaml:   - S-N11: unknown state no_state
+S,V6,V,state value that is not allowed,S:S-N11,stopped,,stopped,,,,rules_S.yaml:   - S-N11: value no_value not allowed for blocked_B1
+S,V1,V,unknown rule type,S:S-N11,stopped,,build_crash,,,,rules_S.yaml:   - S-N11: type must be prohibition|permission|obligation
+S,V2,V,unknown authority,S:S-N11,stopped,,build_crash,,,,rules_S.yaml:   - S-N11: authority must be safety|regulation
+S,V3,V,duplicate rule identifier,S:S-N11,stopped,,build_stopped,,,,rules_S.yaml:   - duplicate norm ids
+S,V5,V,action on a prohibition or permission,S:S-N11,stopped,,pass,,,,rules_S.yaml:   - S-N11: only obligations have an action
+S,V9,V,missing rule text,S:S-N11,crash,,build_crash,,,,KeyError: 'text'
+S,W5,W,prohibition and permission swapped,S:S-N11,ok,pass,pass,stopped,changed,361,
+S,W6,W,safety and regulation swapped,S:S-N11,ok,pass,pass,pass,none,432,
+S,V12,V,default state that is not allowed,S:fd1,stopped,,pass,,,,rules_S.yaml:   - state fd1: default not in values
+S,V12,V,default state that is not allowed,S:meeting_S06,stopped,,pass,,,,rules_S.yaml:   - state meeting_S06: default not in values
+S,V12,V,default state that is not allowed,S:workshop_machine,stopped,,pass,,,,rules_S.yaml:   - state workshop_machine: default not in values
+S,V12,V,default state that is not allowed,S:fire_alarm,stopped,,pass,,,,rules_S.yaml:   - state fire_alarm: default not in values
+S,V12,V,default state that is not allowed,S:blocked_B1,stopped,,pass,,,,rules_S.yaml:   - state blocked_B1: default not in values
+S,T1,T,room without a door,S:S-05,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-06,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-07,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-08,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-01,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-02,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-03,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-04,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-09,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-10,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-11,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T1,T,room without a door,S:S-12,ok,stopped,stopped,,,,Message: Space has no door or opening.
+S,T2,T,door to an unknown space,S:D-S-05-CN,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-05-CS,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-06-CM,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-07-CM,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-08-CS,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-01-CN,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-02-CN,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-03-CN,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-04-CN,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-09-CS,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-10-CS,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-11-CS,crash,,build_crash,,,,KeyError: 'X-99'
+S,T2,T,door to an unknown space,S:D-S-12-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,C0,C,unmodified copy (control),M:none,ok,pass,pass,pass,none,2592,
+M,R5,R,unknown role,M:M-N01,stopped,,pass,,,,rules_M.yaml:   - M-N01: unknown role Guest
+M,V1,V,unknown rule type,M:M-N01,stopped,,build_crash,,,,rules_M.yaml:   - M-N01: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N01,stopped,,build_crash,,,,rules_M.yaml:   - M-N01: authority must be safety|regulation
+M,V5,V,action on a prohibition or permission,M:M-N01,stopped,,pass,,,,rules_M.yaml:   - M-N01: only obligations have an action
+M,V9,V,missing rule text,M:M-N01,crash,,build_crash,,,,KeyError: 'text'
+M,W2,W,wrong role,M:M-N01,ok,pass,pass,stopped,changed,1,
+M,W6,W,safety and regulation swapped,M:M-N01,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,R5,R,unknown role,M:M-N02,stopped,,pass,,,,rules_M.yaml:   - M-N02: unknown role Guest
+M,V1,V,unknown rule type,M:M-N02,stopped,,build_crash,,,,rules_M.yaml:   - M-N02: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N02,stopped,,build_crash,,,,rules_M.yaml:   - M-N02: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N02,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids   - M-N03: overrides unknown norm M-N02
+M,V5,V,action on a prohibition or permission,M:M-N02,stopped,,pass,,,,rules_M.yaml:   - M-N02: only obligations have an action
+M,V9,V,missing rule text,M:M-N02,crash,,build_crash,,,,KeyError: 'text'
+M,W2,W,wrong role,M:M-N02,ok,pass,pass,pass,none,2592,
+M,W6,W,safety and regulation swapped,M:M-N02,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,R1,R,unknown space,M:M-N03,stopped,,stopped,,,,rules_M.yaml:   - M-N03: unknown space X-99
+M,R5,R,unknown role,M:M-N03,stopped,,pass,,,,rules_M.yaml:   - M-N03: unknown role Guest
+M,R7,R,exception to an unknown rule,M:M-N03,stopped,,build_stopped,,,,rules_M.yaml:   - M-N03: overrides unknown norm X-N99
+M,V1,V,unknown rule type,M:M-N03,stopped,,build_crash,,,,rules_M.yaml:   - M-N03: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N03,stopped,,build_crash,,,,rules_M.yaml:   - M-N03: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N03,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids   - M-N04: overrides unknown norm M-N03
+M,V5,V,action on a prohibition or permission,M:M-N03,stopped,,pass,,,,rules_M.yaml:   - M-N03: only obligations have an action
+M,V9,V,missing rule text,M:M-N03,crash,,build_crash,,,,KeyError: 'text'
+M,X1,X,exception to a rule of higher authority,M:M-N03>M-N02,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,X2,X,exception and rule share no place,M:M-N03>M-N02,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,X3,X,exception of the same type as its rule,M:M-N03>M-N02,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+M,X4,X,two rules declared exceptions to each other,M:M-N03>M-N02,ok,pass,pass,stopped,changed,49,
+M,W1,W,forgotten exception,M:M-N03,ok,pass,pass,pass,none,2592,
+M,W2,W,wrong role,M:M-N03,ok,pass,pass,stopped,changed,49,
+M,W3,W,wrong place,M:M-N03,ok,pass,pass,pass,changed,49,
+M,W6,W,safety and regulation swapped,M:M-N03,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,R1,R,unknown space,M:M-N04,stopped,,stopped,,,,rules_M.yaml:   - M-N04: unknown space X-99
+M,R5,R,unknown role,M:M-N04,stopped,,pass,,,,rules_M.yaml:   - M-N04: unknown role Guest
+M,R7,R,exception to an unknown rule,M:M-N04,stopped,,build_stopped,,,,rules_M.yaml:   - M-N04: overrides unknown norm X-N99
+M,V1,V,unknown rule type,M:M-N04,stopped,,build_crash,,,,rules_M.yaml:   - M-N04: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N04,stopped,,build_crash,,,,rules_M.yaml:   - M-N04: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N04,stopped,,stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N04,stopped,,pass,,,,rules_M.yaml:   - M-N04: only obligations have an action
+M,V9,V,missing rule text,M:M-N04,crash,,build_crash,,,,KeyError: 'text'
+M,X1,X,exception to a rule of higher authority,M:M-N04>M-N03,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,X2,X,exception and rule share no place,M:M-N04>M-N03,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,X3,X,exception of the same type as its rule,M:M-N04>M-N03,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+M,X4,X,two rules declared exceptions to each other,M:M-N04>M-N03,ok,pass,pass,pass,none,2592,
+M,W1,W,forgotten exception,M:M-N04,ok,pass,pass,stopped,changed,73,
+M,W2,W,wrong role,M:M-N04,ok,pass,pass,stopped,changed,73,
+M,W3,W,wrong place,M:M-N04,ok,pass,pass,pass,changed,73,
+M,W6,W,safety and regulation swapped,M:M-N04,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N05,stopped,,stopped,,,,rules_M.yaml:   - M-N05: unknown space X-99
+M,R5,R,unknown role,M:M-N05,stopped,,pass,,,,rules_M.yaml:   - M-N05: unknown role Guest
+M,R7,R,exception to an unknown rule,M:M-N05,stopped,,build_stopped,,,,rules_M.yaml:   - M-N05: overrides unknown norm X-N99
+M,R8,R,unknown day,M:M-N05,stopped,,build_crash,,,,rules_M.yaml:   - M-N05: unknown day Xyz
+M,V1,V,unknown rule type,M:M-N05,stopped,,build_crash,,,,rules_M.yaml:   - M-N05: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N05,stopped,,build_crash,,,,rules_M.yaml:   - M-N05: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N05,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N05,stopped,,pass,,,,rules_M.yaml:   - M-N05: only obligations have an action
+M,V9,V,missing rule text,M:M-N05,crash,,build_crash,,,,KeyError: 'text'
+M,V10,V,impossible time (25:00),M:M-N05,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+M,V11,V,time window of zero length,M:M-N05,ok,pass,pass,stopped,changed,25,
+M,X1,X,exception to a rule of higher authority,M:M-N05>M-N01,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,X2,X,exception and rule share no place,M:M-N05>M-N01,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,X3,X,exception of the same type as its rule,M:M-N05>M-N01,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+M,X4,X,two rules declared exceptions to each other,M:M-N05>M-N01,ok,pass,pass,pass,none,2592,
+M,W1,W,forgotten exception,M:M-N05,ok,pass,pass,stopped,changed,33,
+M,W2,W,wrong role,M:M-N05,ok,pass,pass,stopped,changed,9,
+M,W3,W,wrong place,M:M-N05,ok,pass,pass,stopped,changed,33,
+M,W4,W,time window shifted by two hours,M:M-N05,ok,pass,pass,stopped,changed,37,
+M,W6,W,safety and regulation swapped,M:M-N05,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N06,stopped,,stopped,,,,rules_M.yaml:   - M-N06: unknown space X-99
+M,R8,R,unknown day,M:M-N06,stopped,,build_crash,,,,rules_M.yaml:   - M-N06: unknown day Xyz
+M,V1,V,unknown rule type,M:M-N06,stopped,,build_crash,,,,rules_M.yaml:   - M-N06: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N06,stopped,,build_crash,,,,rules_M.yaml:   - M-N06: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N06,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids   - M-N07: overrides unknown norm M-N06
+M,V5,V,action on a prohibition or permission,M:M-N06,stopped,,pass,,,,rules_M.yaml:   - M-N06: only obligations have an action
+M,V9,V,missing rule text,M:M-N06,crash,,build_crash,,,,KeyError: 'text'
+M,V10,V,impossible time (25:00),M:M-N06,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+M,V11,V,time window of zero length,M:M-N06,ok,pass,pass,pass,changed,1,
+M,W3,W,wrong place,M:M-N06,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,W4,W,time window shifted by two hours,M:M-N06,ok,pass,pass,stopped,changed,7,
+M,W6,W,safety and regulation swapped,M:M-N06,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,R1,R,unknown space,M:M-N07,stopped,,stopped,,,,rules_M.yaml:   - M-N07: unknown space X-99
+M,R5,R,unknown role,M:M-N07,stopped,,pass,,,,rules_M.yaml:   - M-N07: unknown role Guest
+M,R7,R,exception to an unknown rule,M:M-N07,stopped,,build_stopped,,,,rules_M.yaml:   - M-N07: overrides unknown norm X-N99
+M,R8,R,unknown day,M:M-N07,stopped,,build_crash,,,,rules_M.yaml:   - M-N07: unknown day Xyz
+M,V1,V,unknown rule type,M:M-N07,stopped,,build_crash,,,,rules_M.yaml:   - M-N07: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N07,stopped,,build_crash,,,,rules_M.yaml:   - M-N07: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N07,stopped,,stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N07,stopped,,pass,,,,rules_M.yaml:   - M-N07: only obligations have an action
+M,V9,V,missing rule text,M:M-N07,crash,,build_crash,,,,KeyError: 'text'
+M,V10,V,impossible time (25:00),M:M-N07,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+M,V11,V,time window of zero length,M:M-N07,ok,pass,pass,pass,none,2592,
+M,X1,X,exception to a rule of higher authority,M:M-N07>M-N06,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,X2,X,exception and rule share no place,M:M-N07>M-N06,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,X3,X,exception of the same type as its rule,M:M-N07>M-N06,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+M,X4,X,two rules declared exceptions to each other,M:M-N07>M-N06,ok,pass,pass,pass,none,2592,
+M,W1,W,forgotten exception,M:M-N07,ok,pass,pass,stopped,changed,55,
+M,W2,W,wrong role,M:M-N07,ok,pass,pass,stopped,changed,7,
+M,W3,W,wrong place,M:M-N07,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,W4,W,time window shifted by two hours,M:M-N07,ok,pass,pass,stopped,changed,63,
+M,W6,W,safety and regulation swapped,M:M-N07,ok,pass,pass,pass,none,2592,
+M,R3,R,unknown zone,M:M-N08,stopped,,build_crash,,,,rules_M.yaml:   - M-N08: unknown zone NoZone
+M,R8,R,unknown day,M:M-N08,stopped,,build_crash,,,,rules_M.yaml:   - M-N08: unknown day Xyz
+M,V1,V,unknown rule type,M:M-N08,stopped,,build_crash,,,,rules_M.yaml:   - M-N08: type must be prohibition|permission|obligation   - M-N08: only obligations have an action
+M,V2,V,unknown authority,M:M-N08,stopped,,build_crash,,,,rules_M.yaml:   - M-N08: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N08,stopped,,stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V4,V,obligation without an action,M:M-N08,stopped,,build_crash,,,,"rules_M.yaml:   - M-N08: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+M,V9,V,missing rule text,M:M-N08,crash,,build_crash,,,,KeyError: 'text'
+M,V10,V,impossible time (25:00),M:M-N08,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+M,V11,V,time window of zero length,M:M-N08,ok,pass,pass,pass,changed,1,
+M,W4,W,time window shifted by two hours,M:M-N08,ok,pass,pass,pass,changed,7,
+M,W6,W,safety and regulation swapped,M:M-N08,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N09,stopped,,stopped,,,,rules_M.yaml:   - M-N09: unknown space X-99
+M,V1,V,unknown rule type,M:M-N09,stopped,,build_crash,,,,rules_M.yaml:   - M-N09: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N09,stopped,,build_crash,,,,rules_M.yaml:   - M-N09: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N09,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids   - M-N10: overrides unknown norm M-N09
+M,V5,V,action on a prohibition or permission,M:M-N09,stopped,,pass,,,,rules_M.yaml:   - M-N09: only obligations have an action
+M,V9,V,missing rule text,M:M-N09,crash,,build_crash,,,,KeyError: 'text'
+M,V10,V,impossible time (25:00),M:M-N09,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+M,V11,V,time window of zero length,M:M-N09,ok,pass,pass,stopped,changed,5,
+M,W3,W,wrong place,M:M-N09,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,W4,W,time window shifted by two hours,M:M-N09,ok,pass,pass,stopped,changed,5,
+M,W6,W,safety and regulation swapped,M:M-N09,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,R1,R,unknown space,M:M-N10,stopped,,stopped,,,,rules_M.yaml:   - M-N10: unknown space X-99
+M,R5,R,unknown role,M:M-N10,stopped,,pass,,,,rules_M.yaml:   - M-N10: unknown role Guest
+M,R7,R,exception to an unknown rule,M:M-N10,stopped,,build_stopped,,,,rules_M.yaml:   - M-N10: overrides unknown norm X-N99
+M,V1,V,unknown rule type,M:M-N10,stopped,,build_crash,,,,rules_M.yaml:   - M-N10: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N10,stopped,,build_crash,,,,rules_M.yaml:   - M-N10: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N10,stopped,,stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N10,stopped,,pass,,,,rules_M.yaml:   - M-N10: only obligations have an action
+M,V9,V,missing rule text,M:M-N10,crash,,build_crash,,,,KeyError: 'text'
+M,X1,X,exception to a rule of higher authority,M:M-N10>M-N09,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,X2,X,exception and rule share no place,M:M-N10>M-N09,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,X3,X,exception of the same type as its rule,M:M-N10>M-N09,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+M,X4,X,two rules declared exceptions to each other,M:M-N10>M-N09,ok,pass,pass,pass,none,2592,
+M,W1,W,forgotten exception,M:M-N10,ok,pass,pass,stopped,changed,73,
+M,W2,W,wrong role,M:M-N10,ok,pass,pass,stopped,changed,1,
+M,W3,W,wrong place,M:M-N10,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,W6,W,safety and regulation swapped,M:M-N10,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N11,stopped,,stopped,,,,rules_M.yaml:   - M-N11: unknown space X-99
+M,R5,R,unknown role,M:M-N11,stopped,,pass,,,,rules_M.yaml:   - M-N11: unknown role Guest
+M,V1,V,unknown rule type,M:M-N11,stopped,,build_crash,,,,rules_M.yaml:   - M-N11: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N11,stopped,,build_crash,,,,rules_M.yaml:   - M-N11: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N11,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N11,stopped,,pass,,,,rules_M.yaml:   - M-N11: only obligations have an action
+M,V9,V,missing rule text,M:M-N11,crash,,build_crash,,,,KeyError: 'text'
+M,W2,W,wrong role,M:M-N11,ok,pass,pass,stopped,changed,1,
+M,W3,W,wrong place,M:M-N11,ok,pass,pass,pass,changed,1,
+M,W5,W,prohibition and permission swapped,M:M-N11,ok,pass,pass,pass,changed,1,
+M,W6,W,safety and regulation swapped,M:M-N11,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N12,stopped,,stopped,,,,rules_M.yaml:   - M-N12: unknown space X-99
+M,R5,R,unknown role,M:M-N12,stopped,,pass,,,,rules_M.yaml:   - M-N12: unknown role Guest
+M,V1,V,unknown rule type,M:M-N12,stopped,,build_crash,,,,rules_M.yaml:   - M-N12: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N12,stopped,,build_crash,,,,rules_M.yaml:   - M-N12: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N12,stopped,,stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N12,stopped,,pass,,,,rules_M.yaml:   - M-N12: only obligations have an action
+M,V9,V,missing rule text,M:M-N12,crash,,build_crash,,,,KeyError: 'text'
+M,W2,W,wrong role,M:M-N12,ok,pass,pass,pass,none,2592,
+M,W3,W,wrong place,M:M-N12,ok,pass,pass,pass,none,2592,
+M,W5,W,prohibition and permission swapped,M:M-N12,ok,pass,pass,stopped,changed,49,
+M,W6,W,safety and regulation swapped,M:M-N12,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N13,stopped,,stopped,,,,rules_M.yaml:   - M-N13: unknown space X-99
+M,R6,R,unknown state variable,M:M-N13,stopped,,stopped,,,,rules_M.yaml:   - M-N13: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N13,stopped,,stopped,,,,rules_M.yaml:   - M-N13: value no_value not allowed for kitchen_M13
+M,V1,V,unknown rule type,M:M-N13,stopped,,build_crash,,,,rules_M.yaml:   - M-N13: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N13,stopped,,build_crash,,,,rules_M.yaml:   - M-N13: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N13,stopped,,stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N13,stopped,,pass,,,,rules_M.yaml:   - M-N13: only obligations have an action
+M,V9,V,missing rule text,M:M-N13,crash,,build_crash,,,,KeyError: 'text'
+M,W3,W,wrong place,M:M-N13,ok,pass,pass,stopped,changed,625,
+M,W5,W,prohibition and permission swapped,M:M-N13,ok,pass,pass,stopped,changed,577,
+M,W6,W,safety and regulation swapped,M:M-N13,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N14,stopped,,stopped,,,,rules_M.yaml:   - M-N14: unknown space X-99
+M,V1,V,unknown rule type,M:M-N14,stopped,,build_crash,,,,rules_M.yaml:   - M-N14: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N14,stopped,,build_crash,,,,rules_M.yaml:   - M-N14: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N14,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N14,stopped,,pass,,,,rules_M.yaml:   - M-N14: only obligations have an action
+M,V9,V,missing rule text,M:M-N14,crash,,build_crash,,,,KeyError: 'text'
+M,V10,V,impossible time (25:00),M:M-N14,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+M,V11,V,time window of zero length,M:M-N14,ok,pass,pass,stopped,changed,1,
+M,W3,W,wrong place,M:M-N14,ok,pass,pass,stopped,changed,3,
+M,W4,W,time window shifted by two hours,M:M-N14,ok,pass,pass,stopped,changed,3,
+M,W5,W,prohibition and permission swapped,M:M-N14,ok,pass,pass,stopped,changed,3,
+M,W6,W,safety and regulation swapped,M:M-N14,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N15,stopped,,stopped,,,,rules_M.yaml:   - M-N15: unknown space X-99
+M,R8,R,unknown day,M:M-N15,stopped,,build_crash,,,,rules_M.yaml:   - M-N15: unknown day Xyz
+M,V1,V,unknown rule type,M:M-N15,stopped,,build_crash,,,,rules_M.yaml:   - M-N15: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N15,stopped,,build_crash,,,,rules_M.yaml:   - M-N15: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N15,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids   - M-N16: overrides unknown norm M-N15
+M,V5,V,action on a prohibition or permission,M:M-N15,stopped,,pass,,,,rules_M.yaml:   - M-N15: only obligations have an action
+M,V9,V,missing rule text,M:M-N15,crash,,build_crash,,,,KeyError: 'text'
+M,V10,V,impossible time (25:00),M:M-N15,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+M,V11,V,time window of zero length,M:M-N15,ok,pass,pass,stopped,changed,1,
+M,W3,W,wrong place,M:M-N15,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,W4,W,time window shifted by two hours,M:M-N15,ok,pass,pass,pass,changed,11,
+M,W6,W,safety and regulation swapped,M:M-N15,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,R1,R,unknown space,M:M-N16,stopped,,stopped,,,,rules_M.yaml:   - M-N16: unknown space X-99
+M,R5,R,unknown role,M:M-N16,stopped,,pass,,,,rules_M.yaml:   - M-N16: unknown role Guest
+M,R7,R,exception to an unknown rule,M:M-N16,stopped,,build_stopped,,,,rules_M.yaml:   - M-N16: overrides unknown norm X-N99
+M,V1,V,unknown rule type,M:M-N16,stopped,,build_crash,,,,rules_M.yaml:   - M-N16: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N16,stopped,,build_crash,,,,rules_M.yaml:   - M-N16: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N16,stopped,,stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N16,stopped,,pass,,,,rules_M.yaml:   - M-N16: only obligations have an action
+M,V9,V,missing rule text,M:M-N16,crash,,build_crash,,,,KeyError: 'text'
+M,X1,X,exception to a rule of higher authority,M:M-N16>M-N15,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+M,X2,X,exception and rule share no place,M:M-N16>M-N15,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,X3,X,exception of the same type as its rule,M:M-N16>M-N15,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+M,X4,X,two rules declared exceptions to each other,M:M-N16>M-N15,ok,pass,pass,pass,none,2592,
+M,W1,W,forgotten exception,M:M-N16,ok,pass,pass,stopped,changed,59,
+M,W2,W,wrong role,M:M-N16,ok,pass,pass,stopped,changed,11,
+M,W3,W,wrong place,M:M-N16,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+M,W6,W,safety and regulation swapped,M:M-N16,ok,pass,pass,pass,none,2592,
+M,R4,R,unknown room type,M:M-N17,stopped,,build_stopped,,,,rules_M.yaml:   - M-N17: no room of type NoType
+M,V1,V,unknown rule type,M:M-N17,stopped,,build_crash,,,,rules_M.yaml:   - M-N17: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N17,stopped,,build_crash,,,,rules_M.yaml:   - M-N17: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N17,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N17,stopped,,pass,,,,rules_M.yaml:   - M-N17: only obligations have an action
+M,V9,V,missing rule text,M:M-N17,crash,,build_crash,,,,KeyError: 'text'
+M,W5,W,prohibition and permission swapped,M:M-N17,ok,pass,pass,stopped,changed,1,
+M,W6,W,safety and regulation swapped,M:M-N17,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N18,stopped,,stopped,,,,rules_M.yaml:   - M-N18: unknown space X-99
+M,R6,R,unknown state variable,M:M-N18,stopped,,stopped,,,,rules_M.yaml:   - M-N18: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N18,stopped,,stopped,,,,rules_M.yaml:   - M-N18: value no_value not allowed for meeting_M17
+M,V1,V,unknown rule type,M:M-N18,stopped,,build_crash,,,,rules_M.yaml:   - M-N18: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N18,stopped,,build_crash,,,,rules_M.yaml:   - M-N18: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N18,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N18,stopped,,pass,,,,rules_M.yaml:   - M-N18: only obligations have an action
+M,V9,V,missing rule text,M:M-N18,crash,,build_crash,,,,KeyError: 'text'
+M,W3,W,wrong place,M:M-N18,ok,pass,pass,stopped,changed,865,
+M,W5,W,prohibition and permission swapped,M:M-N18,ok,pass,pass,stopped,changed,865,
+M,W6,W,safety and regulation swapped,M:M-N18,ok,pass,pass,pass,none,2592,
+M,R2,R,unknown connection,M:M-N19,stopped,,stopped,,,,rules_M.yaml:   - M-N19: unknown connection J-X-Y
+M,R6,R,unknown state variable,M:M-N19,stopped,,stopped,,,,rules_M.yaml:   - M-N19: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N19,stopped,,stopped,,,,rules_M.yaml:   - M-N19: value no_value not allowed for fd2
+M,V1,V,unknown rule type,M:M-N19,stopped,,build_crash,,,,rules_M.yaml:   - M-N19: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N19,stopped,,build_crash,,,,rules_M.yaml:   - M-N19: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N19,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N19,stopped,,pass,,,,rules_M.yaml:   - M-N19: only obligations have an action
+M,V9,V,missing rule text,M:M-N19,crash,,build_crash,,,,KeyError: 'text'
+M,W5,W,prohibition and permission swapped,M:M-N19,ok,pass,pass,stopped,changed,289,
+M,W6,W,safety and regulation swapped,M:M-N19,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N20,stopped,,stopped,,,,rules_M.yaml:   - M-N20: unknown space X-99
+M,R6,R,unknown state variable,M:M-N20,stopped,,stopped,,,,rules_M.yaml:   - M-N20: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N20,stopped,,stopped,,,,rules_M.yaml:   - M-N20: value no_value not allowed for lobby_crowd
+M,V1,V,unknown rule type,M:M-N20,stopped,,build_crash,,,,rules_M.yaml:   - M-N20: type must be prohibition|permission|obligation   - M-N20: only obligations have an action
+M,V2,V,unknown authority,M:M-N20,stopped,,build_crash,,,,rules_M.yaml:   - M-N20: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N20,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V4,V,obligation without an action,M:M-N20,stopped,,build_crash,,,,"rules_M.yaml:   - M-N20: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+M,V7,V,speed limit without a value,M:M-N20,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+M,V8,V,negative speed limit,M:M-N20,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+M,V9,V,missing rule text,M:M-N20,crash,,build_crash,,,,KeyError: 'text'
+M,W3,W,wrong place,M:M-N20,ok,pass,pass,pass,changed,1153,
+M,W6,W,safety and regulation swapped,M:M-N20,ok,pass,pass,pass,none,2592,
+M,R1,R,unknown space,M:M-N21,stopped,,stopped,,,,rules_M.yaml:   - M-N21: unknown space X-99
+M,V1,V,unknown rule type,M:M-N21,stopped,,build_crash,,,,rules_M.yaml:   - M-N21: type must be prohibition|permission|obligation   - M-N21: only obligations have an action
+M,V2,V,unknown authority,M:M-N21,stopped,,build_crash,,,,rules_M.yaml:   - M-N21: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N21,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V4,V,obligation without an action,M:M-N21,stopped,,build_crash,,,,"rules_M.yaml:   - M-N21: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+M,V9,V,missing rule text,M:M-N21,crash,,build_crash,,,,KeyError: 'text'
+M,W3,W,wrong place,M:M-N21,ok,pass,pass,pass,changed,1,
+M,W6,W,safety and regulation swapped,M:M-N21,ok,pass,pass,pass,none,2592,
+M,R3,R,unknown zone,M:M-N22,stopped,,build_crash,,,,rules_M.yaml:   - M-N22: unknown zone NoZone
+M,V1,V,unknown rule type,M:M-N22,stopped,,build_crash,,,,rules_M.yaml:   - M-N22: type must be prohibition|permission|obligation   - M-N22: only obligations have an action
+M,V2,V,unknown authority,M:M-N22,stopped,,build_crash,,,,rules_M.yaml:   - M-N22: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N22,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V4,V,obligation without an action,M:M-N22,stopped,,build_crash,,,,"rules_M.yaml:   - M-N22: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+M,V9,V,missing rule text,M:M-N22,crash,,build_crash,,,,KeyError: 'text'
+M,W6,W,safety and regulation swapped,M:M-N22,ok,pass,pass,pass,none,2592,
+M,R6,R,unknown state variable,M:M-N23,stopped,,stopped,,,,rules_M.yaml:   - M-N23: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N23,stopped,,stopped,,,,rules_M.yaml:   - M-N23: value no_value not allowed for fire_alarm
+M,V1,V,unknown rule type,M:M-N23,stopped,,build_crash,,,,rules_M.yaml:   - M-N23: type must be prohibition|permission|obligation   - M-N23: only obligations have an action
+M,V2,V,unknown authority,M:M-N23,stopped,,build_crash,,,,rules_M.yaml:   - M-N23: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N23,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V4,V,obligation without an action,M:M-N23,stopped,,build_crash,,,,"rules_M.yaml:   - M-N23: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+M,V9,V,missing rule text,M:M-N23,crash,,build_crash,,,,KeyError: 'text'
+M,W6,W,safety and regulation swapped,M:M-N23,ok,pass,pass,pass,none,2592,
+M,R2,R,unknown connection,M:M-N24,stopped,,stopped,,,,rules_M.yaml:   - M-N24: unknown connection J-X-Y
+M,R6,R,unknown state variable,M:M-N24,stopped,,stopped,,,,rules_M.yaml:   - M-N24: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N24,stopped,,stopped,,,,rules_M.yaml:   - M-N24: value no_value not allowed for blocked_B1
+M,V1,V,unknown rule type,M:M-N24,stopped,,build_crash,,,,rules_M.yaml:   - M-N24: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N24,stopped,,build_crash,,,,rules_M.yaml:   - M-N24: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N24,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N24,stopped,,pass,,,,rules_M.yaml:   - M-N24: only obligations have an action
+M,V9,V,missing rule text,M:M-N24,crash,,build_crash,,,,KeyError: 'text'
+M,W5,W,prohibition and permission swapped,M:M-N24,ok,pass,pass,pass,changed,1729,
+M,W6,W,safety and regulation swapped,M:M-N24,ok,pass,pass,pass,none,2592,
+M,R2,R,unknown connection,M:M-N25,stopped,,stopped,,,,rules_M.yaml:   - M-N25: unknown connection J-X-Y
+M,R6,R,unknown state variable,M:M-N25,stopped,,stopped,,,,rules_M.yaml:   - M-N25: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N25,stopped,,stopped,,,,rules_M.yaml:   - M-N25: value no_value not allowed for blocked_B2
+M,V1,V,unknown rule type,M:M-N25,stopped,,build_crash,,,,rules_M.yaml:   - M-N25: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N25,stopped,,build_crash,,,,rules_M.yaml:   - M-N25: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N25,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N25,stopped,,pass,,,,rules_M.yaml:   - M-N25: only obligations have an action
+M,V9,V,missing rule text,M:M-N25,crash,,build_crash,,,,KeyError: 'text'
+M,W5,W,prohibition and permission swapped,M:M-N25,ok,pass,pass,stopped,changed,2017,
+M,W6,W,safety and regulation swapped,M:M-N25,ok,pass,pass,pass,none,2592,
+M,R2,R,unknown connection,M:M-N26,stopped,,stopped,,,,rules_M.yaml:   - M-N26: unknown connection J-X-Y
+M,R6,R,unknown state variable,M:M-N26,stopped,,stopped,,,,rules_M.yaml:   - M-N26: unknown state no_state
+M,V6,V,state value that is not allowed,M:M-N26,stopped,,stopped,,,,rules_M.yaml:   - M-N26: value no_value not allowed for blocked_B3
+M,V1,V,unknown rule type,M:M-N26,stopped,,build_crash,,,,rules_M.yaml:   - M-N26: type must be prohibition|permission|obligation
+M,V2,V,unknown authority,M:M-N26,stopped,,build_crash,,,,rules_M.yaml:   - M-N26: authority must be safety|regulation
+M,V3,V,duplicate rule identifier,M:M-N26,stopped,,build_stopped,,,,rules_M.yaml:   - duplicate norm ids
+M,V5,V,action on a prohibition or permission,M:M-N26,stopped,,pass,,,,rules_M.yaml:   - M-N26: only obligations have an action
+M,V9,V,missing rule text,M:M-N26,crash,,build_crash,,,,KeyError: 'text'
+M,W5,W,prohibition and permission swapped,M:M-N26,ok,pass,pass,stopped,changed,2305,
+M,W6,W,safety and regulation swapped,M:M-N26,ok,pass,pass,pass,none,2592,
+M,V12,V,default state that is not allowed,M:fd2,stopped,,pass,,,,rules_M.yaml:   - state fd2: default not in values
+M,V12,V,default state that is not allowed,M:kitchen_M13,stopped,,pass,,,,rules_M.yaml:   - state kitchen_M13: default not in values
+M,V12,V,default state that is not allowed,M:meeting_M17,stopped,,pass,,,,rules_M.yaml:   - state meeting_M17: default not in values
+M,V12,V,default state that is not allowed,M:lobby_crowd,stopped,,pass,,,,rules_M.yaml:   - state lobby_crowd: default not in values
+M,V12,V,default state that is not allowed,M:fire_alarm,stopped,,pass,,,,rules_M.yaml:   - state fire_alarm: default not in values
+M,V12,V,default state that is not allowed,M:blocked_B1,stopped,,pass,,,,rules_M.yaml:   - state blocked_B1: default not in values
+M,V12,V,default state that is not allowed,M:blocked_B2,stopped,,pass,,,,rules_M.yaml:   - state blocked_B2: default not in values
+M,V12,V,default state that is not allowed,M:blocked_B3,stopped,,pass,,,,rules_M.yaml:   - state blocked_B3: default not in values
+M,R9,R,unknown parent role,M:Admin,stopped,,pass,,,,rules_M.yaml:   - role Admin: unknown parent Guest
+M,T1,T,room without a door,M:M-01,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-02,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-03,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-04,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-05,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-06,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-07,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-08,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-09,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-10,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-11,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-12,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-13,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-14,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-15,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-16,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-17,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-18,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-19,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-20,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-21,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-22,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-23,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-24,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-25,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-26,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-27,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-28,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-29,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-30,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-31,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-32,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-33,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-34,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-35,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-36,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-37,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-38,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-39,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T1,T,room without a door,M:M-40,ok,stopped,stopped,,,,Message: Space has no door or opening.
+M,T2,T,door to an unknown space,M:D-M-01-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-02-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-03-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-04-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-05-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-06-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-07-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-08-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-09-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-10-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-11-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-12-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-13-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-14-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-15-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-16-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-17-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-18-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-19-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-20-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-20-CM2,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-21-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-22-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-23-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-23-CM2,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-24-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-24-CM2,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-25-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-26-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-27-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-28-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-29-CN,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-30-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-31-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-32-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-33-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-34-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-35-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-36-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-37-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-38-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-39-CS,crash,,build_crash,,,,KeyError: 'X-99'
+M,T2,T,door to an unknown space,M:D-M-40-CS,crash,,build_crash,,,,KeyError: 'X-99'
+C,C0,C,unmodified copy (control),C:none,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N01,stopped,,stopped,,,,rules_C.yaml:   - C-N01: unknown connection J-X-Y
+C,V1,V,unknown rule type,C:C-N01,stopped,,build_crash,,,,rules_C.yaml:   - C-N01: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N01,stopped,,build_crash,,,,rules_C.yaml:   - C-N01: authority must be safety|regulation
+C,V5,V,action on a prohibition or permission,C:C-N01,stopped,,pass,,,,rules_C.yaml:   - C-N01: only obligations have an action
+C,V9,V,missing rule text,C:C-N01,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N01,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N01,ok,pass,pass,stopped,changed,5,
+C,W4,W,time window shifted by two hours,C:C-N01,ok,pass,pass,stopped,changed,17,
+C,W5,W,prohibition and permission swapped,C:C-N01,ok,pass,pass,stopped,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N01,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N02,stopped,,stopped,,,,rules_C.yaml:   - C-N02: unknown connection J-X-Y
+C,V1,V,unknown rule type,C:C-N02,stopped,,build_crash,,,,rules_C.yaml:   - C-N02: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N02,stopped,,build_crash,,,,rules_C.yaml:   - C-N02: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N02,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N03: overrides unknown norm C-N02
+C,V5,V,action on a prohibition or permission,C:C-N02,stopped,,pass,,,,rules_C.yaml:   - C-N02: only obligations have an action
+C,V9,V,missing rule text,C:C-N02,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N02,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N02,ok,pass,pass,stopped,changed,3,
+C,W4,W,time window shifted by two hours,C:C-N02,ok,pass,pass,stopped,changed,3,
+C,W6,W,safety and regulation swapped,C:C-N02,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R2,R,unknown connection,C:C-N03,stopped,,stopped,,,,rules_C.yaml:   - C-N03: unknown connection J-X-Y
+C,R5,R,unknown role,C:C-N03,stopped,,pass,,,,rules_C.yaml:   - C-N03: unknown role Guest
+C,R7,R,exception to an unknown rule,C:C-N03,stopped,,build_stopped,,,,rules_C.yaml:   - C-N03: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N03,stopped,,build_crash,,,,rules_C.yaml:   - C-N03: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N03,stopped,,build_crash,,,,rules_C.yaml:   - C-N03: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N03,stopped,,stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N03,stopped,,pass,,,,rules_C.yaml:   - C-N03: only obligations have an action
+C,V9,V,missing rule text,C:C-N03,crash,,build_crash,,,,KeyError: 'text'
+C,X1,X,exception to a rule of higher authority,C:C-N03>C-N02,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N03>C-N02,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N03>C-N02,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N03>C-N02,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N03,ok,pass,pass,stopped,changed,137,
+C,W2,W,wrong role,C:C-N03,ok,pass,pass,stopped,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N03,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N04,stopped,,stopped,,,,rules_C.yaml:   - C-N04: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N04,stopped,,stopped,,,,rules_C.yaml:   - C-N04: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N04,stopped,,stopped,,,,rules_C.yaml:   - C-N04: value no_value not allowed for gate_FA
+C,V1,V,unknown rule type,C:C-N04,stopped,,build_crash,,,,rules_C.yaml:   - C-N04: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N04,stopped,,build_crash,,,,rules_C.yaml:   - C-N04: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N04,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N04,stopped,,pass,,,,rules_C.yaml:   - C-N04: only obligations have an action
+C,V9,V,missing rule text,C:C-N04,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N04,ok,pass,pass,stopped,changed,613,
+C,W6,W,safety and regulation swapped,C:C-N04,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N05,stopped,,stopped,,,,rules_C.yaml:   - C-N05: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N05,stopped,,stopped,,,,rules_C.yaml:   - C-N05: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N05,stopped,,stopped,,,,rules_C.yaml:   - C-N05: value no_value not allowed for gate_CF2
+C,V1,V,unknown rule type,C:C-N05,stopped,,build_crash,,,,rules_C.yaml:   - C-N05: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N05,stopped,,build_crash,,,,rules_C.yaml:   - C-N05: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N05,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N05,stopped,,pass,,,,rules_C.yaml:   - C-N05: only obligations have an action
+C,V9,V,missing rule text,C:C-N05,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N05,ok,pass,pass,stopped,changed,1225,
+C,W6,W,safety and regulation swapped,C:C-N05,ok,pass,pass,pass,none,8568,
+C,R3,R,unknown zone,C:C-N06,stopped,,build_crash,,,,rules_C.yaml:   - C-N06: unknown zone NoZone
+C,R5,R,unknown role,C:C-N06,stopped,,pass,,,,rules_C.yaml:   - C-N06: unknown role Guest
+C,V1,V,unknown rule type,C:C-N06,stopped,,build_crash,,,,rules_C.yaml:   - C-N06: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N06,stopped,,build_crash,,,,rules_C.yaml:   - C-N06: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N06,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N07: overrides unknown norm C-N06
+C,V5,V,action on a prohibition or permission,C:C-N06,stopped,,pass,,,,rules_C.yaml:   - C-N06: only obligations have an action
+C,V9,V,missing rule text,C:C-N06,crash,,build_crash,,,,KeyError: 'text'
+C,W2,W,wrong role,C:C-N06,ok,pass,pass,stopped,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N06,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R1,R,unknown space,C:C-N07,stopped,,stopped,,,,rules_C.yaml:   - C-N07: unknown space X-99
+C,R5,R,unknown role,C:C-N07,stopped,,pass,,,,rules_C.yaml:   - C-N07: unknown role Guest
+C,R7,R,exception to an unknown rule,C:C-N07,stopped,,build_stopped,,,,rules_C.yaml:   - C-N07: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N07,stopped,,build_crash,,,,rules_C.yaml:   - C-N07: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N07,stopped,,build_crash,,,,rules_C.yaml:   - C-N07: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N07,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N07,stopped,,pass,,,,rules_C.yaml:   - C-N07: only obligations have an action
+C,V9,V,missing rule text,C:C-N07,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N07,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N07,ok,pass,pass,stopped,changed,1,
+C,X1,X,exception to a rule of higher authority,C:C-N07>C-N06,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N07>C-N06,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N07>C-N06,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N07>C-N06,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N07,ok,pass,pass,stopped,changed,11,
+C,W2,W,wrong role,C:C-N07,ok,pass,pass,stopped,changed,11,
+C,W3,W,wrong place,C:C-N07,ok,pass,pass,stopped,changed,11,
+C,W4,W,time window shifted by two hours,C:C-N07,ok,pass,pass,stopped,changed,11,
+C,W6,W,safety and regulation swapped,C:C-N07,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N08,stopped,,stopped,,,,rules_C.yaml:   - C-N08: unknown space X-99
+C,R5,R,unknown role,C:C-N08,stopped,,pass,,,,rules_C.yaml:   - C-N08: unknown role Guest
+C,V1,V,unknown rule type,C:C-N08,stopped,,build_crash,,,,rules_C.yaml:   - C-N08: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N08,stopped,,build_crash,,,,rules_C.yaml:   - C-N08: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N08,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N09: overrides unknown norm C-N08
+C,V5,V,action on a prohibition or permission,C:C-N08,stopped,,pass,,,,rules_C.yaml:   - C-N08: only obligations have an action
+C,V9,V,missing rule text,C:C-N08,crash,,build_crash,,,,KeyError: 'text'
+C,W2,W,wrong role,C:C-N08,ok,pass,pass,stopped,changed,69,
+C,W3,W,wrong place,C:C-N08,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W6,W,safety and regulation swapped,C:C-N08,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R1,R,unknown space,C:C-N09,stopped,,stopped,,,,rules_C.yaml:   - C-N09: unknown space X-99
+C,R5,R,unknown role,C:C-N09,stopped,,pass,,,,rules_C.yaml:   - C-N09: unknown role Guest
+C,R7,R,exception to an unknown rule,C:C-N09,stopped,,build_stopped,,,,rules_C.yaml:   - C-N09: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N09,stopped,,build_crash,,,,rules_C.yaml:   - C-N09: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N09,stopped,,build_crash,,,,rules_C.yaml:   - C-N09: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N09,stopped,,stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N09,stopped,,pass,,,,rules_C.yaml:   - C-N09: only obligations have an action
+C,V9,V,missing rule text,C:C-N09,crash,,build_crash,,,,KeyError: 'text'
+C,X1,X,exception to a rule of higher authority,C:C-N09>C-N08,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N09>C-N08,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N09>C-N08,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N09>C-N08,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N09,ok,pass,pass,stopped,changed,103,
+C,W2,W,wrong role,C:C-N09,ok,pass,pass,stopped,changed,103,
+C,W3,W,wrong place,C:C-N09,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W6,W,safety and regulation swapped,C:C-N09,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N10,stopped,,stopped,,,,rules_C.yaml:   - C-N10: unknown space X-99
+C,V1,V,unknown rule type,C:C-N10,stopped,,build_crash,,,,rules_C.yaml:   - C-N10: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N10,stopped,,build_crash,,,,rules_C.yaml:   - C-N10: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N10,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N11: overrides unknown norm C-N10   - C-N12: overrides unknown norm C-N10
+C,V5,V,action on a prohibition or permission,C:C-N10,stopped,,pass,,,,rules_C.yaml:   - C-N10: only obligations have an action
+C,V9,V,missing rule text,C:C-N10,crash,,build_crash,,,,KeyError: 'text'
+C,W3,W,wrong place,C:C-N10,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W6,W,safety and regulation swapped,C:C-N10,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R1,R,unknown space,C:C-N11,stopped,,stopped,,,,rules_C.yaml:   - C-N11: unknown space X-99
+C,R5,R,unknown role,C:C-N11,stopped,,pass,,,,rules_C.yaml:   - C-N11: unknown role Guest
+C,R6,R,unknown state variable,C:C-N11,stopped,,stopped,,,,rules_C.yaml:   - C-N11: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N11,stopped,,stopped,,,,rules_C.yaml:   - C-N11: value no_value not allowed for robot_cell
+C,R7,R,exception to an unknown rule,C:C-N11,stopped,,build_stopped,,,,rules_C.yaml:   - C-N11: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N11,stopped,,build_crash,,,,rules_C.yaml:   - C-N11: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N11,stopped,,build_crash,,,,rules_C.yaml:   - C-N11: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N11,stopped,,stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N11,stopped,,pass,,,,rules_C.yaml:   - C-N11: only obligations have an action
+C,V9,V,missing rule text,C:C-N11,crash,,build_crash,,,,KeyError: 'text'
+C,X1,X,exception to a rule of higher authority,C:C-N11>C-N10,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N11>C-N10,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N11>C-N10,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N11>C-N10,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N11,ok,pass,pass,stopped,changed,1939,
+C,W2,W,wrong role,C:C-N11,ok,pass,pass,stopped,changed,1939,
+C,W3,W,wrong place,C:C-N11,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W6,W,safety and regulation swapped,C:C-N11,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N12,stopped,,stopped,,,,rules_C.yaml:   - C-N12: unknown space X-99
+C,R5,R,unknown role,C:C-N12,stopped,,pass,,,,rules_C.yaml:   - C-N12: unknown role Guest
+C,R6,R,unknown state variable,C:C-N12,stopped,,stopped,,,,rules_C.yaml:   - C-N12: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N12,stopped,,stopped,,,,rules_C.yaml:   - C-N12: value no_value not allowed for robot_cell
+C,R7,R,exception to an unknown rule,C:C-N12,stopped,,build_stopped,,,,rules_C.yaml:   - C-N12: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N12,stopped,,build_crash,,,,rules_C.yaml:   - C-N12: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N12,stopped,,build_crash,,,,rules_C.yaml:   - C-N12: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N12,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N12,stopped,,pass,,,,rules_C.yaml:   - C-N12: only obligations have an action
+C,V9,V,missing rule text,C:C-N12,crash,,build_crash,,,,KeyError: 'text'
+C,X1,X,exception to a rule of higher authority,C:C-N12>C-N10,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N12>C-N10,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N12>C-N10,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N12>C-N10,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N12,ok,pass,pass,stopped,changed,2585,
+C,W2,W,wrong role,C:C-N12,ok,pass,pass,stopped,changed,2585,
+C,W3,W,wrong place,C:C-N12,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W6,W,safety and regulation swapped,C:C-N12,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N13,stopped,,stopped,,,,rules_C.yaml:   - C-N13: unknown space X-99
+C,R6,R,unknown state variable,C:C-N13,stopped,,stopped,,,,rules_C.yaml:   - C-N13: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N13,stopped,,stopped,,,,rules_C.yaml:   - C-N13: value no_value not allowed for robot_cell
+C,V1,V,unknown rule type,C:C-N13,stopped,,build_crash,,,,rules_C.yaml:   - C-N13: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N13,stopped,,build_crash,,,,rules_C.yaml:   - C-N13: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N13,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N13,stopped,,pass,,,,rules_C.yaml:   - C-N13: only obligations have an action
+C,V9,V,missing rule text,C:C-N13,crash,,build_crash,,,,KeyError: 'text'
+C,W3,W,wrong place,C:C-N13,ok,pass,pass,pass,changed,69,
+C,W5,W,prohibition and permission swapped,C:C-N13,ok,pass,pass,stopped,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N13,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N14,stopped,,stopped,,,,rules_C.yaml:   - C-N14: unknown space X-99
+C,R5,R,unknown role,C:C-N14,stopped,,pass,,,,rules_C.yaml:   - C-N14: unknown role Guest
+C,V1,V,unknown rule type,C:C-N14,stopped,,build_crash,,,,rules_C.yaml:   - C-N14: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N14,stopped,,build_crash,,,,rules_C.yaml:   - C-N14: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N14,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N15: overrides unknown norm C-N14
+C,V5,V,action on a prohibition or permission,C:C-N14,stopped,,pass,,,,rules_C.yaml:   - C-N14: only obligations have an action
+C,V9,V,missing rule text,C:C-N14,crash,,build_crash,,,,KeyError: 'text'
+C,W2,W,wrong role,C:C-N14,ok,pass,pass,pass,changed,69,
+C,W3,W,wrong place,C:C-N14,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W6,W,safety and regulation swapped,C:C-N14,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R1,R,unknown space,C:C-N15,stopped,,stopped,,,,rules_C.yaml:   - C-N15: unknown space X-99
+C,R5,R,unknown role,C:C-N15,stopped,,pass,,,,rules_C.yaml:   - C-N15: unknown role Guest
+C,R7,R,exception to an unknown rule,C:C-N15,stopped,,build_stopped,,,,rules_C.yaml:   - C-N15: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N15,stopped,,build_crash,,,,rules_C.yaml:   - C-N15: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N15,stopped,,build_crash,,,,rules_C.yaml:   - C-N15: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N15,stopped,,stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N15,stopped,,pass,,,,rules_C.yaml:   - C-N15: only obligations have an action
+C,V9,V,missing rule text,C:C-N15,crash,,build_crash,,,,KeyError: 'text'
+C,X1,X,exception to a rule of higher authority,C:C-N15>C-N14,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N15>C-N14,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N15>C-N14,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N15>C-N14,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N15,ok,pass,pass,stopped,changed,137,
+C,W2,W,wrong role,C:C-N15,ok,pass,pass,stopped,changed,137,
+C,W3,W,wrong place,C:C-N15,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W6,W,safety and regulation swapped,C:C-N15,ok,pass,pass,pass,none,8568,
+C,R3,R,unknown zone,C:C-N16,stopped,,build_crash,,,,rules_C.yaml:   - C-N16: unknown zone NoZone
+C,V1,V,unknown rule type,C:C-N16,stopped,,build_crash,,,,rules_C.yaml:   - C-N16: type must be prohibition|permission|obligation   - C-N16: only obligations have an action
+C,V2,V,unknown authority,C:C-N16,stopped,,build_crash,,,,rules_C.yaml:   - C-N16: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N16,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V4,V,obligation without an action,C:C-N16,stopped,,build_crash,,,,"rules_C.yaml:   - C-N16: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+C,V7,V,speed limit without a value,C:C-N16,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+C,V8,V,negative speed limit,C:C-N16,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+C,V9,V,missing rule text,C:C-N16,crash,,build_crash,,,,KeyError: 'text'
+C,W6,W,safety and regulation swapped,C:C-N16,ok,pass,pass,pass,none,8568,
+C,R3,R,unknown zone,C:C-N17,stopped,,build_crash,,,,rules_C.yaml:   - C-N17: unknown zone NoZone
+C,V1,V,unknown rule type,C:C-N17,stopped,,build_crash,,,,rules_C.yaml:   - C-N17: type must be prohibition|permission|obligation   - C-N17: only obligations have an action
+C,V2,V,unknown authority,C:C-N17,stopped,,build_crash,,,,rules_C.yaml:   - C-N17: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N17,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V4,V,obligation without an action,C:C-N17,stopped,,build_crash,,,,"rules_C.yaml:   - C-N17: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+C,V9,V,missing rule text,C:C-N17,crash,,build_crash,,,,KeyError: 'text'
+C,W6,W,safety and regulation swapped,C:C-N17,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N18,stopped,,stopped,,,,rules_C.yaml:   - C-N18: unknown space X-99
+C,R6,R,unknown state variable,C:C-N18,stopped,,stopped,,,,rules_C.yaml:   - C-N18: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N18,stopped,,stopped,,,,rules_C.yaml:   - C-N18: value no_value not allowed for agv_traffic
+C,V1,V,unknown rule type,C:C-N18,stopped,,build_crash,,,,rules_C.yaml:   - C-N18: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N18,stopped,,build_crash,,,,rules_C.yaml:   - C-N18: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N18,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N18,stopped,,pass,,,,rules_C.yaml:   - C-N18: only obligations have an action
+C,V9,V,missing rule text,C:C-N18,crash,,build_crash,,,,KeyError: 'text'
+C,W3,W,wrong place,C:C-N18,ok,pass,pass,pass,changed,3673,
+C,W5,W,prohibition and permission swapped,C:C-N18,ok,pass,pass,stopped,changed,3673,
+C,W6,W,safety and regulation swapped,C:C-N18,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N20,stopped,,stopped,,,,rules_C.yaml:   - C-N20: unknown space X-99
+C,R5,R,unknown role,C:C-N20,stopped,,pass,,,,rules_C.yaml:   - C-N20: unknown role Guest
+C,V1,V,unknown rule type,C:C-N20,stopped,,build_crash,,,,rules_C.yaml:   - C-N20: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N20,stopped,,build_crash,,,,rules_C.yaml:   - C-N20: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N20,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N20,stopped,,pass,,,,rules_C.yaml:   - C-N20: only obligations have an action
+C,V9,V,missing rule text,C:C-N20,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N20,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N20,ok,pass,pass,stopped,changed,1,
+C,W2,W,wrong role,C:C-N20,ok,pass,pass,stopped,changed,1,
+C,W3,W,wrong place,C:C-N20,ok,pass,pass,stopped,changed,1,
+C,W4,W,time window shifted by two hours,C:C-N20,ok,pass,pass,stopped,changed,15,
+C,W5,W,prohibition and permission swapped,C:C-N20,ok,pass,pass,stopped,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N20,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N21,stopped,,stopped,,,,rules_C.yaml:   - C-N21: unknown space X-99
+C,R5,R,unknown role,C:C-N21,stopped,,pass,,,,rules_C.yaml:   - C-N21: unknown role Guest
+C,V1,V,unknown rule type,C:C-N21,stopped,,build_crash,,,,rules_C.yaml:   - C-N21: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N21,stopped,,build_crash,,,,rules_C.yaml:   - C-N21: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N21,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N21,stopped,,pass,,,,rules_C.yaml:   - C-N21: only obligations have an action
+C,V9,V,missing rule text,C:C-N21,crash,,build_crash,,,,KeyError: 'text'
+C,W2,W,wrong role,C:C-N21,ok,pass,pass,stopped,changed,1,
+C,W3,W,wrong place,C:C-N21,ok,pass,pass,stopped,changed,1,
+C,W5,W,prohibition and permission swapped,C:C-N21,ok,pass,pass,pass,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N21,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N22,stopped,,stopped,,,,rules_C.yaml:   - C-N22: unknown space X-99
+C,R6,R,unknown state variable,C:C-N22,stopped,,stopped,,,,rules_C.yaml:   - C-N22: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N22,stopped,,stopped,,,,rules_C.yaml:   - C-N22: value no_value not allowed for kitchen
+C,V1,V,unknown rule type,C:C-N22,stopped,,build_crash,,,,rules_C.yaml:   - C-N22: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N22,stopped,,build_crash,,,,rules_C.yaml:   - C-N22: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N22,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N22,stopped,,pass,,,,rules_C.yaml:   - C-N22: only obligations have an action
+C,V9,V,missing rule text,C:C-N22,crash,,build_crash,,,,KeyError: 'text'
+C,W3,W,wrong place,C:C-N22,ok,pass,pass,stopped,changed,3129,
+C,W5,W,prohibition and permission swapped,C:C-N22,ok,pass,pass,stopped,changed,3061,
+C,W6,W,safety and regulation swapped,C:C-N22,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N23,stopped,,stopped,,,,rules_C.yaml:   - C-N23: unknown space X-99
+C,V1,V,unknown rule type,C:C-N23,stopped,,build_crash,,,,rules_C.yaml:   - C-N23: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N23,stopped,,build_crash,,,,rules_C.yaml:   - C-N23: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N23,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N23,stopped,,pass,,,,rules_C.yaml:   - C-N23: only obligations have an action
+C,V9,V,missing rule text,C:C-N23,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N23,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N23,ok,pass,pass,stopped,changed,1,
+C,W3,W,wrong place,C:C-N23,ok,pass,pass,stopped,changed,17,
+C,W4,W,time window shifted by two hours,C:C-N23,ok,pass,pass,stopped,changed,17,
+C,W5,W,prohibition and permission swapped,C:C-N23,ok,pass,pass,stopped,changed,17,
+C,W6,W,safety and regulation swapped,C:C-N23,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N24,stopped,,stopped,,,,rules_C.yaml:   - C-N24: unknown space X-99
+C,V1,V,unknown rule type,C:C-N24,stopped,,build_crash,,,,rules_C.yaml:   - C-N24: type must be prohibition|permission|obligation   - C-N24: only obligations have an action
+C,V2,V,unknown authority,C:C-N24,stopped,,build_crash,,,,rules_C.yaml:   - C-N24: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N24,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V4,V,obligation without an action,C:C-N24,stopped,,build_crash,,,,"rules_C.yaml:   - C-N24: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+C,V7,V,speed limit without a value,C:C-N24,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+C,V8,V,negative speed limit,C:C-N24,ok,stopped,stopped,,,,Message: A speed-limit obligation needs a positive dn:parameter (m/s).
+C,V9,V,missing rule text,C:C-N24,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N24,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N24,ok,pass,pass,pass,changed,1,
+C,W3,W,wrong place,C:C-N24,ok,pass,pass,pass,changed,15,
+C,W4,W,time window shifted by two hours,C:C-N24,ok,pass,pass,pass,changed,15,
+C,W6,W,safety and regulation swapped,C:C-N24,ok,pass,pass,pass,none,8568,
+C,R3,R,unknown zone,C:C-N30,stopped,,build_crash,,,,rules_C.yaml:   - C-N30: unknown zone NoZone
+C,R5,R,unknown role,C:C-N30,stopped,,pass,,,,rules_C.yaml:   - C-N30: unknown role Guest
+C,V1,V,unknown rule type,C:C-N30,stopped,,build_crash,,,,rules_C.yaml:   - C-N30: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N30,stopped,,build_crash,,,,rules_C.yaml:   - C-N30: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N30,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N34: overrides unknown norm C-N30
+C,V5,V,action on a prohibition or permission,C:C-N30,stopped,,pass,,,,rules_C.yaml:   - C-N30: only obligations have an action
+C,V9,V,missing rule text,C:C-N30,crash,,build_crash,,,,KeyError: 'text'
+C,W2,W,wrong role,C:C-N30,ok,pass,pass,stopped,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N30,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R3,R,unknown zone,C:C-N31,stopped,,build_crash,,,,rules_C.yaml:   - C-N31: unknown zone NoZone
+C,R5,R,unknown role,C:C-N31,stopped,,pass,,,,rules_C.yaml:   - C-N31: unknown role Guest
+C,V1,V,unknown rule type,C:C-N31,stopped,,build_crash,,,,rules_C.yaml:   - C-N31: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N31,stopped,,build_crash,,,,rules_C.yaml:   - C-N31: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N31,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N32: overrides unknown norm C-N31   - C-N37: overrides unknown norm C-N31
+C,V5,V,action on a prohibition or permission,C:C-N31,stopped,,pass,,,,rules_C.yaml:   - C-N31: only obligations have an action
+C,V9,V,missing rule text,C:C-N31,crash,,build_crash,,,,KeyError: 'text'
+C,W2,W,wrong role,C:C-N31,ok,pass,pass,pass,none,8568,
+C,W6,W,safety and regulation swapped,C:C-N31,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R1,R,unknown space,C:C-N32,stopped,,stopped,,,,rules_C.yaml:   - C-N32: unknown space X-99
+C,R5,R,unknown role,C:C-N32,stopped,,pass,,,,rules_C.yaml:   - C-N32: unknown role Guest
+C,R7,R,exception to an unknown rule,C:C-N32,stopped,,build_stopped,,,,rules_C.yaml:   - C-N32: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N32,stopped,,build_crash,,,,rules_C.yaml:   - C-N32: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N32,stopped,,build_crash,,,,rules_C.yaml:   - C-N32: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N32,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids   - C-N33: overrides unknown norm C-N32
+C,V5,V,action on a prohibition or permission,C:C-N32,stopped,,pass,,,,rules_C.yaml:   - C-N32: only obligations have an action
+C,V9,V,missing rule text,C:C-N32,crash,,build_crash,,,,KeyError: 'text'
+C,X1,X,exception to a rule of higher authority,C:C-N32>C-N31,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N32>C-N31,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N32>C-N31,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N32>C-N31,ok,pass,pass,stopped,changed,69,
+C,W1,W,forgotten exception,C:C-N32,ok,pass,pass,pass,none,8568,
+C,W2,W,wrong role,C:C-N32,ok,pass,pass,stopped,changed,69,
+C,W3,W,wrong place,C:C-N32,ok,pass,pass,pass,changed,69,
+C,W6,W,safety and regulation swapped,C:C-N32,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,R1,R,unknown space,C:C-N33,stopped,,stopped,,,,rules_C.yaml:   - C-N33: unknown space X-99
+C,R5,R,unknown role,C:C-N33,stopped,,pass,,,,rules_C.yaml:   - C-N33: unknown role Guest
+C,R7,R,exception to an unknown rule,C:C-N33,stopped,,build_stopped,,,,rules_C.yaml:   - C-N33: overrides unknown norm X-N99
+C,V1,V,unknown rule type,C:C-N33,stopped,,build_crash,,,,rules_C.yaml:   - C-N33: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N33,stopped,,build_crash,,,,rules_C.yaml:   - C-N33: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N33,stopped,,stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N33,stopped,,pass,,,,rules_C.yaml:   - C-N33: only obligations have an action
+C,V9,V,missing rule text,C:C-N33,crash,,build_crash,,,,KeyError: 'text'
+C,X1,X,exception to a rule of higher authority,C:C-N33>C-N32,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N33>C-N32,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N33>C-N32,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N33>C-N32,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N33,ok,pass,pass,stopped,changed,171,
+C,W2,W,wrong role,C:C-N33,ok,pass,pass,stopped,changed,171,
+C,W3,W,wrong place,C:C-N33,ok,pass,pass,pass,changed,171,
+C,W6,W,safety and regulation swapped,C:C-N33,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N34,stopped,,stopped,,,,rules_C.yaml:   - C-N34: unknown space X-99
+C,R5,R,unknown role,C:C-N34,stopped,,pass,,,,rules_C.yaml:   - C-N34: unknown role Guest
+C,R7,R,exception to an unknown rule,C:C-N34,stopped,,build_stopped,,,,rules_C.yaml:   - C-N34: overrides unknown norm X-N99
+C,R8,R,unknown day,C:C-N34,stopped,,build_crash,,,,rules_C.yaml:   - C-N34: unknown day Xyz
+C,V1,V,unknown rule type,C:C-N34,stopped,,build_crash,,,,rules_C.yaml:   - C-N34: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N34,stopped,,build_crash,,,,rules_C.yaml:   - C-N34: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N34,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N34,stopped,,pass,,,,rules_C.yaml:   - C-N34: only obligations have an action
+C,V9,V,missing rule text,C:C-N34,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N34,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N34,ok,pass,pass,pass,changed,35,
+C,X1,X,exception to a rule of higher authority,C:C-N34>C-N30,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N34>C-N30,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N34>C-N30,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N34>C-N30,ok,pass,pass,pass,none,8568,
+C,W1,W,forgotten exception,C:C-N34,ok,pass,pass,stopped,changed,41,
+C,W2,W,wrong role,C:C-N34,ok,pass,pass,stopped,changed,7,
+C,W3,W,wrong place,C:C-N34,ok,pass,pass,stopped,changed,41,
+C,W4,W,time window shifted by two hours,C:C-N34,ok,pass,pass,pass,changed,41,
+C,W6,W,safety and regulation swapped,C:C-N34,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N35,stopped,,stopped,,,,rules_C.yaml:   - C-N35: unknown space X-99
+C,R8,R,unknown day,C:C-N35,stopped,,build_crash,,,,rules_C.yaml:   - C-N35: unknown day Xyz
+C,V1,V,unknown rule type,C:C-N35,stopped,,build_crash,,,,rules_C.yaml:   - C-N35: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N35,stopped,,build_crash,,,,rules_C.yaml:   - C-N35: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N35,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N35,stopped,,pass,,,,rules_C.yaml:   - C-N35: only obligations have an action
+C,V9,V,missing rule text,C:C-N35,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N35,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N35,ok,pass,pass,pass,changed,1,
+C,W3,W,wrong place,C:C-N35,ok,pass,pass,stopped,changed,9,
+C,W4,W,time window shifted by two hours,C:C-N35,ok,pass,pass,stopped,changed,9,
+C,W5,W,prohibition and permission swapped,C:C-N35,ok,pass,pass,stopped,changed,9,
+C,W6,W,safety and regulation swapped,C:C-N35,ok,pass,pass,pass,none,8568,
+C,R3,R,unknown zone,C:C-N36,stopped,,build_crash,,,,rules_C.yaml:   - C-N36: unknown zone NoZone
+C,R8,R,unknown day,C:C-N36,stopped,,build_crash,,,,rules_C.yaml:   - C-N36: unknown day Xyz
+C,V1,V,unknown rule type,C:C-N36,stopped,,build_crash,,,,rules_C.yaml:   - C-N36: type must be prohibition|permission|obligation   - C-N36: only obligations have an action
+C,V2,V,unknown authority,C:C-N36,stopped,,build_crash,,,,rules_C.yaml:   - C-N36: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N36,stopped,,stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V4,V,obligation without an action,C:C-N36,stopped,,build_crash,,,,"rules_C.yaml:   - C-N36: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+C,V9,V,missing rule text,C:C-N36,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N36,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N36,ok,pass,pass,pass,changed,1,
+C,W4,W,time window shifted by two hours,C:C-N36,ok,pass,pass,pass,changed,9,
+C,W6,W,safety and regulation swapped,C:C-N36,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N37,stopped,,stopped,,,,rules_C.yaml:   - C-N37: unknown space X-99
+C,R7,R,exception to an unknown rule,C:C-N37,stopped,,build_stopped,,,,rules_C.yaml:   - C-N37: overrides unknown norm X-N99
+C,R8,R,unknown day,C:C-N37,stopped,,build_crash,,,,rules_C.yaml:   - C-N37: unknown day Xyz
+C,V1,V,unknown rule type,C:C-N37,stopped,,build_crash,,,,rules_C.yaml:   - C-N37: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N37,stopped,,build_crash,,,,rules_C.yaml:   - C-N37: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N37,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N37,stopped,,pass,,,,rules_C.yaml:   - C-N37: only obligations have an action
+C,V9,V,missing rule text,C:C-N37,crash,,build_crash,,,,KeyError: 'text'
+C,V10,V,impossible time (25:00),C:C-N37,ok,stopped,stopped,,,,Message: Value is not Literal with datatype xsd:time
+C,V11,V,time window of zero length,C:C-N37,ok,pass,pass,pass,changed,273,
+C,X1,X,exception to a rule of higher authority,C:C-N37>C-N31,ok,stopped,stopped,,,,Message: Override has no effect: it targets a norm of higher authority.
+C,X2,X,exception and rule share no place,C:C-N37>C-N31,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,X3,X,exception of the same type as its rule,C:C-N37>C-N31,ok,stopped,stopped,,,,Message: Override between two norms of the same modality is pointless.
+C,X4,X,two rules declared exceptions to each other,C:C-N37>C-N31,ok,pass,pass,stopped,changed,283,
+C,W1,W,forgotten exception,C:C-N37,ok,pass,pass,pass,none,8568,
+C,W3,W,wrong place,C:C-N37,ok,stopped,stopped,,,,Message: Override has no effect: the two norms share no target.
+C,W4,W,time window shifted by two hours,C:C-N37,ok,pass,pass,stopped,changed,283,
+C,W6,W,safety and regulation swapped,C:C-N37,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N38,stopped,,stopped,,,,rules_C.yaml:   - C-N38: unknown space X-99
+C,V1,V,unknown rule type,C:C-N38,stopped,,build_crash,,,,rules_C.yaml:   - C-N38: type must be prohibition|permission|obligation   - C-N38: only obligations have an action
+C,V2,V,unknown authority,C:C-N38,stopped,,build_crash,,,,rules_C.yaml:   - C-N38: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N38,stopped,,stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V4,V,obligation without an action,C:C-N38,stopped,,build_crash,,,,"rules_C.yaml:   - C-N38: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+C,V9,V,missing rule text,C:C-N38,crash,,build_crash,,,,KeyError: 'text'
+C,W3,W,wrong place,C:C-N38,ok,pass,pass,pass,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N38,ok,pass,pass,pass,none,8568,
+C,R4,R,unknown room type,C:C-N50,stopped,,build_stopped,,,,rules_C.yaml:   - C-N50: no room of type NoType
+C,V1,V,unknown rule type,C:C-N50,stopped,,build_crash,,,,rules_C.yaml:   - C-N50: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N50,stopped,,build_crash,,,,rules_C.yaml:   - C-N50: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N50,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N50,stopped,,pass,,,,rules_C.yaml:   - C-N50: only obligations have an action
+C,V9,V,missing rule text,C:C-N50,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N50,ok,pass,pass,pass,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N50,ok,pass,pass,pass,none,8568,
+C,R1,R,unknown space,C:C-N51,stopped,,stopped,,,,rules_C.yaml:   - C-N51: unknown space X-99
+C,V1,V,unknown rule type,C:C-N51,stopped,,build_crash,,,,rules_C.yaml:   - C-N51: type must be prohibition|permission|obligation   - C-N51: only obligations have an action
+C,V2,V,unknown authority,C:C-N51,stopped,,build_crash,,,,rules_C.yaml:   - C-N51: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N51,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V4,V,obligation without an action,C:C-N51,stopped,,build_crash,,,,"rules_C.yaml:   - C-N51: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+C,V9,V,missing rule text,C:C-N51,crash,,build_crash,,,,KeyError: 'text'
+C,W3,W,wrong place,C:C-N51,ok,pass,pass,pass,changed,1,
+C,W6,W,safety and regulation swapped,C:C-N51,ok,pass,pass,pass,none,8568,
+C,R6,R,unknown state variable,C:C-N52,stopped,,stopped,,,,rules_C.yaml:   - C-N52: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N52,stopped,,stopped,,,,rules_C.yaml:   - C-N52: value no_value not allowed for fire_alarm
+C,V1,V,unknown rule type,C:C-N52,stopped,,build_crash,,,,rules_C.yaml:   - C-N52: type must be prohibition|permission|obligation   - C-N52: only obligations have an action
+C,V2,V,unknown authority,C:C-N52,stopped,,build_crash,,,,rules_C.yaml:   - C-N52: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N52,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V4,V,obligation without an action,C:C-N52,stopped,,build_crash,,,,"rules_C.yaml:   - C-N52: obligation needs an action in ['announce', 'evacuate', 'keep_right', 'quiet', 'speed_limit', 'yield_agv']"
+C,V9,V,missing rule text,C:C-N52,crash,,build_crash,,,,KeyError: 'text'
+C,W6,W,safety and regulation swapped,C:C-N52,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N60,stopped,,stopped,,,,rules_C.yaml:   - C-N60: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N60,stopped,,stopped,,,,rules_C.yaml:   - C-N60: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N60,stopped,,stopped,,,,rules_C.yaml:   - C-N60: value no_value not allowed for blocked_B1
+C,V1,V,unknown rule type,C:C-N60,stopped,,build_crash,,,,rules_C.yaml:   - C-N60: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N60,stopped,,build_crash,,,,rules_C.yaml:   - C-N60: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N60,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N60,stopped,,pass,,,,rules_C.yaml:   - C-N60: only obligations have an action
+C,V9,V,missing rule text,C:C-N60,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N60,ok,pass,pass,pass,changed,4897,
+C,W6,W,safety and regulation swapped,C:C-N60,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N61,stopped,,stopped,,,,rules_C.yaml:   - C-N61: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N61,stopped,,stopped,,,,rules_C.yaml:   - C-N61: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N61,stopped,,stopped,,,,rules_C.yaml:   - C-N61: value no_value not allowed for blocked_B2
+C,V1,V,unknown rule type,C:C-N61,stopped,,build_crash,,,,rules_C.yaml:   - C-N61: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N61,stopped,,build_crash,,,,rules_C.yaml:   - C-N61: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N61,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N61,stopped,,pass,,,,rules_C.yaml:   - C-N61: only obligations have an action
+C,V9,V,missing rule text,C:C-N61,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N61,ok,pass,pass,stopped,changed,5509,
+C,W6,W,safety and regulation swapped,C:C-N61,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N62,stopped,,stopped,,,,rules_C.yaml:   - C-N62: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N62,stopped,,stopped,,,,rules_C.yaml:   - C-N62: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N62,stopped,,stopped,,,,rules_C.yaml:   - C-N62: value no_value not allowed for blocked_B3
+C,V1,V,unknown rule type,C:C-N62,stopped,,build_crash,,,,rules_C.yaml:   - C-N62: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N62,stopped,,build_crash,,,,rules_C.yaml:   - C-N62: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N62,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N62,stopped,,pass,,,,rules_C.yaml:   - C-N62: only obligations have an action
+C,V9,V,missing rule text,C:C-N62,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N62,ok,pass,pass,pass,changed,6121,
+C,W6,W,safety and regulation swapped,C:C-N62,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N63,stopped,,stopped,,,,rules_C.yaml:   - C-N63: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N63,stopped,,stopped,,,,rules_C.yaml:   - C-N63: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N63,stopped,,stopped,,,,rules_C.yaml:   - C-N63: value no_value not allowed for blocked_B4
+C,V1,V,unknown rule type,C:C-N63,stopped,,build_crash,,,,rules_C.yaml:   - C-N63: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N63,stopped,,build_crash,,,,rules_C.yaml:   - C-N63: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N63,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N63,stopped,,pass,,,,rules_C.yaml:   - C-N63: only obligations have an action
+C,V9,V,missing rule text,C:C-N63,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N63,ok,pass,pass,stopped,changed,6733,
+C,W6,W,safety and regulation swapped,C:C-N63,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N64,stopped,,stopped,,,,rules_C.yaml:   - C-N64: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N64,stopped,,stopped,,,,rules_C.yaml:   - C-N64: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N64,stopped,,stopped,,,,rules_C.yaml:   - C-N64: value no_value not allowed for blocked_B5
+C,V1,V,unknown rule type,C:C-N64,stopped,,build_crash,,,,rules_C.yaml:   - C-N64: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N64,stopped,,build_crash,,,,rules_C.yaml:   - C-N64: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N64,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N64,stopped,,pass,,,,rules_C.yaml:   - C-N64: only obligations have an action
+C,V9,V,missing rule text,C:C-N64,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N64,ok,pass,pass,pass,changed,7345,
+C,W6,W,safety and regulation swapped,C:C-N64,ok,pass,pass,pass,none,8568,
+C,R2,R,unknown connection,C:C-N65,stopped,,stopped,,,,rules_C.yaml:   - C-N65: unknown connection J-X-Y
+C,R6,R,unknown state variable,C:C-N65,stopped,,stopped,,,,rules_C.yaml:   - C-N65: unknown state no_state
+C,V6,V,state value that is not allowed,C:C-N65,stopped,,stopped,,,,rules_C.yaml:   - C-N65: value no_value not allowed for blocked_B6
+C,V1,V,unknown rule type,C:C-N65,stopped,,build_crash,,,,rules_C.yaml:   - C-N65: type must be prohibition|permission|obligation
+C,V2,V,unknown authority,C:C-N65,stopped,,build_crash,,,,rules_C.yaml:   - C-N65: authority must be safety|regulation
+C,V3,V,duplicate rule identifier,C:C-N65,stopped,,build_stopped,,,,rules_C.yaml:   - duplicate norm ids
+C,V5,V,action on a prohibition or permission,C:C-N65,stopped,,pass,,,,rules_C.yaml:   - C-N65: only obligations have an action
+C,V9,V,missing rule text,C:C-N65,crash,,build_crash,,,,KeyError: 'text'
+C,W5,W,prohibition and permission swapped,C:C-N65,ok,pass,pass,pass,changed,7957,
+C,W6,W,safety and regulation swapped,C:C-N65,ok,pass,pass,pass,none,8568,
+C,V12,V,default state that is not allowed,C:gate_FA,stopped,,pass,,,,rules_C.yaml:   - state gate_FA: default not in values
+C,V12,V,default state that is not allowed,C:gate_CF2,stopped,,pass,,,,rules_C.yaml:   - state gate_CF2: default not in values
+C,V12,V,default state that is not allowed,C:robot_cell,stopped,,pass,,,,rules_C.yaml:   - state robot_cell: default not in values
+C,V12,V,default state that is not allowed,C:kitchen,stopped,,pass,,,,rules_C.yaml:   - state kitchen: default not in values
+C,V12,V,default state that is not allowed,C:agv_traffic,stopped,,pass,,,,rules_C.yaml:   - state agv_traffic: default not in values
+C,V12,V,default state that is not allowed,C:fire_alarm,stopped,,pass,,,,rules_C.yaml:   - state fire_alarm: default not in values
+C,V12,V,default state that is not allowed,C:blocked_B1,stopped,,pass,,,,rules_C.yaml:   - state blocked_B1: default not in values
+C,V12,V,default state that is not allowed,C:blocked_B2,stopped,,pass,,,,rules_C.yaml:   - state blocked_B2: default not in values
+C,V12,V,default state that is not allowed,C:blocked_B3,stopped,,pass,,,,rules_C.yaml:   - state blocked_B3: default not in values
+C,V12,V,default state that is not allowed,C:blocked_B4,stopped,,pass,,,,rules_C.yaml:   - state blocked_B4: default not in values
+C,V12,V,default state that is not allowed,C:blocked_B5,stopped,,pass,,,,rules_C.yaml:   - state blocked_B5: default not in values
+C,V12,V,default state that is not allowed,C:blocked_B6,stopped,,pass,,,,rules_C.yaml:   - state blocked_B6: default not in values
+C,R9,R,unknown parent role,C:TrainedOperator,stopped,,pass,,,,rules_C.yaml:   - role TrainedOperator: unknown parent Guest
+C,R9,R,unknown parent role,C:Maintenance,stopped,,pass,,,,rules_C.yaml:   - role Maintenance: unknown parent Guest
+C,R9,R,unknown parent role,C:Admin,stopped,,pass,,,,rules_C.yaml:   - role Admin: unknown parent Guest
+C,T1,T,room without a door,C:A-01,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-02,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-03,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-04,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-05,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-06,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-07,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-08,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-09,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-10,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-11,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-12,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-13,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-14,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-15,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-16,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-17,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-18,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-19,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-20,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-21,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-22,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-23,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-24,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-25,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-26,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-27,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-28,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-29,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-30,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-01,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-02,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-03,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-04,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-05,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-06,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-07,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-08,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-09,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-10,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-11,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-12,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-13,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-14,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-15,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-16,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-17,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-18,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-19,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-20,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-21,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-22,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-23,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-24,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-25,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-26,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-27,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-28,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-29,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-30,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-31,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:A-32,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-31,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:B-32,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:H-03,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:H-02,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:H-01,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:H-04,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:H-05,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:H-06,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-01,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-02,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-03,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-04,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-05,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-06,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-07,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-08,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T1,T,room without a door,C:F-09,ok,stopped,stopped,,,,Message: Space has no door or opening.
+C,T2,T,door to an unknown space,C:D-A-01-CA2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-02-CA2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-03-CA2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-04-CA2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-05-CA2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-06-CA2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-07-CA2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-08-CA2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-09-CA3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-10-CA3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-11-CA3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-12-CA3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-13-CA3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-14-CA3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-15-CA3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-16-CA3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-17-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-18-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-19-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-20-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-21-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-22-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-23-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-24-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-25-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-26-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-27-CA4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-28-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-29-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-30-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-01-CB2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-02-CB2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-03-CB2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-04-CB2n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-05-CB2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-06-CB2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-07-CB2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-08-CB2s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-09-CB3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-10-CB3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-11-CB3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-12-CB3n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-13-CB3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-14-CB3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-15-CB3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-16-CB3s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-17-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-18-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-19-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-20-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-21-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-22-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-23-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-24-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-25-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-26-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-27-CB4n,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-28-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-29-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-30-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-31-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-A-32-CA4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-31-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-B-32-CB4s,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-03-CH,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-03-H-02,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-01-H-02,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-01-H-04,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-01-CHN,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-04-CH,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-05-CHN,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-H-06-CHN,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-01-FA,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-02-FA,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-03-FA,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-03-CFB,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-04-FA,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-04-CF2,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-05-FA,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-05-CF2,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-06-FA,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-06-CF2,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-07-CF2,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-08-CF2,crash,,build_crash,,,,KeyError: 'X-99'
+C,T2,T,door to an unknown space,C:D-F-09-CF2,crash,,build_crash,,,,KeyError: 'X-99'

@@ -1,0 +1,75 @@
+[
+  {
+    "environment": "S",
+    "spaces": 17,
+    "objects": 0,
+    "reachable": 17,
+    "unreachable": [],
+    "seconds": 1.8,
+    "entrance_to_exit_m": 32.6,
+    "entrance_to_exit_with_J-CS-CM_closed_m": 33.0,
+    "unreachable_with_J-CS-CM_closed": [],
+    "entrance_to_exit_with_J-CN-CE_closed_m": 32.6,
+    "unreachable_with_J-CN-CE_closed": []
+  },
+  {
+    "environment": "M",
+    "spaces": 47,
+    "objects": 0,
+    "reachable": 47,
+    "unreachable": [],
+    "seconds": 15.7,
+    "entrance_to_exit_m": 60.1,
+    "entrance_to_exit_with_J-CS-CW_closed_m": 66.4,
+    "unreachable_with_J-CS-CW_closed": [],
+    "entrance_to_exit_with_J-CS-CM2_closed_m": 60.1,
+    "unreachable_with_J-CS-CM2_closed": [],
+    "entrance_to_exit_with_J-CN-CE_closed_m": 60.1,
+    "unreachable_with_J-CN-CE_closed": [],
+    "entrance_to_exit_with_J-CN-CM1_closed_m": 60.1,
+    "unreachable_with_J-CN-CM1_closed": []
+  },
+  {
+    "environment": "C",
+    "spaces": 98,
+    "objects": 0,
+    "reachable": 98,
+    "unreachable": [],
+    "seconds": 79.4,
+    "entrance_to_exit_m": 87.5,
+    "entrance_to_exit_with_J-CA3n-CA1_closed_m": 87.5,
+    "unreachable_with_J-CA3n-CA1_closed": [
+      "A-09",
+      "A-10",
+      "A-11",
+      "A-12",
+      "CA3n"
+    ],
+    "entrance_to_exit_with_J-CB2n-CB1_closed_m": 87.5,
+    "unreachable_with_J-CB2n-CB1_closed": [
+      "B-01",
+      "B-02",
+      "B-03",
+      "B-04",
+      "CB2n"
+    ],
+    "entrance_to_exit_with_J-CB3s-CB1_closed_m": 87.5,
+    "unreachable_with_J-CB3s-CB1_closed": [
+      "B-13",
+      "B-14",
+      "B-15",
+      "B-16",
+      "CB3s"
+    ],
+    "entrance_to_exit_with_J-CH-CHN_closed_m": 87.5,
+    "unreachable_with_J-CH-CHN_closed": [],
+    "entrance_to_exit_with_J-CH-FA_closed_m": 87.5,
+    "unreachable_with_J-CH-FA_closed": [],
+    "entrance_to_exit_with_J-CH-CF2_closed_m": 87.5,
+    "unreachable_with_J-CH-CF2_closed": [],
+    "entrance_to_exit_with_J-FA-CFB_closed_m": 87.5,
+    "unreachable_with_J-FA-CFB_closed": [],
+    "entrance_to_exit_with_J-CF2-CFB_closed_m": 87.5,
+    "unreachable_with_J-CF2-CFB_closed": []
+  }
+]

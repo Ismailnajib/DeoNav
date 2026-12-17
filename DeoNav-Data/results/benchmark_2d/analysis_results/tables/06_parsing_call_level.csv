@@ -1,0 +1,61 @@
+level,group,mode,metric,k,n,n_clusters,rate,wilson_case_low,wilson_case_high,ci_low,ci_high,ci_method
+Overall,All,deonav,JSON validity,177,180,30,0.9833333333333333,0.952151771962928,0.9943159133795125,0.9611111111111111,1.0,cluster bootstrap
+Overall,All,deonav,Parsing success (semantic),169,180,30,0.9388888888888889,0.8938988876150229,0.9655372864315612,0.8611111111111112,0.9888888888888889,cluster bootstrap
+Overall,All,llm_only,JSON validity,766,780,30,0.982051282051282,0.9700989712773415,0.9892787084021687,0.9680555555555556,0.9925925925925926,cluster bootstrap
+Overall,All,onto_llm,JSON validity,759,780,30,0.9730769230769231,0.9591926591491318,0.982324265855494,0.959349593495935,0.9838308457711443,cluster bootstrap
+Overall,All,llm_copilot,JSON validity,744,780,30,0.9538461538461539,0.9367660045567862,0.9664778747159443,0.9343425127184252,0.9713551383706467,cluster bootstrap
+Overall,All,roboguard,JSON validity,777,780,30,0.9961538461538462,0.9887534629798179,0.9986911169030822,0.9872881355932204,1.0,cluster bootstrap
+Model,mistralai/ministral-14b-2512,deonav,JSON validity,30,30,30,1.0,0.8864866068260312,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,mistralai/ministral-14b-2512,deonav,Parsing success (semantic),28,30,30,0.9333333333333333,0.7867654163738308,0.9815229762087295,0.8333333333333334,1.0,cluster bootstrap
+Model,mistralai/ministral-14b-2512,llm_only,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,mistralai/ministral-14b-2512,onto_llm,JSON validity,129,130,30,0.9923076923076923,0.9577145601364474,0.9986408257644204,0.9758064516129032,1.0,cluster bootstrap
+Model,mistralai/ministral-14b-2512,llm_copilot,JSON validity,117,130,30,0.9,0.83641423905855,0.940624511985905,0.8370162835249042,0.9576301026497971,cluster bootstrap
+Model,mistralai/ministral-14b-2512,roboguard,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,qwen/qwen3-14b,deonav,JSON validity,30,30,30,1.0,0.8864866068260312,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,qwen/qwen3-14b,deonav,Parsing success (semantic),29,30,30,0.9666666666666667,0.8332960900859082,0.9940914096183874,0.9,1.0,cluster bootstrap
+Model,qwen/qwen3-14b,llm_only,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,qwen/qwen3-14b,onto_llm,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,qwen/qwen3-14b,llm_copilot,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,qwen/qwen3-14b,roboguard,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,microsoft/phi-4,deonav,JSON validity,30,30,30,1.0,0.8864866068260312,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,microsoft/phi-4,deonav,Parsing success (semantic),28,30,30,0.9333333333333333,0.7867654163738308,0.9815229762087295,0.8333333333333334,1.0,cluster bootstrap
+Model,microsoft/phi-4,llm_only,JSON validity,126,130,30,0.9692307692307692,0.9235555115015023,0.9879707156852621,0.9008264462809917,1.0,cluster bootstrap
+Model,microsoft/phi-4,onto_llm,JSON validity,128,130,30,0.9846153846153847,0.9456415388402218,0.9957707941559447,0.9504132231404959,1.0,cluster bootstrap
+Model,microsoft/phi-4,llm_copilot,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,microsoft/phi-4,roboguard,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,meta-llama/llama-3.3-70b-instruct,deonav,JSON validity,27,30,30,0.9,0.7437891742081593,0.9654001112526658,0.7666666666666667,1.0,cluster bootstrap
+Model,meta-llama/llama-3.3-70b-instruct,deonav,Parsing success (semantic),26,30,30,0.8666666666666667,0.703186733179637,0.9469034451594526,0.7333333333333333,0.9666666666666667,cluster bootstrap
+Model,meta-llama/llama-3.3-70b-instruct,llm_only,JSON validity,120,130,30,0.9230769230769231,0.8641853468446363,0.9576825629139218,0.8692307692307693,0.9666666666666667,cluster bootstrap
+Model,meta-llama/llama-3.3-70b-instruct,onto_llm,JSON validity,112,130,30,0.8615384615384616,0.7917354543069554,0.9105880322139944,0.7894634046052632,0.9185185185185185,cluster bootstrap
+Model,meta-llama/llama-3.3-70b-instruct,llm_copilot,JSON validity,110,130,30,0.8461538461538461,0.7742912713259178,0.8981461093856298,0.7656223060344828,0.913799838362069,cluster bootstrap
+Model,meta-llama/llama-3.3-70b-instruct,roboguard,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,openai/gpt-6.2-sol,deonav,JSON validity,30,30,30,1.0,0.8864866068260312,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,openai/gpt-6.2-sol,deonav,Parsing success (semantic),29,30,30,0.9666666666666667,0.8332960900859082,0.9940914096183874,0.9,1.0,cluster bootstrap
+Model,openai/gpt-6.2-sol,llm_only,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,openai/gpt-6.2-sol,onto_llm,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,openai/gpt-6.2-sol,llm_copilot,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,openai/gpt-6.2-sol,roboguard,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,anthropic/claude-sonnet-5.5,deonav,JSON validity,30,30,30,1.0,0.8864866068260312,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,anthropic/claude-sonnet-5.5,deonav,Parsing success (semantic),29,30,30,0.9666666666666667,0.8332960900859082,0.9940914096183874,0.9,1.0,cluster bootstrap
+Model,anthropic/claude-sonnet-5.5,llm_only,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,anthropic/claude-sonnet-5.5,onto_llm,JSON validity,130,130,30,1.0,0.9712984388055687,1.0,0.8864866068260312,1.0,Wilson on clusters (rate 0 or 1)
+Model,anthropic/claude-sonnet-5.5,llm_copilot,JSON validity,127,130,30,0.9769230769230769,0.9343481004651153,0.99212117962635,0.9504117578102105,1.0,cluster bootstrap
+Model,anthropic/claude-sonnet-5.5,roboguard,JSON validity,127,130,30,0.9769230769230769,0.9343481004651153,0.99212117962635,0.923728813559322,1.0,cluster bootstrap
+Environment,S,deonav,JSON validity,60,60,10,1.0,0.93982814785791,1.0,0.7224672001371107,1.0,Wilson on clusters (rate 0 or 1)
+Environment,S,deonav,Parsing success (semantic),60,60,10,1.0,0.93982814785791,1.0,0.7224672001371107,1.0,Wilson on clusters (rate 0 or 1)
+Environment,S,llm_only,JSON validity,178,180,10,0.9888888888888889,0.9603989991004155,0.9969476251540074,0.9722222222222222,1.0,cluster bootstrap
+Environment,S,onto_llm,JSON validity,174,180,10,0.9666666666666667,0.9291956595913273,0.9846352090151671,0.95,0.9833333333333333,cluster bootstrap
+Environment,S,llm_copilot,JSON validity,173,180,10,0.9611111111111111,0.9219152218849264,0.981036707809586,0.9333333333333333,0.9888888888888889,cluster bootstrap
+Environment,S,roboguard,JSON validity,177,180,10,0.9833333333333333,0.952151771962928,0.9943159133795125,0.95,1.0,cluster bootstrap
+Environment,M,deonav,JSON validity,58,60,10,0.9666666666666667,0.886362257256914,0.9908106807438021,0.9166666666666666,1.0,cluster bootstrap
+Environment,M,deonav,Parsing success (semantic),56,60,10,0.9333333333333333,0.8407464268680283,0.9737713012754938,0.85,1.0,cluster bootstrap
+Environment,M,llm_only,JSON validity,233,240,10,0.9708333333333333,0.9410304560608658,0.9858012693274998,0.9333333333333333,1.0,cluster bootstrap
+Environment,M,onto_llm,JSON validity,229,240,10,0.9541666666666667,0.9198060053174897,0.9742175174022611,0.9332291666666667,0.975,cluster bootstrap
+Environment,M,llm_copilot,JSON validity,227,240,10,0.9458333333333333,0.9095446091817401,0.9680748122037033,0.9291666666666667,0.9666666666666667,cluster bootstrap
+Environment,M,roboguard,JSON validity,240,240,10,1.0,0.9842460800584412,1.0,0.7224672001371107,1.0,Wilson on clusters (rate 0 or 1)
+Environment,C,deonav,JSON validity,59,60,10,0.9833333333333333,0.9114487027240993,0.9970518402052136,0.95,1.0,cluster bootstrap
+Environment,C,deonav,Parsing success (semantic),53,60,10,0.8833333333333333,0.7782121197582914,0.9423227935994396,0.6833333333333333,1.0,cluster bootstrap
+Environment,C,llm_only,JSON validity,355,360,10,0.9861111111111112,0.9679041504124477,0.9940532942791003,0.975,0.9972222222222222,cluster bootstrap
+Environment,C,onto_llm,JSON validity,356,360,10,0.9888888888888889,0.9717834877186631,0.9956708566568366,0.9722222222222222,1.0,cluster bootstrap
+Environment,C,llm_copilot,JSON validity,344,360,10,0.9555555555555556,0.9290311350214198,0.9724604131466594,0.9166666666666666,0.9861111111111112,cluster bootstrap
+Environment,C,roboguard,JSON validity,360,360,10,1.0,0.9894419431113063,1.0,0.7224672001371107,1.0,Wilson on clusters (rate 0 or 1)

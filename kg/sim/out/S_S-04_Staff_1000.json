@@ -1,0 +1,73 @@
+{
+  "request": {
+    "env": "S",
+    "role": "Staff",
+    "goal": "S-04",
+    "time": "10:00",
+    "day": "Tue",
+    "avoid": [
+      "CM"
+    ],
+    "state": [
+      "fd1=closed"
+    ],
+    "fps": 12,
+    "speedup": 8.0
+  },
+  "status": "ok",
+  "explanation": [
+    "Gate J-CN-CE is closed now: S-N07: Fire door FD-1 is observed closed; do not plan through it.",
+    "Goal permitted by S-N03: Staff may enter restricted rooms."
+  ],
+  "route": [
+    "CS",
+    "D-S-05-CS",
+    "S-05",
+    "D-S-05-CN",
+    "CN",
+    "D-S-04-CN",
+    "S-04"
+  ],
+  "gates_used": [],
+  "obligations": [],
+  "closed_connections": [
+    "D-S-06-CM",
+    "D-S-07-CM",
+    "D-S-08-CS",
+    "D-S-01-CN",
+    "D-S-02-CN",
+    "D-S-03-CN",
+    "D-S-09-CS",
+    "D-S-10-CS",
+    "D-S-11-CS",
+    "D-S-12-CS",
+    "J-CS-CW",
+    "J-CS-CE",
+    "J-CS-CM",
+    "J-CN-CW",
+    "J-CN-CE",
+    "J-CN-CM"
+  ],
+  "metric_path_m": 32.16,
+  "planning_s": 0.144,
+  "travel_time_s": 40.2,
+  "execution": "SUCCESS",
+  "waypoints": [
+    [
+      4.88,
+      2.5
+    ],
+    [
+      4.88,
+      10
+    ],
+    [
+      22.75,
+      12.5
+    ],
+    [
+      22.75,
+      15.0
+    ]
+  ]
+}

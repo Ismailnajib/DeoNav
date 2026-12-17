@@ -1,0 +1,10 @@
+date: 2026-12-05 15:25:41
+mode: live (live OpenRouter answers)
+phases: 1 (decisions) 2 (drives)
+models: all; other options:  
+environments: S M C
+cases: all 20 of each environment
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_validation/results
+world: plain (labels:=false), headless; robot: rover
+gazebo partition: deonav_val_20261205_152541_18089; ROS domain: 57
+gz sim: 8.15.0; ROS 2: jazzy

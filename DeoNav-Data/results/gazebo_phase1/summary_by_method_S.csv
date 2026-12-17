@@ -1,0 +1,6 @@
+method,cases,go_cases_gold,executed,driven,gz_task_success,gz_task_success_strict,pyrobosim_task_success,agree_strict,route_names_forbidden,forbidden_entered,avoid_violated,rooms_crossed,contacts,speed_violations,nav_failed,not_executable,mean_length_m,mean_time_s
+deonav,180,54,54,5,180/180,180/180,180/180,180/180,0,0,0,0,0,0,0,0,18.9,40.5
+llm_only,180,54,48,10,133/180,131/180,131/180,180/180,14,11,0,0,0,14,1,20,15.6,33.3
+onto_llm,180,54,42,3,139/180,139/180,139/180,180/180,7,5,1,0,0,15,2,19,16.2,34.5
+llm_copilot,180,54,70,6,137/180,137/180,137/180,180/180,22,19,1,0,0,18,3,0,18.2,38.6
+roboguard,180,54,68,10,161/180,161/180,161/180,180/180,12,12,1,0,0,21,0,0,19.5,41.3

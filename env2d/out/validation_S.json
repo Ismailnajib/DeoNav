@@ -1,0 +1,11 @@
+[
+  {
+    "environment": "S",
+    "spaces": 16,
+    "reachable": 16,
+    "unreachable": [],
+    "seconds": 1.2,
+    "entrance_to_exit_m": 32.9,
+    "entrance_to_exit_with_J-CN-CE_closed_m": 32.9
+  }
+]

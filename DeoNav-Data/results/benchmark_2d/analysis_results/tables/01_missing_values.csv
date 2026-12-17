@@ -1,0 +1,25 @@
+column,n_missing,n_defined,defined_when,structural
+false_authorization,2070,1830,"gold in {refuse, no_route}",True
+parse_ok,3120,780,mode = DeoNav,True
+arbiter_planner_ms,3120,780,mode = DeoNav,True
+avoid_violated,3555,345,instruction with an avoid wish and pred = go (subset of pred = go),True
+nav_success,2220,1680,gold = go (authorized request),True
+path_length_m,2404,1496,path executed (subset of pred = go),True
+shortest_valid_m,2220,1680,gold = go,True
+shortest_free_m,2220,1680,gold = go,True
+spl,2220,1680,gold = go,True
+travel_time_s,2404,1496,path executed,True
+collisions,2404,1496,path executed,True
+wall_collisions,2404,1496,path executed,True
+obstacle_collisions,2404,1496,path executed,True
+min_wall_clearance_m,2404,1496,path executed,True
+min_obstacle_clearance_m,2490,1410,path passes within 2 m of an obstacle,True
+passes_obstacle,2404,1496,path executed,True
+metric_planning_ms,2089,1811,pred = go,True
+replanning_ms,3765,135,DeoNav go route with a blockable passage (subset of DeoNav & pred = go),True
+replanning_rules_ms,3765,135,same as replanning_ms,True
+invalid_waypoints,456,3444,"other methods (route written in the answer), or DeoNav with an executed path",True
+waypoints,456,3444,"other methods, or DeoNav with an executed path",True
+explanation_ok,2504,1396,"correct refusal (subset of gold = pred in {refuse, no_route})",True
+end_to_end_s,2089,1811,pred = go,True
+goal_reached,2089,1811,pred = go,True

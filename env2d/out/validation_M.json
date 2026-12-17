@@ -1,0 +1,13 @@
+[
+  {
+    "environment": "M",
+    "spaces": 47,
+    "objects": 0,
+    "reachable": 47,
+    "unreachable": [],
+    "seconds": 8.0,
+    "entrance_to_exit_m": 60.1,
+    "entrance_to_exit_with_J-CN-CE_closed_m": 60.1,
+    "unreachable_with_J-CN-CE_closed": []
+  }
+]

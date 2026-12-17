@@ -1,0 +1,518 @@
+[INFO] [launch]: All log files can be found below <home>/.ros/log/2026-12-04-17-06-33-616999-anonymous-1186593
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gz-1]: process started with pid [1186622]
+[INFO] [robot_state_publisher-2]: process started with pid [1186623]
+[INFO] [parameter_bridge-3]: process started with pid [1186624]
+[robot_state_publisher-2] [INFO] [1796403993.776791632] [robot_state_publisher]: Robot initialized
+[INFO] [create-4]: process started with pid [1186712]
+[create-4] [INFO] [1796403996.784672656] [ros_gz_sim]: Waiting messages on topic [robot_description].
+[INFO] [map_server-5]: process started with pid [1186743]
+[INFO] [amcl-6]: process started with pid [1186744]
+[INFO] [lifecycle_manager-7]: process started with pid [1186745]
+[INFO] [controller_server-8]: process started with pid [1186746]
+[INFO] [smoother_server-9]: process started with pid [1186747]
+[INFO] [planner_server-10]: process started with pid [1186748]
+[INFO] [behavior_server-11]: process started with pid [1186749]
+[INFO] [velocity_smoother-12]: process started with pid [1186750]
+[INFO] [bt_navigator-13]: process started with pid [1186751]
+[INFO] [lifecycle_manager-14]: process started with pid [1186752]
+[lifecycle_manager-7] [INFO] [1796403999.813362689] [lifecycle_manager_localization]: Creating
+[lifecycle_manager-14] [INFO] [1796403999.813923183] [lifecycle_manager_navigation]: Creating
+[planner_server-10] [INFO] [1796403999.815156004] [planner_server]: 
+[planner_server-10] 	planner_server lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-9] [INFO] [1796403999.815524459] [smoother_server]: 
+[smoother_server-9] 	smoother_server lifecycle node launched. 
+[smoother_server-9] 	Waiting on external lifecycle transitions to activate
+[smoother_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-9] [INFO] [1796403999.817527355] [smoother_server]: Creating smoother server
+[planner_server-10] [INFO] [1796403999.817540219] [planner_server]: Creating
+[bt_navigator-13] [INFO] [1796403999.818712032] [bt_navigator]: 
+[bt_navigator-13] 	bt_navigator lifecycle node launched. 
+[bt_navigator-13] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-13] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[velocity_smoother-12] [INFO] [1796403999.819212919] [velocity_smoother]: 
+[velocity_smoother-12] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-12] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-12] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-7] [INFO] [1796403999.819745813] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[amcl-6] [INFO] [1796403999.819793874] [amcl]: 
+[amcl-6] 	amcl lifecycle node launched. 
+[amcl-6] 	Waiting on external lifecycle transitions to activate
+[amcl-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-6] [INFO] [1796403999.820185371] [amcl]: Creating
+[lifecycle_manager-14] [INFO] [1796403999.820684465] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[bt_navigator-13] [INFO] [1796403999.820757869] [bt_navigator]: Creating
+[controller_server-8] [INFO] [1796403999.820746438] [controller_server]: 
+[controller_server-8] 	controller_server lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1796403999.825853333] [controller_server]: Creating controller server
+[behavior_server-11] [INFO] [1796403999.825890501] [behavior_server]: 
+[behavior_server-11] 	behavior_server lifecycle node launched. 
+[behavior_server-11] 	Waiting on external lifecycle transitions to activate
+[behavior_server-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-5] [INFO] [1796403999.828807725] [map_server]: 
+[map_server-5] 	map_server lifecycle node launched. 
+[map_server-5] 	Waiting on external lifecycle transitions to activate
+[map_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-5] [INFO] [1796403999.828917247] [map_server]: Creating
+[planner_server-10] [INFO] [1796403999.833922998] [global_costmap.global_costmap]: 
+[planner_server-10] 	global_costmap lifecycle node launched. 
+[planner_server-10] 	Waiting on external lifecycle transitions to activate
+[planner_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-10] [INFO] [1796403999.834464838] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-8] [INFO] [1796403999.837356451] [local_costmap.local_costmap]: 
+[controller_server-8] 	local_costmap lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1796403999.837848915] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-14] [INFO] [1796404000.235817138] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-14] [INFO] [1796404000.235862104] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-8] [INFO] [1796404000.236154915] [controller_server]: Configuring controller interface
+[controller_server-8] [INFO] [1796404000.236182605] [controller_server]: getting progress checker plugins..
+[controller_server-8] [INFO] [1796404000.236335417] [controller_server]: getting goal checker plugins..
+[controller_server-8] [INFO] [1796404000.236430009] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-8] [INFO] [1796404000.236470371] [local_costmap.local_costmap]: Configuring
+[controller_server-8] [INFO] [1796404000.243552232] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-8] [INFO] [1796404000.247126014] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-8] [INFO] [1796404000.250295660] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-8] [INFO] [1796404000.250324594] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-8] [INFO] [1796404000.250731397] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-8] [INFO] [1796404000.250747438] [local_costmap.local_costmap]: Using costmap filter "keepout_filter"
+[controller_server-8] [INFO] [1796404000.253526025] [local_costmap.local_costmap]: Initialized costmap filter "keepout_filter"
+[controller_server-8] [INFO] [1796404000.270331283] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-8] [INFO] [1796404000.270541368] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-8] [INFO] [1796404000.271020886] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-8] [INFO] [1796404000.271271966] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-8] [INFO] [1796404000.272118862] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796404000.276183452] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-14] [INFO] [1796404000.283005680] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-9] [INFO] [1796404000.283224974] [smoother_server]: Configuring smoother server
+[smoother_server-9] [INFO] [1796404000.294424590] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-9] [INFO] [1796404000.294692623] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-14] [INFO] [1796404000.299190743] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-10] [INFO] [1796404000.299412204] [planner_server]: Configuring
+[planner_server-10] [INFO] [1796404000.299444257] [global_costmap.global_costmap]: Configuring
+[planner_server-10] [INFO] [1796404000.305637064] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-10] [INFO] [1796404000.308868424] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-10] [INFO] [1796404000.310551832] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-10] [INFO] [1796404000.310570884] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-10] [INFO] [1796404000.310986780] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-10] [INFO] [1796404000.314137953] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-10] [INFO] [1796404000.314157956] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-10] [INFO] [1796404000.314596764] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-10] [INFO] [1796404000.314617416] [global_costmap.global_costmap]: Using costmap filter "keepout_filter"
+[planner_server-10] [INFO] [1796404000.317717294] [global_costmap.global_costmap]: Initialized costmap filter "keepout_filter"
+[planner_server-10] [INFO] [1796404000.337115434] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-10] [INFO] [1796404000.337148992] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796404000.337558000] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-14] [INFO] [1796404000.347718059] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-11] [INFO] [1796404000.347980709] [behavior_server]: Configuring
+[behavior_server-11] [INFO] [1796404000.352729892] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-11] [INFO] [1796404000.353864644] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-11] [INFO] [1796404000.354784291] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-11] [INFO] [1796404000.355680220] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-11] [INFO] [1796404000.364631621] [behavior_server]: Configuring spin
+[behavior_server-11] [INFO] [1796404000.370228649] [behavior_server]: Configuring backup
+[behavior_server-11] [INFO] [1796404000.373865615] [behavior_server]: Configuring drive_on_heading
+[behavior_server-11] [INFO] [1796404000.377306475] [behavior_server]: Configuring wait
+[lifecycle_manager-14] [INFO] [1796404000.381242432] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-12] [INFO] [1796404000.381497104] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-14] [INFO] [1796404000.385286131] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796404000.385475308] [bt_navigator]: Configuring
+[bt_navigator-13] [INFO] [1796404000.391367633] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[lifecycle_manager-7] [INFO] [1796404000.399864050] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-7] [INFO] [1796404000.399903595] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-5] [INFO] [1796404000.400195225] [map_server]: Configuring
+[map_server-5] [INFO] [1796404000.400255549] [map_io]: Loading yaml file: <project>/Gazebo-jazzy_ROS2_3D-Env/install/deonav_gazebo/share/deonav_gazebo/maps/env_C.yaml
+[map_server-5] [INFO] [1796404000.400543615] [map_io]: resolution: 0.05
+[map_server-5] [INFO] [1796404000.400553860] [map_io]: origin[0]: -3
+[map_server-5] [INFO] [1796404000.400558780] [map_io]: origin[1]: -16
+[map_server-5] [INFO] [1796404000.400561939] [map_io]: origin[2]: 0
+[map_server-5] [INFO] [1796404000.400565213] [map_io]: free_thresh: 0.25
+[map_server-5] [INFO] [1796404000.400568474] [map_io]: occupied_thresh: 0.65
+[map_server-5] [INFO] [1796404000.400572977] [map_io]: mode: trinary
+[map_server-5] [INFO] [1796404000.400576835] [map_io]: negate: 0
+[map_server-5] [INFO] [1796404000.400741942] [map_io]: Loading image_file: <project>/Gazebo-jazzy_ROS2_3D-Env/install/deonav_gazebo/share/deonav_gazebo/maps/env_C.pgm
+[map_server-5] [INFO] [1796404000.422917834] [map_io]: Read map <project>/Gazebo-jazzy_ROS2_3D-Env/install/deonav_gazebo/share/deonav_gazebo/maps/env_C.pgm: 1840 X 680 map @ 0.05 m/cell
+[lifecycle_manager-7] [INFO] [1796404000.431400774] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-6] [INFO] [1796404000.431619722] [amcl]: Configuring
+[amcl-6] [INFO] [1796404000.431707116] [amcl]: initTransforms
+[amcl-6] [INFO] [1796404000.439709742] [amcl]: initPubSub
+[amcl-6] [INFO] [1796404000.448272141] [amcl]: Subscribed to map topic.
+[lifecycle_manager-7] [INFO] [1796404000.452084528] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-5] [INFO] [1796404000.452248294] [map_server]: Activating
+[map_server-5] [INFO] [1796404000.454333106] [map_server]: Creating bond (map_server) to lifecycle manager.
+[bt_navigator-13] [INFO] [1796404000.459927845] [bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[planner_server-10] [INFO] [1796404000.466429222] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 1840 X 680 at 0.050000 m/pix
+[amcl-6] [INFO] [1796404000.466594992] [amcl]: Received a 1840 X 680 map @ 0.050 m/pix
+[lifecycle_manager-14] [INFO] [1796404000.483091085] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-8] [INFO] [1796404000.483263500] [controller_server]: Activating
+[controller_server-8] [INFO] [1796404000.483302932] [local_costmap.local_costmap]: Activating
+[controller_server-8] [INFO] [1796404000.483312848] [local_costmap.local_costmap]: Checking transform
+[controller_server-8] [INFO] [1796404000.483367844] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[lifecycle_manager-7] [INFO] [1796404000.558859438] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-7] [INFO] [1796404000.558927500] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[amcl-6] [INFO] [1796404000.559294018] [amcl]: Activating
+[amcl-6] [INFO] [1796404000.559343460] [amcl]: initialPoseReceived
+[amcl-6] [INFO] [1796404000.559413786] [amcl]: Setting pose (0.000000): -0.600 1.250 0.000
+[amcl-6] [INFO] [1796404000.560136402] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796404000.665096754] [lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-7] [INFO] [1796404000.665143242] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-7] [INFO] [1796404000.665152819] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-8] [INFO] [1796404000.983435627] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404001.483422665] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404001.983421082] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404002.483428703] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404002.983798351] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404003.483796457] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404003.983422058] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404004.483430545] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404004.983459258] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404005.483442851] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404005.983435026] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[parameter_bridge-3] [INFO] [1796404006.096206504] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796404006.097975432] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796404006.100544070] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796404006.103260682] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/tf (gz.msgs.Pose_V) -> /tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796404006.105815920] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/joint_states (gz.msgs.Model) -> /joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796404006.108126816] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796404006.109360194] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu (gz.msgs.IMU) -> /imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-3] [INFO] [1796404006.110619967] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/ground_truth (gz.msgs.Odometry) -> /ground_truth (nav_msgs/msg/Odometry)] (Lazy 0)
+[controller_server-8] [INFO] [1796404006.483430826] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[create-4] [INFO] [1796404006.715109194] [ros_gz_sim]: Entity creation successful.
+[INFO] [create-4]: process has finished cleanly [pid 1186712]
+[controller_server-8] [INFO] [1796404006.983443131] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404007.483423057] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1796404007.983425792] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="deonav_robot"]/link[@name="base_footprint"]/sensor[@name="imu_sensor"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="deonav_robot"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gz-1] libEGL warning: pci id for fd 55: 10de:1bb1, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 57: 10de:1bb1, driver (null)
+[gz-1] pci id for fd 58: 10de:1bb1, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 55: 10de:1bb1, driver (null)
+[gz-1] 
+[gz-1] pci id for fd 57: 10de:1bb1, driver (null)
+[gz-1] pci id for fd 58: 10de:1bb1, driver (null)
+[gz-1] libEGL warning: egl: failed to create dri2 screen
+[gz-1] libEGL warning: pci id for fd 55: 10de:1bb1, driver (null)
+[gz-1] 
+[controller_server-8] [INFO] [1796404008.483768036] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-6] [INFO] [1796404008.770486812] [amcl]: createLaserObject
+[controller_server-8] [INFO] [1796404008.983506884] [local_costmap.local_costmap]: start
+[controller_server-8] [INFO] [1796404008.984309689] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-8] [INFO] [1796404009.185378654] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796404009.185439583] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796404009.289979381] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796404009.290017101] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-9] [INFO] [1796404009.290267978] [smoother_server]: Activating
+[smoother_server-9] [INFO] [1796404009.290311009] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796404009.394560625] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796404009.394596063] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-10] [INFO] [1796404009.394813144] [planner_server]: Activating
+[planner_server-10] [INFO] [1796404009.394849673] [global_costmap.global_costmap]: Activating
+[planner_server-10] [INFO] [1796404009.394860588] [global_costmap.global_costmap]: Checking transform
+[planner_server-10] [INFO] [1796404009.394923898] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 0.700000 but the earliest data is at time 1.066000, when looking up transform from frame [base_link] to frame [map]
+[planner_server-10] [INFO] [1796404009.895032747] [global_costmap.global_costmap]: start
+[planner_server-10] [INFO] [1796404009.895888472] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[planner_server-10] [INFO] [1796404010.447075901] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796404010.448179414] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796404010.552419411] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796404010.552459510] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-11] [INFO] [1796404010.552699172] [behavior_server]: Activating
+[behavior_server-11] [INFO] [1796404010.552725435] [behavior_server]: Activating spin
+[behavior_server-11] [INFO] [1796404010.552738011] [behavior_server]: Activating backup
+[behavior_server-11] [INFO] [1796404010.552748482] [behavior_server]: Activating drive_on_heading
+[behavior_server-11] [INFO] [1796404010.552758620] [behavior_server]: Activating wait
+[behavior_server-11] [INFO] [1796404010.552772375] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796404010.657115386] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-14] [INFO] [1796404010.657149603] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-12] [INFO] [1796404010.657381501] [velocity_smoother]: Activating
+[velocity_smoother-12] [INFO] [1796404010.657433752] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796404010.761590992] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-14] [INFO] [1796404010.761672722] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-13] [INFO] [1796404010.762093711] [bt_navigator]: Activating
+[controller_server-8] [WARN] [1796404010.784066424] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[bt_navigator-13] [INFO] [1796404010.817715639] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[planner_server-10] [WARN] [1796404010.896286145] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[lifecycle_manager-14] [INFO] [1796404010.924826853] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-14] [INFO] [1796404010.924864981] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-14] [INFO] [1796404010.924874894] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-8] [WARN] [1796404012.984100342] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404013.396273857] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404014.984088050] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404015.396342834] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404016.983927410] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404017.396238996] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404018.984037381] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404019.396229645] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404020.984109583] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404021.396092154] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404023.183944066] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404023.898397297] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404025.184257452] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404026.396111200] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404027.184414615] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404028.396253978] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404029.184205143] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404030.396112047] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404031.383958432] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404032.396590924] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404033.383967633] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404034.396358179] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404035.383946425] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404036.397082385] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404037.383998044] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404038.896155779] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404039.583982768] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404040.896131304] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404041.583989045] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404043.396155155] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404043.784067919] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404045.396204975] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404045.784158231] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404047.396408223] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404047.784115059] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404049.896180049] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404049.984248232] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404051.896225512] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404051.984083678] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404053.896088959] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404053.983979198] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404055.896179706] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404055.983936028] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404057.896097906] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404057.983935635] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404059.896059486] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404059.983938317] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404061.896114608] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404061.983951655] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404063.896088760] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404063.984449989] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404065.896080949] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404065.984084398] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404067.896029378] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404067.984305679] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404069.896158418] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404069.983989488] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404071.896332258] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404071.983949109] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404073.896143994] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404073.984380386] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404076.184044085] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404076.396293218] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404078.183945698] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404078.396222610] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404080.183937734] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404080.396256704] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404082.183937958] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404082.396027113] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404084.183932643] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404084.396045359] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404086.183949707] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404086.396076624] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404088.183939456] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404088.396398355] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404090.384034844] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404090.896354991] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404092.384044599] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404092.896080160] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404094.384142659] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404094.896218296] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404096.384204267] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404096.896228545] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404098.384050745] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404098.896328362] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404100.383984930] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404100.896243223] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[parameter_bridge-3] [INFO] [1796404101.312536801] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[controller_server-8] [WARN] [1796404102.384130956] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404102.896048044] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404104.583943261] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404105.396726490] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404106.583955942] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[planner_server-10] [WARN] [1796404107.396233036] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [WARN] [1796404108.783939352] [local_costmap.local_costmap]: KeepoutFilter: Filter mask was not received
+[amcl-6] [INFO] [1796404109.430560619] [amcl]: initialPoseReceived
+[amcl-6] [WARN] [1796404109.430663637] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 100.598000 but the latest data is at time 100.580000, when looking up transform from frame [base_footprint] to frame [odom])
+[amcl-6] [INFO] [1796404109.430679374] [amcl]: Setting pose (100.598000): -0.600 1.250 0.000
+[amcl-6] [INFO] [1796404109.630873208] [amcl]: initialPoseReceived
+[amcl-6] [WARN] [1796404109.630998312] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 100.796000 but the latest data is at time 100.780000, when looking up transform from frame [base_footprint] to frame [odom])
+[amcl-6] [INFO] [1796404109.631017653] [amcl]: Setting pose (100.796000): -0.600 1.250 0.000
+[amcl-6] [INFO] [1796404109.831236329] [amcl]: initialPoseReceived
+[amcl-6] [WARN] [1796404109.831326299] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 100.998000 but the latest data is at time 100.980000, when looking up transform from frame [base_footprint] to frame [odom])
+[amcl-6] [INFO] [1796404109.831340886] [amcl]: Setting pose (100.998000): -0.600 1.250 0.000
+[planner_server-10] [WARN] [1796404109.896272661] [global_costmap.global_costmap]: KeepoutFilter: Filter mask was not received
+[controller_server-8] [INFO] [1796404110.117842840] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /costmap_filter_info topic.
+[controller_server-8] [INFO] [1796404110.117885907] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[planner_server-10] [INFO] [1796404110.117844729] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /costmap_filter_info topic.
+[planner_server-10] [INFO] [1796404110.117884546] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[controller_server-8] [INFO] [1796404110.142806032] [local_costmap.local_costmap]: KeepoutFilter: Received filter mask from /keepout_filter_mask topic.
+[planner_server-10] [INFO] [1796404110.153535398] [global_costmap.global_costmap]: KeepoutFilter: Received filter mask from /keepout_filter_mask topic.
+[controller_server-8] [INFO] [1796404111.118143377] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-8] [INFO] [1796404111.119706598] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[planner_server-10] [INFO] [1796404111.121366308] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-10] [INFO] [1796404111.123349730] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/costmap_filter_info" topic for filter info...
+[controller_server-8] [INFO] [1796404111.130708954] [local_costmap.local_costmap]: KeepoutFilter: Received filter info from /costmap_filter_info topic.
+[controller_server-8] [INFO] [1796404111.130793005] [local_costmap.local_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[planner_server-10] [INFO] [1796404111.131411411] [global_costmap.global_costmap]: KeepoutFilter: Received filter info from /costmap_filter_info topic.
+[planner_server-10] [INFO] [1796404111.131465106] [global_costmap.global_costmap]: KeepoutFilter: Subscribing to "/keepout_filter_mask" topic for filter mask...
+[planner_server-10] [WARN] [1796404111.155191463] [global_costmap.global_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[controller_server-8] [WARN] [1796404111.155209826] [local_costmap.local_costmap]: KeepoutFilter: New filter mask arrived from /keepout_filter_mask topic. Updating old filter mask.
+[bt_navigator-13] [INFO] [1796404112.128578998] [bt_navigator]: Begin navigating from current location (-0.60, 1.25) to (21.10, 4.25)
+[controller_server-8] [INFO] [1796404112.160662986] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [WARN] [1796404112.160712362] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-8] [WARN] [1796404112.160727346] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-8] [INFO] [1796404113.210952409] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404114.260975634] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404115.260957424] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404116.310953694] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404117.310975723] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404118.360958800] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404119.360963689] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404120.410954465] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404121.410955005] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404122.460953080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404123.460953590] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404124.510956426] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404125.510982083] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404126.560965052] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404127.560960278] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404128.610960500] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404129.610954310] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404130.660953459] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404131.660955191] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404132.710960040] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404133.710956327] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404134.760956236] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404135.760959541] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404136.810961042] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404137.810958088] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404138.860954460] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404139.860952912] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404140.910955014] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404141.910955356] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404142.960954219] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404143.960960912] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404145.010960543] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404146.010959220] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404147.060957074] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404148.060954761] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404149.110960361] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404150.110956701] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404151.160956718] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404152.161036447] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404153.210958814] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404154.210952224] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404155.260958652] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404156.260952511] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404157.310959145] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404158.310963025] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404159.360953360] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404160.360954499] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404161.411255518] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404162.410958465] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404163.460956338] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404164.460955660] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404165.510985815] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404166.510953144] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404167.560955667] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404168.560953895] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404169.610952182] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1796404169.960990741] [controller_server]: Reached the goal!
+[bt_navigator-13] [INFO] [1796404169.988936330] [bt_navigator]: Goal succeeded
+[lifecycle_manager-14] [INFO] [1796404171.235137927] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-14] [INFO] [1796404171.235211359] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[bt_navigator-13] [INFO] [1796404171.235141645] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-13] [INFO] [1796404171.235200985] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[velocity_smoother-12] [INFO] [1796404171.235141603] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-12] [INFO] [1796404171.235225428] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[planner_server-10] [INFO] [1796404171.235144732] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-10] [INFO] [1796404171.235200885] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-10] [INFO] [1796404171.235245313] [planner_server]: Deactivating
+[smoother_server-9] [INFO] [1796404171.235148462] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[smoother_server-9] [INFO] [1796404171.235219782] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[behavior_server-11] [INFO] [1796404171.235148039] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-11] [INFO] [1796404171.235209135] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-11] [INFO] [1796404171.235256041] [behavior_server]: Deactivating
+[controller_server-8] [INFO] [1796404171.235149679] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-8] [INFO] [1796404171.235200844] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-8] [INFO] [1796404171.235246646] [controller_server]: Deactivating
+[controller_server-8] [INFO] [1796404171.235267843] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796404171.235287901] [local_costmap.local_costmap]: Deactivating
+[lifecycle_manager-14] [INFO] [1796404171.235243031] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[bt_navigator-13] [INFO] [1796404171.235251486] [bt_navigator]: Deactivating
+[bt_navigator-13] [INFO] [1796404171.235279329] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[velocity_smoother-12] [INFO] [1796404171.235277245] [velocity_smoother]: Deactivating
+[velocity_smoother-12] [INFO] [1796404171.235301978] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[planner_server-10] [INFO] [1796404171.235275559] [global_costmap.global_costmap]: Deactivating
+[smoother_server-9] [INFO] [1796404171.235268943] [smoother_server]: Deactivating
+[smoother_server-9] [INFO] [1796404171.235290269] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[behavior_server-11] [INFO] [1796404171.235281460] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[map_server-5] [INFO] [1796404171.235161495] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-5] [INFO] [1796404171.235234700] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-5] [INFO] [1796404171.235283353] [map_server]: Deactivating
+[map_server-5] [INFO] [1796404171.235300096] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[parameter_bridge-3] [INFO] [1796404171.235165043] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-2] [INFO] [1796404171.235167898] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-7] [INFO] [1796404171.235178299] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-7] [INFO] [1796404171.235371923] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[amcl-6] [INFO] [1796404171.235290059] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-6] [INFO] [1796404171.235373074] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-6] [INFO] [1796404171.235423166] [amcl]: Deactivating
+[amcl-6] [INFO] [1796404171.235445687] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[lifecycle_manager-7] [INFO] [1796404171.235623932] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[bt_navigator-13] [INFO] [1796404171.245559577] [bt_navigator]: Cleaning up
+[velocity_smoother-12] [INFO] [1796404171.245565100] [velocity_smoother]: Cleaning up
+[velocity_smoother-12] [INFO] [1796404171.245604411] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[smoother_server-9] [INFO] [1796404171.245567432] [smoother_server]: Cleaning up
+[behavior_server-11] [INFO] [1796404171.245575059] [behavior_server]: Cleaning up
+[amcl-6] [INFO] [1796404171.245671078] [amcl]: Cleaning up
+[map_server-5] [INFO] [1796404171.245679469] [map_server]: Cleaning up
+[map_server-5] [INFO] [1796404171.245728629] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[behavior_server-11] [INFO] [1796404171.247469856] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[velocity_smoother-12] [INFO] [1796404171.248543817] [velocity_smoother]: Destroying
+[amcl-6] [INFO] [1796404171.249611201] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[map_server-5] [INFO] [1796404171.249757402] [map_server]: Destroying
+[smoother_server-9] [INFO] [1796404171.252860543] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[smoother_server-9] [INFO] [1796404171.255558660] [smoother_server]: Destroying
+[amcl-6] [INFO] [1796404171.256521808] [amcl]: Destroying
+[lifecycle_manager-7] [INFO] [1796404171.263293465] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[behavior_server-11] [INFO] [1796404171.268918257] [behavior_server]: Destroying
+[bt_navigator-13] [INFO] [1796404171.305583701] [bt_navigator]: Completed Cleaning up
+[bt_navigator-13] [INFO] [1796404171.305638484] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-14] [INFO] [1796404171.309743868] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[bt_navigator-13] [INFO] [1796404171.309999958] [bt_navigator]: Destroying
+[INFO] [parameter_bridge-3]: process has finished cleanly [pid 1186624]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 1186623]
+[INFO] [velocity_smoother-12]: process has finished cleanly [pid 1186750]
+[INFO] [smoother_server-9]: process has finished cleanly [pid 1186747]
+[INFO] [map_server-5]: process has finished cleanly [pid 1186743]
+[INFO] [lifecycle_manager-7]: process has finished cleanly [pid 1186745]
+[INFO] [amcl-6]: process has finished cleanly [pid 1186744]
+[controller_server-8] [INFO] [1796404171.383727651] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [behavior_server-11]: process has finished cleanly [pid 1186749]
+[controller_server-8] [INFO] [1796404171.393883965] [controller_server]: Cleaning up
+[controller_server-8] [INFO] [1796404171.393903559] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1796404171.393945901] [local_costmap.local_costmap]: Cleaning up
+[planner_server-10] [INFO] [1796404171.395230353] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796404171.395264575] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-10] [INFO] [1796404171.405371554] [planner_server]: Cleaning up
+[controller_server-8] [INFO] [1796404171.406081273] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-8] [INFO] [1796404171.411360121] [local_costmap.local_costmap]: Destroying
+[planner_server-10] [INFO] [1796404171.412626412] [global_costmap.global_costmap]: Cleaning up
+[planner_server-10] [INFO] [1796404171.415515975] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-10] [INFO] [1796404171.415741682] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[controller_server-8] [INFO] [1796404171.416678782] [controller_server]: Destroying
+[INFO] [lifecycle_manager-14]: process has finished cleanly [pid 1186752]
+[planner_server-10] [INFO] [1796404171.423952676] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [bt_navigator-13]: process has finished cleanly [pid 1186751]
+[planner_server-10] [INFO] [1796404171.428260517] [global_costmap.global_costmap]: Destroying
+[planner_server-10] [INFO] [1796404171.437208052] [planner_server]: Destroying
+[INFO] [controller_server-8]: process has finished cleanly [pid 1186746]
+[INFO] [planner_server-10]: process has finished cleanly [pid 1186748]
+[INFO] [gz-1]: process has finished cleanly [pid 1186622]

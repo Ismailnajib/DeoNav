@@ -1,0 +1,64 @@
+case VC15 | env C | role Student | "Take me to the meeting room beside the study rooms in wing A."
+context Tue 10:00 | expected go -> CA1 J-CA4n-CA1 CA4n D-A-20-CA4n A-20
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+[INFO] [1796403525.173401521] [basic_navigator]: Nav2 is ready for use!
+
+=== VC15 | Student | DeoNav | gold-parse | go -> A-20
+   route: CA1 J-CA4n-CA1 CA4n D-A-20-CA4n A-20
+[INFO] [1796403577.768041229] [basic_navigator]: Canceling current task.
+   ! AMCL did not converge to the start pose within 8 s
+[INFO] [1796403604.723993376] [basic_navigator]: Navigating to goal: 21.1 4.25...
+Traceback (most recent call last):
+Exception in thread Thread-1 (spin)  File "<project>/Gazebo-jazzy_ROS2_3D-Env/src/deonav_gazebo/scripts/val_demo.py", line 94, in main
+:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    DR.run_case(nav, node, sim, ctx, layout, item, case["role"], "deonav", "gold-parse", args, writer, {})
+  File "<project>/Gazebo-jazzy_ROS2_3D-Env/src/deonav_gazebo/scripts/deonav_run.py", line 412, in run_case
+    while not nav.isTaskComplete():
+            self.run() 
+    File "/usr/lib/python3.12/threading.py", line 1010, in run
+   ^^^^^^^^^^^    ^self._target(*self._args, **self._kwargs)^
+^^  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 359, in spin
+^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/nav2_simple_commander/robot_navigator.py", line 467, in isTaskComplete
+    rclpy.spin_until_future_complete(self, self.result_future, timeout_sec=0.10)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 274, in spin_until_future_complete
+        self._spin_once_impl()executor.spin_until_future_complete(future, timeout_sec)
+
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 393, in spin_until_future_complete
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    self._spin_once_until_future_complete(future, timeout_left)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 935, in _spin_once_until_future_complete
+    self._spin_once_impl(timeout_sec, future.done)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+     handler, entity, node = self.wait_for_ready_callbacks( 
+                                                   ^ ^ ^ ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+^^    
+return next(self._cb_iter)
+    File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+         ^^^^^^^    ^return next(self._cb_iter)^
+^^ ^ ^ ^ ^ ^ ^ ^ ^ 
+   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+ ^    ^raise ExternalShutdownException()^
+^rclpy.executors.^ExternalShutdownException^
+^
+^During handling of the above exception, another exception occurred:
+^
+^Traceback (most recent call last):
+^  File "<project>/Gazebo-jazzy_ROS2_3D-Env/src/deonav_gazebo/scripts/val_demo.py", line 104, in <module>
+^^    ^main()^
+^  File "<project>/Gazebo-jazzy_ROS2_3D-Env/src/deonav_gazebo/scripts/val_demo.py", line 96, in main
+^    ^node.stop()^
+
+  File "<project>/Gazebo-jazzy_ROS2_3D-Env/src/deonav_gazebo/scripts/deonav_run.py", line 230, in stop
+      File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+self.pub_cmd.publish(Twist())
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+    self.__publisher.publish(msg)
+rclpy._rclpy_pybind11.    RCLErrorraise ExternalShutdownException(): 
+Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423rclpy.executors
+.

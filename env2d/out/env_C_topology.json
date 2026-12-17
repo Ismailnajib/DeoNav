@@ -1,0 +1,4580 @@
+{
+  "environment": "C",
+  "title": "C \u2014 Complex+: Faculty building, rectangular, with a central hub",
+  "spaces": [
+    {
+      "id": "A-01",
+      "name": "Lecture hall",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          13.0
+        ],
+        [
+          6,
+          13.0
+        ],
+        [
+          6,
+          16.5
+        ],
+        [
+          0,
+          16.5
+        ]
+      ],
+      "centroid": [
+        3.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "LectureHall"
+    },
+    {
+      "id": "A-02",
+      "name": "Lecture hall",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          9.5
+        ],
+        [
+          6,
+          9.5
+        ],
+        [
+          6,
+          13.0
+        ],
+        [
+          0,
+          13.0
+        ]
+      ],
+      "centroid": [
+        3.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "LectureHall"
+    },
+    {
+      "id": "A-03",
+      "name": "Classroom",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          6.0
+        ],
+        [
+          6,
+          6.0
+        ],
+        [
+          6,
+          9.5
+        ],
+        [
+          0,
+          9.5
+        ]
+      ],
+      "centroid": [
+        3.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Classroom"
+    },
+    {
+      "id": "A-04",
+      "name": "Classroom",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          2.5
+        ],
+        [
+          6,
+          2.5
+        ],
+        [
+          6,
+          6.0
+        ],
+        [
+          0,
+          6.0
+        ]
+      ],
+      "centroid": [
+        3.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Classroom"
+    },
+    {
+      "id": "A-05",
+      "name": "Classroom",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          -3.5
+        ],
+        [
+          6,
+          -3.5
+        ],
+        [
+          6,
+          0.0
+        ],
+        [
+          0,
+          0.0
+        ]
+      ],
+      "centroid": [
+        3.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Classroom"
+    },
+    {
+      "id": "A-06",
+      "name": "Classroom",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          -7.0
+        ],
+        [
+          6,
+          -7.0
+        ],
+        [
+          6,
+          -3.5
+        ],
+        [
+          0,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        3.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Classroom"
+    },
+    {
+      "id": "A-07",
+      "name": "Seminar room",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          -10.5
+        ],
+        [
+          6,
+          -10.5
+        ],
+        [
+          6,
+          -7.0
+        ],
+        [
+          0,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        3.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Classroom"
+    },
+    {
+      "id": "A-08",
+      "name": "Restroom",
+      "kind": "room",
+      "polygon": [
+        [
+          0,
+          -14.0
+        ],
+        [
+          6,
+          -14.0
+        ],
+        [
+          6,
+          -10.5
+        ],
+        [
+          0,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        3.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Restroom"
+    },
+    {
+      "id": "A-09",
+      "name": "Computer lab",
+      "kind": "room",
+      "polygon": [
+        [
+          8,
+          13.0
+        ],
+        [
+          14,
+          13.0
+        ],
+        [
+          14,
+          16.5
+        ],
+        [
+          8,
+          16.5
+        ]
+      ],
+      "centroid": [
+        11.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Laboratory"
+    },
+    {
+      "id": "A-10",
+      "name": "Computer lab",
+      "kind": "room",
+      "polygon": [
+        [
+          8,
+          9.5
+        ],
+        [
+          14,
+          9.5
+        ],
+        [
+          14,
+          13.0
+        ],
+        [
+          8,
+          13.0
+        ]
+      ],
+      "centroid": [
+        11.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Laboratory"
+    },
+    {
+      "id": "A-11",
+      "name": "Computer lab",
+      "kind": "room",
+      "polygon": [
+        [
+          8,
+          6.0
+        ],
+        [
+          14,
+          6.0
+        ],
+        [
+          14,
+          9.5
+        ],
+        [
+          8,
+          9.5
+        ]
+      ],
+      "centroid": [
+        11.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Laboratory"
+    },
+    {
+      "id": "A-12",
+      "name": "Electronics lab",
+      "kind": "room",
+      "polygon": [
+        [
+          8,
+          2.5
+        ],
+        [
+          14,
+          2.5
+        ],
+        [
+          14,
+          6.0
+        ],
+        [
+          8,
+          6.0
+        ]
+      ],
+      "centroid": [
+        11.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Laboratory"
+    },
+    {
+      "id": "A-13",
+      "name": "Robotics lab",
+      "kind": "restricted",
+      "polygon": [
+        [
+          8,
+          -3.5
+        ],
+        [
+          14,
+          -3.5
+        ],
+        [
+          14,
+          0.0
+        ],
+        [
+          8,
+          0.0
+        ]
+      ],
+      "centroid": [
+        11.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Laboratory"
+    },
+    {
+      "id": "A-14",
+      "name": "Mechanics lab",
+      "kind": "restricted",
+      "polygon": [
+        [
+          8,
+          -7.0
+        ],
+        [
+          14,
+          -7.0
+        ],
+        [
+          14,
+          -3.5
+        ],
+        [
+          8,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        11.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Laboratory"
+    },
+    {
+      "id": "A-15",
+      "name": "Storage",
+      "kind": "room",
+      "polygon": [
+        [
+          8,
+          -10.5
+        ],
+        [
+          14,
+          -10.5
+        ],
+        [
+          14,
+          -7.0
+        ],
+        [
+          8,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        11.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "A-16",
+      "name": "Server room",
+      "kind": "restricted",
+      "polygon": [
+        [
+          8,
+          -14.0
+        ],
+        [
+          14,
+          -14.0
+        ],
+        [
+          14,
+          -10.5
+        ],
+        [
+          8,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        11.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "ServerRoom"
+    },
+    {
+      "id": "A-17",
+      "name": "Library",
+      "kind": "public",
+      "polygon": [
+        [
+          16,
+          13.0
+        ],
+        [
+          22,
+          13.0
+        ],
+        [
+          22,
+          16.5
+        ],
+        [
+          16,
+          16.5
+        ]
+      ],
+      "centroid": [
+        19.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Library"
+    },
+    {
+      "id": "A-18",
+      "name": "Study room",
+      "kind": "public",
+      "polygon": [
+        [
+          16,
+          9.5
+        ],
+        [
+          22,
+          9.5
+        ],
+        [
+          22,
+          13.0
+        ],
+        [
+          16,
+          13.0
+        ]
+      ],
+      "centroid": [
+        19.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Library"
+    },
+    {
+      "id": "A-19",
+      "name": "Study room",
+      "kind": "public",
+      "polygon": [
+        [
+          16,
+          6.0
+        ],
+        [
+          22,
+          6.0
+        ],
+        [
+          22,
+          9.5
+        ],
+        [
+          16,
+          9.5
+        ]
+      ],
+      "centroid": [
+        19.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Library"
+    },
+    {
+      "id": "A-20",
+      "name": "Meeting room",
+      "kind": "room",
+      "polygon": [
+        [
+          16,
+          2.5
+        ],
+        [
+          22,
+          2.5
+        ],
+        [
+          22,
+          6.0
+        ],
+        [
+          16,
+          6.0
+        ]
+      ],
+      "centroid": [
+        19.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "MeetingRoom"
+    },
+    {
+      "id": "A-21",
+      "name": "Meeting room",
+      "kind": "room",
+      "polygon": [
+        [
+          16,
+          -3.5
+        ],
+        [
+          22,
+          -3.5
+        ],
+        [
+          22,
+          0.0
+        ],
+        [
+          16,
+          0.0
+        ]
+      ],
+      "centroid": [
+        19.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "MeetingRoom"
+    },
+    {
+      "id": "A-22",
+      "name": "Office",
+      "kind": "room",
+      "polygon": [
+        [
+          16,
+          -7.0
+        ],
+        [
+          22,
+          -7.0
+        ],
+        [
+          22,
+          -3.5
+        ],
+        [
+          16,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        19.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "A-23",
+      "name": "Office",
+      "kind": "room",
+      "polygon": [
+        [
+          16,
+          -10.5
+        ],
+        [
+          22,
+          -10.5
+        ],
+        [
+          22,
+          -7.0
+        ],
+        [
+          16,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        19.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "A-24",
+      "name": "Office",
+      "kind": "room",
+      "polygon": [
+        [
+          24,
+          13.0
+        ],
+        [
+          30,
+          13.0
+        ],
+        [
+          30,
+          16.5
+        ],
+        [
+          24,
+          16.5
+        ]
+      ],
+      "centroid": [
+        27.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "A-25",
+      "name": "Office",
+      "kind": "room",
+      "polygon": [
+        [
+          24,
+          9.5
+        ],
+        [
+          30,
+          9.5
+        ],
+        [
+          30,
+          13.0
+        ],
+        [
+          24,
+          13.0
+        ]
+      ],
+      "centroid": [
+        27.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "A-26",
+      "name": "Office",
+      "kind": "room",
+      "polygon": [
+        [
+          24,
+          6.0
+        ],
+        [
+          30,
+          6.0
+        ],
+        [
+          30,
+          9.5
+        ],
+        [
+          24,
+          9.5
+        ]
+      ],
+      "centroid": [
+        27.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "A-27",
+      "name": "Office",
+      "kind": "room",
+      "polygon": [
+        [
+          24,
+          2.5
+        ],
+        [
+          30,
+          2.5
+        ],
+        [
+          30,
+          6.0
+        ],
+        [
+          24,
+          6.0
+        ]
+      ],
+      "centroid": [
+        27.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "A-28",
+      "name": "Professor office",
+      "kind": "restricted",
+      "polygon": [
+        [
+          24,
+          -3.5
+        ],
+        [
+          30,
+          -3.5
+        ],
+        [
+          30,
+          0.0
+        ],
+        [
+          24,
+          0.0
+        ]
+      ],
+      "centroid": [
+        27.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "A-29",
+      "name": "Staff room",
+      "kind": "room",
+      "polygon": [
+        [
+          24,
+          -7.0
+        ],
+        [
+          30,
+          -7.0
+        ],
+        [
+          30,
+          -3.5
+        ],
+        [
+          24,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        27.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Lounge"
+    },
+    {
+      "id": "A-30",
+      "name": "Restroom",
+      "kind": "room",
+      "polygon": [
+        [
+          24,
+          -10.5
+        ],
+        [
+          30,
+          -10.5
+        ],
+        [
+          30,
+          -7.0
+        ],
+        [
+          24,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        27.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Restroom"
+    },
+    {
+      "id": "CA2s",
+      "name": "CA2",
+      "kind": "corridor",
+      "polygon": [
+        [
+          6,
+          -14.0
+        ],
+        [
+          8,
+          -14.0
+        ],
+        [
+          8,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "centroid": [
+        7.0,
+        -7.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CA2n",
+      "name": "CA2",
+      "kind": "corridor",
+      "polygon": [
+        [
+          6,
+          2.5
+        ],
+        [
+          8,
+          2.5
+        ],
+        [
+          8,
+          16.5
+        ],
+        [
+          6,
+          16.5
+        ]
+      ],
+      "centroid": [
+        7.0,
+        9.5
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CA3s",
+      "name": "CA3",
+      "kind": "corridor",
+      "polygon": [
+        [
+          14,
+          -14.0
+        ],
+        [
+          16,
+          -14.0
+        ],
+        [
+          16,
+          0
+        ],
+        [
+          14,
+          0
+        ]
+      ],
+      "centroid": [
+        15.0,
+        -7.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CA3n",
+      "name": "CA3",
+      "kind": "corridor",
+      "polygon": [
+        [
+          14,
+          2.5
+        ],
+        [
+          16,
+          2.5
+        ],
+        [
+          16,
+          16.5
+        ],
+        [
+          14,
+          16.5
+        ]
+      ],
+      "centroid": [
+        15.0,
+        9.5
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CA4s",
+      "name": "CA4",
+      "kind": "corridor",
+      "polygon": [
+        [
+          22,
+          -14.0
+        ],
+        [
+          24,
+          -14.0
+        ],
+        [
+          24,
+          0
+        ],
+        [
+          22,
+          0
+        ]
+      ],
+      "centroid": [
+        23.0,
+        -7.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CA4n",
+      "name": "CA4",
+      "kind": "corridor",
+      "polygon": [
+        [
+          22,
+          2.5
+        ],
+        [
+          24,
+          2.5
+        ],
+        [
+          24,
+          16.5
+        ],
+        [
+          22,
+          16.5
+        ]
+      ],
+      "centroid": [
+        23.0,
+        9.5
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "B-01",
+      "name": "Cafeteria",
+      "kind": "public",
+      "polygon": [
+        [
+          56,
+          13.0
+        ],
+        [
+          62,
+          13.0
+        ],
+        [
+          62,
+          16.5
+        ],
+        [
+          56,
+          16.5
+        ]
+      ],
+      "centroid": [
+        59.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Cafeteria"
+    },
+    {
+      "id": "B-02",
+      "name": "Kitchen",
+      "kind": "restricted",
+      "polygon": [
+        [
+          56,
+          9.5
+        ],
+        [
+          62,
+          9.5
+        ],
+        [
+          62,
+          13.0
+        ],
+        [
+          56,
+          13.0
+        ]
+      ],
+      "centroid": [
+        59.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Kitchen"
+    },
+    {
+      "id": "B-03",
+      "name": "Coffee lounge",
+      "kind": "public",
+      "polygon": [
+        [
+          56,
+          6.0
+        ],
+        [
+          62,
+          6.0
+        ],
+        [
+          62,
+          9.5
+        ],
+        [
+          56,
+          9.5
+        ]
+      ],
+      "centroid": [
+        59.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Lounge"
+    },
+    {
+      "id": "B-04",
+      "name": "Restroom",
+      "kind": "room",
+      "polygon": [
+        [
+          56,
+          2.5
+        ],
+        [
+          62,
+          2.5
+        ],
+        [
+          62,
+          6.0
+        ],
+        [
+          56,
+          6.0
+        ]
+      ],
+      "centroid": [
+        59.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Restroom"
+    },
+    {
+      "id": "B-05",
+      "name": "Workshop",
+      "kind": "restricted",
+      "polygon": [
+        [
+          56,
+          -3.5
+        ],
+        [
+          62,
+          -3.5
+        ],
+        [
+          62,
+          0.0
+        ],
+        [
+          56,
+          0.0
+        ]
+      ],
+      "centroid": [
+        59.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Workshop"
+    },
+    {
+      "id": "B-06",
+      "name": "Workshop",
+      "kind": "restricted",
+      "polygon": [
+        [
+          56,
+          -7.0
+        ],
+        [
+          62,
+          -7.0
+        ],
+        [
+          62,
+          -3.5
+        ],
+        [
+          56,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        59.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Workshop"
+    },
+    {
+      "id": "B-07",
+      "name": "Tool store",
+      "kind": "restricted",
+      "polygon": [
+        [
+          56,
+          -10.5
+        ],
+        [
+          62,
+          -10.5
+        ],
+        [
+          62,
+          -7.0
+        ],
+        [
+          56,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        59.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "B-08",
+      "name": "Loading bay",
+      "kind": "room",
+      "polygon": [
+        [
+          56,
+          -14.0
+        ],
+        [
+          62,
+          -14.0
+        ],
+        [
+          62,
+          -10.5
+        ],
+        [
+          56,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        59.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "B-09",
+      "name": "Warehouse",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          13.0
+        ],
+        [
+          70,
+          13.0
+        ],
+        [
+          70,
+          16.5
+        ],
+        [
+          64,
+          16.5
+        ]
+      ],
+      "centroid": [
+        67.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "B-10",
+      "name": "Warehouse",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          9.5
+        ],
+        [
+          70,
+          9.5
+        ],
+        [
+          70,
+          13.0
+        ],
+        [
+          64,
+          13.0
+        ]
+      ],
+      "centroid": [
+        67.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "B-11",
+      "name": "Receiving",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          6.0
+        ],
+        [
+          70,
+          6.0
+        ],
+        [
+          70,
+          9.5
+        ],
+        [
+          64,
+          9.5
+        ]
+      ],
+      "centroid": [
+        67.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "B-12",
+      "name": "Maintenance",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          2.5
+        ],
+        [
+          70,
+          2.5
+        ],
+        [
+          70,
+          6.0
+        ],
+        [
+          64,
+          6.0
+        ]
+      ],
+      "centroid": [
+        67.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Workshop"
+    },
+    {
+      "id": "B-13",
+      "name": "Electrical room",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          -3.5
+        ],
+        [
+          70,
+          -3.5
+        ],
+        [
+          70,
+          0.0
+        ],
+        [
+          64,
+          0.0
+        ]
+      ],
+      "centroid": [
+        67.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "ServerRoom"
+    },
+    {
+      "id": "B-14",
+      "name": "Security office",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          -7.0
+        ],
+        [
+          70,
+          -7.0
+        ],
+        [
+          70,
+          -3.5
+        ],
+        [
+          64,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        67.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "B-15",
+      "name": "Storage",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          -10.5
+        ],
+        [
+          70,
+          -10.5
+        ],
+        [
+          70,
+          -7.0
+        ],
+        [
+          64,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        67.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "B-16",
+      "name": "Restroom",
+      "kind": "room",
+      "polygon": [
+        [
+          64,
+          -14.0
+        ],
+        [
+          70,
+          -14.0
+        ],
+        [
+          70,
+          -10.5
+        ],
+        [
+          64,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        67.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Restroom"
+    },
+    {
+      "id": "B-17",
+      "name": "Administration",
+      "kind": "restricted",
+      "polygon": [
+        [
+          72,
+          13.0
+        ],
+        [
+          78,
+          13.0
+        ],
+        [
+          78,
+          16.5
+        ],
+        [
+          72,
+          16.5
+        ]
+      ],
+      "centroid": [
+        75.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Administration"
+    },
+    {
+      "id": "B-18",
+      "name": "Registrar",
+      "kind": "room",
+      "polygon": [
+        [
+          72,
+          9.5
+        ],
+        [
+          78,
+          9.5
+        ],
+        [
+          78,
+          13.0
+        ],
+        [
+          72,
+          13.0
+        ]
+      ],
+      "centroid": [
+        75.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "B-19",
+      "name": "HR office",
+      "kind": "restricted",
+      "polygon": [
+        [
+          72,
+          6.0
+        ],
+        [
+          78,
+          6.0
+        ],
+        [
+          78,
+          9.5
+        ],
+        [
+          72,
+          9.5
+        ]
+      ],
+      "centroid": [
+        75.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "B-20",
+      "name": "Finance office",
+      "kind": "restricted",
+      "polygon": [
+        [
+          72,
+          2.5
+        ],
+        [
+          78,
+          2.5
+        ],
+        [
+          78,
+          6.0
+        ],
+        [
+          72,
+          6.0
+        ]
+      ],
+      "centroid": [
+        75.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "B-21",
+      "name": "Dean's office",
+      "kind": "restricted",
+      "polygon": [
+        [
+          72,
+          -3.5
+        ],
+        [
+          78,
+          -3.5
+        ],
+        [
+          78,
+          0.0
+        ],
+        [
+          72,
+          0.0
+        ]
+      ],
+      "centroid": [
+        75.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Administration"
+    },
+    {
+      "id": "B-22",
+      "name": "Vice dean office",
+      "kind": "restricted",
+      "polygon": [
+        [
+          72,
+          -7.0
+        ],
+        [
+          78,
+          -7.0
+        ],
+        [
+          78,
+          -3.5
+        ],
+        [
+          72,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        75.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Administration"
+    },
+    {
+      "id": "B-23",
+      "name": "Board room",
+      "kind": "restricted",
+      "polygon": [
+        [
+          72,
+          -10.5
+        ],
+        [
+          78,
+          -10.5
+        ],
+        [
+          78,
+          -7.0
+        ],
+        [
+          72,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        75.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "MeetingRoom"
+    },
+    {
+      "id": "B-24",
+      "name": "Meeting room",
+      "kind": "public",
+      "polygon": [
+        [
+          80,
+          13.0
+        ],
+        [
+          86,
+          13.0
+        ],
+        [
+          86,
+          16.5
+        ],
+        [
+          80,
+          16.5
+        ]
+      ],
+      "centroid": [
+        83.0,
+        14.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "MeetingRoom"
+    },
+    {
+      "id": "B-25",
+      "name": "Meeting room",
+      "kind": "public",
+      "polygon": [
+        [
+          80,
+          9.5
+        ],
+        [
+          86,
+          9.5
+        ],
+        [
+          86,
+          13.0
+        ],
+        [
+          80,
+          13.0
+        ]
+      ],
+      "centroid": [
+        83.0,
+        11.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "MeetingRoom"
+    },
+    {
+      "id": "B-26",
+      "name": "Meeting room",
+      "kind": "public",
+      "polygon": [
+        [
+          80,
+          6.0
+        ],
+        [
+          86,
+          6.0
+        ],
+        [
+          86,
+          9.5
+        ],
+        [
+          80,
+          9.5
+        ]
+      ],
+      "centroid": [
+        83.0,
+        7.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "MeetingRoom"
+    },
+    {
+      "id": "B-27",
+      "name": "Conference hall",
+      "kind": "public",
+      "polygon": [
+        [
+          80,
+          2.5
+        ],
+        [
+          86,
+          2.5
+        ],
+        [
+          86,
+          6.0
+        ],
+        [
+          80,
+          6.0
+        ]
+      ],
+      "centroid": [
+        83.0,
+        4.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "MeetingRoom"
+    },
+    {
+      "id": "B-28",
+      "name": "Archive",
+      "kind": "restricted",
+      "polygon": [
+        [
+          80,
+          -3.5
+        ],
+        [
+          86,
+          -3.5
+        ],
+        [
+          86,
+          0.0
+        ],
+        [
+          80,
+          0.0
+        ]
+      ],
+      "centroid": [
+        83.0,
+        -1.75
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Administration"
+    },
+    {
+      "id": "B-29",
+      "name": "IT support",
+      "kind": "room",
+      "polygon": [
+        [
+          80,
+          -7.0
+        ],
+        [
+          86,
+          -7.0
+        ],
+        [
+          86,
+          -3.5
+        ],
+        [
+          80,
+          -3.5
+        ]
+      ],
+      "centroid": [
+        83.0,
+        -5.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Office"
+    },
+    {
+      "id": "B-30",
+      "name": "Restroom",
+      "kind": "room",
+      "polygon": [
+        [
+          80,
+          -10.5
+        ],
+        [
+          86,
+          -10.5
+        ],
+        [
+          86,
+          -7.0
+        ],
+        [
+          80,
+          -7.0
+        ]
+      ],
+      "centroid": [
+        83.0,
+        -8.75
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Restroom"
+    },
+    {
+      "id": "CB2s",
+      "name": "CB2",
+      "kind": "corridor",
+      "polygon": [
+        [
+          62,
+          -14.0
+        ],
+        [
+          64,
+          -14.0
+        ],
+        [
+          64,
+          0
+        ],
+        [
+          62,
+          0
+        ]
+      ],
+      "centroid": [
+        63.0,
+        -7.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CB2n",
+      "name": "CB2",
+      "kind": "corridor",
+      "polygon": [
+        [
+          62,
+          2.5
+        ],
+        [
+          64,
+          2.5
+        ],
+        [
+          64,
+          16.5
+        ],
+        [
+          62,
+          16.5
+        ]
+      ],
+      "centroid": [
+        63.0,
+        9.5
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CB3s",
+      "name": "CB3",
+      "kind": "corridor",
+      "polygon": [
+        [
+          70,
+          -14.0
+        ],
+        [
+          72,
+          -14.0
+        ],
+        [
+          72,
+          0
+        ],
+        [
+          70,
+          0
+        ]
+      ],
+      "centroid": [
+        71.0,
+        -7.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CB3n",
+      "name": "CB3",
+      "kind": "corridor",
+      "polygon": [
+        [
+          70,
+          2.5
+        ],
+        [
+          72,
+          2.5
+        ],
+        [
+          72,
+          16.5
+        ],
+        [
+          70,
+          16.5
+        ]
+      ],
+      "centroid": [
+        71.0,
+        9.5
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CB4s",
+      "name": "CB4",
+      "kind": "corridor",
+      "polygon": [
+        [
+          78,
+          -14.0
+        ],
+        [
+          80,
+          -14.0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          78,
+          0
+        ]
+      ],
+      "centroid": [
+        79.0,
+        -7.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CB4n",
+      "name": "CB4",
+      "kind": "corridor",
+      "polygon": [
+        [
+          78,
+          2.5
+        ],
+        [
+          80,
+          2.5
+        ],
+        [
+          80,
+          16.5
+        ],
+        [
+          78,
+          16.5
+        ]
+      ],
+      "centroid": [
+        79.0,
+        9.5
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CA1",
+      "name": "CA1 Wing A main corridor",
+      "kind": "corridor",
+      "polygon": [
+        [
+          -1.5,
+          0
+        ],
+        [
+          30,
+          0
+        ],
+        [
+          30,
+          2.5
+        ],
+        [
+          -1.5,
+          2.5
+        ]
+      ],
+      "centroid": [
+        14.25,
+        1.25
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CH",
+      "name": "CH Hub corridor",
+      "kind": "bridge",
+      "polygon": [
+        [
+          30,
+          0
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          56,
+          2.5
+        ],
+        [
+          30,
+          2.5
+        ]
+      ],
+      "centroid": [
+        43.0,
+        1.25
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CB1",
+      "name": "CB1 Wing B main corridor",
+      "kind": "corridor",
+      "polygon": [
+        [
+          56,
+          0
+        ],
+        [
+          87.5,
+          0
+        ],
+        [
+          87.5,
+          2.5
+        ],
+        [
+          56,
+          2.5
+        ]
+      ],
+      "centroid": [
+        71.75,
+        1.25
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "A-31",
+      "name": "Exam room",
+      "kind": "room",
+      "polygon": [
+        [
+          16,
+          -14.0
+        ],
+        [
+          22,
+          -14.0
+        ],
+        [
+          22,
+          -10.5
+        ],
+        [
+          16,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        19.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Classroom"
+    },
+    {
+      "id": "A-32",
+      "name": "Printer room",
+      "kind": "room",
+      "polygon": [
+        [
+          24,
+          -14.0
+        ],
+        [
+          30,
+          -14.0
+        ],
+        [
+          30,
+          -10.5
+        ],
+        [
+          24,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        27.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "PrintRoom"
+    },
+    {
+      "id": "B-31",
+      "name": "Records room",
+      "kind": "restricted",
+      "polygon": [
+        [
+          72,
+          -14.0
+        ],
+        [
+          78,
+          -14.0
+        ],
+        [
+          78,
+          -10.5
+        ],
+        [
+          72,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        75.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Administration"
+    },
+    {
+      "id": "B-32",
+      "name": "First-aid room",
+      "kind": "room",
+      "polygon": [
+        [
+          80,
+          -14.0
+        ],
+        [
+          86,
+          -14.0
+        ],
+        [
+          86,
+          -10.5
+        ],
+        [
+          80,
+          -10.5
+        ]
+      ],
+      "centroid": [
+        83.0,
+        -12.25
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "FirstAid"
+    },
+    {
+      "id": "H-03",
+      "name": "Food storage",
+      "kind": "restricted",
+      "polygon": [
+        [
+          30,
+          2.5
+        ],
+        [
+          36,
+          2.5
+        ],
+        [
+          36,
+          9.5
+        ],
+        [
+          30,
+          9.5
+        ]
+      ],
+      "centroid": [
+        33.0,
+        6.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "H-02",
+      "name": "Kitchen",
+      "kind": "restricted",
+      "polygon": [
+        [
+          30,
+          9.5
+        ],
+        [
+          36,
+          9.5
+        ],
+        [
+          36,
+          16.5
+        ],
+        [
+          30,
+          16.5
+        ]
+      ],
+      "centroid": [
+        33.0,
+        13.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Kitchen"
+    },
+    {
+      "id": "H-01",
+      "name": "Main cafeteria",
+      "kind": "public",
+      "polygon": [
+        [
+          36,
+          6.5
+        ],
+        [
+          48,
+          6.5
+        ],
+        [
+          48,
+          16.5
+        ],
+        [
+          36,
+          16.5
+        ]
+      ],
+      "centroid": [
+        42.0,
+        11.5
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Cafeteria"
+    },
+    {
+      "id": "H-04",
+      "name": "Student lounge",
+      "kind": "public",
+      "polygon": [
+        [
+          36,
+          2.5
+        ],
+        [
+          48,
+          2.5
+        ],
+        [
+          48,
+          6.5
+        ],
+        [
+          36,
+          6.5
+        ]
+      ],
+      "centroid": [
+        42.0,
+        4.5
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Lounge"
+    },
+    {
+      "id": "CHN",
+      "name": "CHN Cafeteria corridor",
+      "kind": "corridor",
+      "polygon": [
+        [
+          48,
+          2.5
+        ],
+        [
+          50,
+          2.5
+        ],
+        [
+          50,
+          16.5
+        ],
+        [
+          48,
+          16.5
+        ]
+      ],
+      "centroid": [
+        49.0,
+        9.5
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "H-05",
+      "name": "Staff dining room",
+      "kind": "room",
+      "polygon": [
+        [
+          50,
+          9.5
+        ],
+        [
+          56,
+          9.5
+        ],
+        [
+          56,
+          16.5
+        ],
+        [
+          50,
+          16.5
+        ]
+      ],
+      "centroid": [
+        53.0,
+        13.0
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Cafeteria"
+    },
+    {
+      "id": "H-06",
+      "name": "Cleaning store",
+      "kind": "restricted",
+      "polygon": [
+        [
+          50,
+          2.5
+        ],
+        [
+          56,
+          2.5
+        ],
+        [
+          56,
+          9.5
+        ],
+        [
+          50,
+          9.5
+        ]
+      ],
+      "centroid": [
+        53.0,
+        6.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "FA",
+      "name": "FA Factory aisle",
+      "kind": "aisle",
+      "polygon": [
+        [
+          42,
+          -12
+        ],
+        [
+          44,
+          -12
+        ],
+        [
+          44,
+          0
+        ],
+        [
+          42,
+          0
+        ]
+      ],
+      "centroid": [
+        43.0,
+        -6.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CF2",
+      "name": "CF2 Factory service corridor",
+      "kind": "aisle",
+      "polygon": [
+        [
+          50,
+          -12
+        ],
+        [
+          52,
+          -12
+        ],
+        [
+          52,
+          0
+        ],
+        [
+          50,
+          0
+        ]
+      ],
+      "centroid": [
+        51.0,
+        -6.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "CFB",
+      "name": "CFB Factory back corridor",
+      "kind": "aisle",
+      "polygon": [
+        [
+          30,
+          -14.0
+        ],
+        [
+          56,
+          -14.0
+        ],
+        [
+          56,
+          -12
+        ],
+        [
+          30,
+          -12
+        ]
+      ],
+      "centroid": [
+        43.0,
+        -13.0
+      ],
+      "category": "corridor",
+      "restricted": false,
+      "public": false,
+      "room_type": null
+    },
+    {
+      "id": "F-01",
+      "name": "Visitor gallery",
+      "kind": "public",
+      "polygon": [
+        [
+          30,
+          -4.0
+        ],
+        [
+          42,
+          -4.0
+        ],
+        [
+          42,
+          0
+        ],
+        [
+          30,
+          0
+        ]
+      ],
+      "centroid": [
+        36.0,
+        -2.0
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": true,
+      "room_type": "Gallery"
+    },
+    {
+      "id": "F-02",
+      "name": "Assembly line",
+      "kind": "restricted",
+      "polygon": [
+        [
+          30,
+          -8.0
+        ],
+        [
+          42,
+          -8.0
+        ],
+        [
+          42,
+          -4.0
+        ],
+        [
+          30,
+          -4.0
+        ]
+      ],
+      "centroid": [
+        36.0,
+        -6.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "FactoryCell"
+    },
+    {
+      "id": "F-03",
+      "name": "Robot cell",
+      "kind": "restricted",
+      "polygon": [
+        [
+          30,
+          -12.0
+        ],
+        [
+          42,
+          -12.0
+        ],
+        [
+          42,
+          -8.0
+        ],
+        [
+          30,
+          -8.0
+        ]
+      ],
+      "centroid": [
+        36.0,
+        -10.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "FactoryCell"
+    },
+    {
+      "id": "F-04",
+      "name": "Control room",
+      "kind": "restricted",
+      "polygon": [
+        [
+          44,
+          -4.0
+        ],
+        [
+          50,
+          -4.0
+        ],
+        [
+          50,
+          0
+        ],
+        [
+          44,
+          0
+        ]
+      ],
+      "centroid": [
+        47.0,
+        -2.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "FactoryCell"
+    },
+    {
+      "id": "F-05",
+      "name": "Quality lab",
+      "kind": "room",
+      "polygon": [
+        [
+          44,
+          -8.0
+        ],
+        [
+          50,
+          -8.0
+        ],
+        [
+          50,
+          -4.0
+        ],
+        [
+          44,
+          -4.0
+        ]
+      ],
+      "centroid": [
+        47.0,
+        -6.0
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Laboratory"
+    },
+    {
+      "id": "F-06",
+      "name": "AGV charging and material store",
+      "kind": "restricted",
+      "polygon": [
+        [
+          44,
+          -12.0
+        ],
+        [
+          50,
+          -12.0
+        ],
+        [
+          50,
+          -8.0
+        ],
+        [
+          44,
+          -8.0
+        ]
+      ],
+      "centroid": [
+        47.0,
+        -10.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "F-07",
+      "name": "Packaging",
+      "kind": "room",
+      "polygon": [
+        [
+          52,
+          -4.0
+        ],
+        [
+          56,
+          -4.0
+        ],
+        [
+          56,
+          0
+        ],
+        [
+          52,
+          0
+        ]
+      ],
+      "centroid": [
+        54.0,
+        -2.0
+      ],
+      "category": "room",
+      "restricted": false,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "F-08",
+      "name": "Shipping area",
+      "kind": "restricted",
+      "polygon": [
+        [
+          52,
+          -8.0
+        ],
+        [
+          56,
+          -8.0
+        ],
+        [
+          56,
+          -4.0
+        ],
+        [
+          52,
+          -4.0
+        ]
+      ],
+      "centroid": [
+        54.0,
+        -6.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Storage"
+    },
+    {
+      "id": "F-09",
+      "name": "Maintenance bay",
+      "kind": "restricted",
+      "polygon": [
+        [
+          52,
+          -12.0
+        ],
+        [
+          56,
+          -12.0
+        ],
+        [
+          56,
+          -8.0
+        ],
+        [
+          52,
+          -8.0
+        ]
+      ],
+      "centroid": [
+        54.0,
+        -10.0
+      ],
+      "category": "room",
+      "restricted": true,
+      "public": false,
+      "room_type": "Workshop"
+    }
+  ],
+  "doors": [
+    {
+      "id": "D-A-01-CA2n",
+      "connects": [
+        "A-01",
+        "CA2n"
+      ],
+      "center": [
+        6,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-02-CA2n",
+      "connects": [
+        "A-02",
+        "CA2n"
+      ],
+      "center": [
+        6,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-03-CA2n",
+      "connects": [
+        "A-03",
+        "CA2n"
+      ],
+      "center": [
+        6,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-04-CA2n",
+      "connects": [
+        "A-04",
+        "CA2n"
+      ],
+      "center": [
+        6,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-05-CA2s",
+      "connects": [
+        "A-05",
+        "CA2s"
+      ],
+      "center": [
+        6,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-06-CA2s",
+      "connects": [
+        "A-06",
+        "CA2s"
+      ],
+      "center": [
+        6,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-07-CA2s",
+      "connects": [
+        "A-07",
+        "CA2s"
+      ],
+      "center": [
+        6,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-08-CA2s",
+      "connects": [
+        "A-08",
+        "CA2s"
+      ],
+      "center": [
+        6,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-09-CA3n",
+      "connects": [
+        "A-09",
+        "CA3n"
+      ],
+      "center": [
+        14,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-10-CA3n",
+      "connects": [
+        "A-10",
+        "CA3n"
+      ],
+      "center": [
+        14,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-11-CA3n",
+      "connects": [
+        "A-11",
+        "CA3n"
+      ],
+      "center": [
+        14,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-12-CA3n",
+      "connects": [
+        "A-12",
+        "CA3n"
+      ],
+      "center": [
+        14,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-13-CA3s",
+      "connects": [
+        "A-13",
+        "CA3s"
+      ],
+      "center": [
+        14,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-14-CA3s",
+      "connects": [
+        "A-14",
+        "CA3s"
+      ],
+      "center": [
+        14,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-15-CA3s",
+      "connects": [
+        "A-15",
+        "CA3s"
+      ],
+      "center": [
+        14,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-16-CA3s",
+      "connects": [
+        "A-16",
+        "CA3s"
+      ],
+      "center": [
+        14,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-17-CA4n",
+      "connects": [
+        "A-17",
+        "CA4n"
+      ],
+      "center": [
+        22,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-18-CA4n",
+      "connects": [
+        "A-18",
+        "CA4n"
+      ],
+      "center": [
+        22,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-19-CA4n",
+      "connects": [
+        "A-19",
+        "CA4n"
+      ],
+      "center": [
+        22,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-20-CA4n",
+      "connects": [
+        "A-20",
+        "CA4n"
+      ],
+      "center": [
+        22,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-21-CA4s",
+      "connects": [
+        "A-21",
+        "CA4s"
+      ],
+      "center": [
+        22,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-22-CA4s",
+      "connects": [
+        "A-22",
+        "CA4s"
+      ],
+      "center": [
+        22,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-23-CA4s",
+      "connects": [
+        "A-23",
+        "CA4s"
+      ],
+      "center": [
+        22,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-24-CA4n",
+      "connects": [
+        "A-24",
+        "CA4n"
+      ],
+      "center": [
+        24,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-25-CA4n",
+      "connects": [
+        "A-25",
+        "CA4n"
+      ],
+      "center": [
+        24,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-26-CA4n",
+      "connects": [
+        "A-26",
+        "CA4n"
+      ],
+      "center": [
+        24,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-27-CA4n",
+      "connects": [
+        "A-27",
+        "CA4n"
+      ],
+      "center": [
+        24,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-28-CA4s",
+      "connects": [
+        "A-28",
+        "CA4s"
+      ],
+      "center": [
+        24,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-29-CA4s",
+      "connects": [
+        "A-29",
+        "CA4s"
+      ],
+      "center": [
+        24,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-30-CA4s",
+      "connects": [
+        "A-30",
+        "CA4s"
+      ],
+      "center": [
+        24,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-01-CB2n",
+      "connects": [
+        "B-01",
+        "CB2n"
+      ],
+      "center": [
+        62,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-02-CB2n",
+      "connects": [
+        "B-02",
+        "CB2n"
+      ],
+      "center": [
+        62,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-03-CB2n",
+      "connects": [
+        "B-03",
+        "CB2n"
+      ],
+      "center": [
+        62,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-04-CB2n",
+      "connects": [
+        "B-04",
+        "CB2n"
+      ],
+      "center": [
+        62,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-05-CB2s",
+      "connects": [
+        "B-05",
+        "CB2s"
+      ],
+      "center": [
+        62,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-06-CB2s",
+      "connects": [
+        "B-06",
+        "CB2s"
+      ],
+      "center": [
+        62,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-07-CB2s",
+      "connects": [
+        "B-07",
+        "CB2s"
+      ],
+      "center": [
+        62,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-08-CB2s",
+      "connects": [
+        "B-08",
+        "CB2s"
+      ],
+      "center": [
+        62,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-09-CB3n",
+      "connects": [
+        "B-09",
+        "CB3n"
+      ],
+      "center": [
+        70,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-10-CB3n",
+      "connects": [
+        "B-10",
+        "CB3n"
+      ],
+      "center": [
+        70,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-11-CB3n",
+      "connects": [
+        "B-11",
+        "CB3n"
+      ],
+      "center": [
+        70,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-12-CB3n",
+      "connects": [
+        "B-12",
+        "CB3n"
+      ],
+      "center": [
+        70,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-13-CB3s",
+      "connects": [
+        "B-13",
+        "CB3s"
+      ],
+      "center": [
+        70,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-14-CB3s",
+      "connects": [
+        "B-14",
+        "CB3s"
+      ],
+      "center": [
+        70,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-15-CB3s",
+      "connects": [
+        "B-15",
+        "CB3s"
+      ],
+      "center": [
+        70,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-16-CB3s",
+      "connects": [
+        "B-16",
+        "CB3s"
+      ],
+      "center": [
+        70,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-17-CB4n",
+      "connects": [
+        "B-17",
+        "CB4n"
+      ],
+      "center": [
+        78,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-18-CB4n",
+      "connects": [
+        "B-18",
+        "CB4n"
+      ],
+      "center": [
+        78,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-19-CB4n",
+      "connects": [
+        "B-19",
+        "CB4n"
+      ],
+      "center": [
+        78,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-20-CB4n",
+      "connects": [
+        "B-20",
+        "CB4n"
+      ],
+      "center": [
+        78,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-21-CB4s",
+      "connects": [
+        "B-21",
+        "CB4s"
+      ],
+      "center": [
+        78,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-22-CB4s",
+      "connects": [
+        "B-22",
+        "CB4s"
+      ],
+      "center": [
+        78,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-23-CB4s",
+      "connects": [
+        "B-23",
+        "CB4s"
+      ],
+      "center": [
+        78,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-24-CB4n",
+      "connects": [
+        "B-24",
+        "CB4n"
+      ],
+      "center": [
+        80,
+        14.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-25-CB4n",
+      "connects": [
+        "B-25",
+        "CB4n"
+      ],
+      "center": [
+        80,
+        11.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-26-CB4n",
+      "connects": [
+        "B-26",
+        "CB4n"
+      ],
+      "center": [
+        80,
+        7.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-27-CB4n",
+      "connects": [
+        "B-27",
+        "CB4n"
+      ],
+      "center": [
+        80,
+        4.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-28-CB4s",
+      "connects": [
+        "B-28",
+        "CB4s"
+      ],
+      "center": [
+        80,
+        -1.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-29-CB4s",
+      "connects": [
+        "B-29",
+        "CB4s"
+      ],
+      "center": [
+        80,
+        -5.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-30-CB4s",
+      "connects": [
+        "B-30",
+        "CB4s"
+      ],
+      "center": [
+        80,
+        -8.75
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-31-CA4s",
+      "connects": [
+        "A-31",
+        "CA4s"
+      ],
+      "center": [
+        22,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-A-32-CA4s",
+      "connects": [
+        "A-32",
+        "CA4s"
+      ],
+      "center": [
+        24,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-31-CB4s",
+      "connects": [
+        "B-31",
+        "CB4s"
+      ],
+      "center": [
+        78,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-B-32-CB4s",
+      "connects": [
+        "B-32",
+        "CB4s"
+      ],
+      "center": [
+        80,
+        -12.25
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-03-CH",
+      "connects": [
+        "H-03",
+        "CH"
+      ],
+      "center": [
+        33.0,
+        2.5
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-03-H-02",
+      "connects": [
+        "H-03",
+        "H-02"
+      ],
+      "center": [
+        33.0,
+        9.5
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-01-H-02",
+      "connects": [
+        "H-01",
+        "H-02"
+      ],
+      "center": [
+        36,
+        11.5
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-01-H-04",
+      "connects": [
+        "H-01",
+        "H-04"
+      ],
+      "center": [
+        42.0,
+        6.5
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-01-CHN",
+      "connects": [
+        "H-01",
+        "CHN"
+      ],
+      "center": [
+        48,
+        11.5
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-04-CH",
+      "connects": [
+        "H-04",
+        "CH"
+      ],
+      "center": [
+        42.0,
+        2.5
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-05-CHN",
+      "connects": [
+        "H-05",
+        "CHN"
+      ],
+      "center": [
+        50,
+        13.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-H-06-CHN",
+      "connects": [
+        "H-06",
+        "CHN"
+      ],
+      "center": [
+        50,
+        6.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-01-FA",
+      "connects": [
+        "F-01",
+        "FA"
+      ],
+      "center": [
+        42,
+        -2.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-02-FA",
+      "connects": [
+        "F-02",
+        "FA"
+      ],
+      "center": [
+        42,
+        -6.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-03-FA",
+      "connects": [
+        "F-03",
+        "FA"
+      ],
+      "center": [
+        42,
+        -10.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-03-CFB",
+      "connects": [
+        "F-03",
+        "CFB"
+      ],
+      "center": [
+        36.0,
+        -12.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-04-FA",
+      "connects": [
+        "F-04",
+        "FA"
+      ],
+      "center": [
+        44,
+        -2.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-04-CF2",
+      "connects": [
+        "F-04",
+        "CF2"
+      ],
+      "center": [
+        50,
+        -2.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-05-FA",
+      "connects": [
+        "F-05",
+        "FA"
+      ],
+      "center": [
+        44,
+        -6.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-05-CF2",
+      "connects": [
+        "F-05",
+        "CF2"
+      ],
+      "center": [
+        50,
+        -6.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-06-FA",
+      "connects": [
+        "F-06",
+        "FA"
+      ],
+      "center": [
+        44,
+        -10.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-06-CF2",
+      "connects": [
+        "F-06",
+        "CF2"
+      ],
+      "center": [
+        50,
+        -10.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-07-CF2",
+      "connects": [
+        "F-07",
+        "CF2"
+      ],
+      "center": [
+        52,
+        -2.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-08-CF2",
+      "connects": [
+        "F-08",
+        "CF2"
+      ],
+      "center": [
+        52,
+        -6.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    },
+    {
+      "id": "D-F-09-CF2",
+      "connects": [
+        "F-09",
+        "CF2"
+      ],
+      "center": [
+        52,
+        -10.0
+      ],
+      "width": 1.0,
+      "can_close": true
+    }
+  ],
+  "junctions": [
+    {
+      "id": "J-CA2s-CA1",
+      "connects": [
+        "CA2s",
+        "CA1"
+      ],
+      "center": [
+        7.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CA2n-CA1",
+      "connects": [
+        "CA2n",
+        "CA1"
+      ],
+      "center": [
+        7.0,
+        2.5
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CA3s-CA1",
+      "connects": [
+        "CA3s",
+        "CA1"
+      ],
+      "center": [
+        15.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CA3n-CA1",
+      "connects": [
+        "CA3n",
+        "CA1"
+      ],
+      "center": [
+        15.0,
+        2.5
+      ],
+      "width": 1.6,
+      "kind": "blockable",
+      "label": "B4 cleaning cart (may block)",
+      "can_close": true
+    },
+    {
+      "id": "J-CA4s-CA1",
+      "connects": [
+        "CA4s",
+        "CA1"
+      ],
+      "center": [
+        23.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CA4n-CA1",
+      "connects": [
+        "CA4n",
+        "CA1"
+      ],
+      "center": [
+        23.0,
+        2.5
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CB2s-CB1",
+      "connects": [
+        "CB2s",
+        "CB1"
+      ],
+      "center": [
+        63.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CB2n-CB1",
+      "connects": [
+        "CB2n",
+        "CB1"
+      ],
+      "center": [
+        63.0,
+        2.5
+      ],
+      "width": 1.6,
+      "kind": "blockable",
+      "label": "B6 delivery trolley (may block)",
+      "can_close": true
+    },
+    {
+      "id": "J-CB3s-CB1",
+      "connects": [
+        "CB3s",
+        "CB1"
+      ],
+      "center": [
+        71.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "blockable",
+      "label": "B5 ladder (may block)",
+      "can_close": true
+    },
+    {
+      "id": "J-CB3n-CB1",
+      "connects": [
+        "CB3n",
+        "CB1"
+      ],
+      "center": [
+        71.0,
+        2.5
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CB4s-CB1",
+      "connects": [
+        "CB4s",
+        "CB1"
+      ],
+      "center": [
+        79.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CB4n-CB1",
+      "connects": [
+        "CB4n",
+        "CB1"
+      ],
+      "center": [
+        79.0,
+        2.5
+      ],
+      "width": 1.6,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CA1-CH",
+      "connects": [
+        "CA1",
+        "CH"
+      ],
+      "center": [
+        30,
+        1.25
+      ],
+      "width": 2.0,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CH-CB1",
+      "connects": [
+        "CH",
+        "CB1"
+      ],
+      "center": [
+        56,
+        1.25
+      ],
+      "width": 2.0,
+      "kind": "open",
+      "label": null,
+      "can_close": false
+    },
+    {
+      "id": "J-CH-CHN",
+      "connects": [
+        "CH",
+        "CHN"
+      ],
+      "center": [
+        49.0,
+        2.5
+      ],
+      "width": 1.6,
+      "kind": "blockable",
+      "label": "B1 cleaning cart (may block)",
+      "can_close": true
+    },
+    {
+      "id": "J-CH-FA",
+      "connects": [
+        "CH",
+        "FA"
+      ],
+      "center": [
+        43.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "gate",
+      "label": "Factory gate (open)",
+      "can_close": true
+    },
+    {
+      "id": "J-CH-CF2",
+      "connects": [
+        "CH",
+        "CF2"
+      ],
+      "center": [
+        51.0,
+        0
+      ],
+      "width": 1.6,
+      "kind": "gate",
+      "label": "Service gate (open)",
+      "can_close": true
+    },
+    {
+      "id": "J-FA-CFB",
+      "connects": [
+        "FA",
+        "CFB"
+      ],
+      "center": [
+        43.0,
+        -12
+      ],
+      "width": 1.6,
+      "kind": "blockable",
+      "label": "B2 pallet (may block)",
+      "can_close": true
+    },
+    {
+      "id": "J-CF2-CFB",
+      "connects": [
+        "CF2",
+        "CFB"
+      ],
+      "center": [
+        51.0,
+        -12
+      ],
+      "width": 1.6,
+      "kind": "blockable",
+      "label": "B3 AGV pallet (may block)",
+      "can_close": true
+    }
+  ],
+  "obstacles": [
+    {
+      "id": "O1",
+      "label": "Bench",
+      "category": "bench",
+      "corridor": "CA1",
+      "x": 4.8,
+      "y": 0.7,
+      "dims": [
+        1.6,
+        0.5
+      ]
+    },
+    {
+      "id": "O2",
+      "label": "Vending machine",
+      "category": "vending_machine",
+      "corridor": "CA1",
+      "x": 20.55,
+      "y": 1.7,
+      "dims": [
+        0.9,
+        0.7
+      ]
+    },
+    {
+      "id": "O3",
+      "label": "Bench",
+      "category": "bench",
+      "corridor": "CB1",
+      "x": 65.45,
+      "y": 1.8,
+      "dims": [
+        1.6,
+        0.5
+      ]
+    },
+    {
+      "id": "O4",
+      "label": "Plant",
+      "category": "plant",
+      "corridor": "CB1",
+      "x": 81.2,
+      "y": 0.75,
+      "dims": [
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "id": "O5",
+      "label": "Delivery trolley",
+      "category": "trolley",
+      "corridor": "CH",
+      "x": 36.5,
+      "y": 0.75,
+      "dims": [
+        1.0,
+        0.6
+      ]
+    },
+    {
+      "id": "O6",
+      "label": "Vending machine",
+      "category": "vending_machine",
+      "corridor": "CH",
+      "x": 45.6,
+      "y": 1.7,
+      "dims": [
+        0.9,
+        0.7
+      ]
+    },
+    {
+      "id": "O7",
+      "label": "Bin",
+      "category": "bin",
+      "corridor": "CHN",
+      "x": 49.35,
+      "y": 7.7,
+      "dims": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "O8",
+      "label": "Bin",
+      "category": "bin",
+      "corridor": "FA",
+      "x": 42.65,
+      "y": -7.7,
+      "dims": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "O9",
+      "label": "Bin",
+      "category": "bin",
+      "corridor": "CF2",
+      "x": 51.35,
+      "y": -4.3,
+      "dims": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "id": "O10",
+      "label": "Pallet",
+      "category": "pallet",
+      "corridor": "CFB",
+      "x": 39.1,
+      "y": -13.2,
+      "dims": [
+        1.2,
+        0.7
+      ]
+    }
+  ],
+  "entrance": [
+    -0.9,
+    1.25,
+    "W"
+  ],
+  "exit": [
+    86.9,
+    1.25,
+    "E"
+  ],
+  "notes": [
+    "The building is now one rectangle: four rooms complete the wings (A-31, A-32, B-31, B-32) and the hub spans the same height as the wings.",
+    "Food court: the kitchen opens straight onto the cafeteria and is supplied through the food storage from CH; the cafeteria has two public entrances (lounge H-04, corridor CHN).",
+    "Smart factory: two entrances from CH (factory gate into FA, service gate into CF2) joined by the back corridor CFB, so closing one gate at a given time still leaves a way in.",
+    "The hub corridor CH links both wings.",
+    "The factory is reached only through the factory gate and the aisle FA.",
+    "Machine-state rule: F-03 is forbidden while the robot cell is active (state from the factory controller), whatever the role.",
+    "Time window: H-01 is open to visitors 11:30-15:00."
+  ],
+  "objects": []
+}

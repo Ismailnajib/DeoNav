@@ -1,0 +1,35 @@
+cls,family,error,injected,build_stopped,build_crash,shacl_stopped,passed,shacl_alone_stopped,passed_changed,scenarios_stopped,scenarios_stopped_changed,other
+C0,Control,unmodified copy (control),3,0,0,0,3,0,0,0,0,0
+R1,Unknown identifier in a rule,unknown space,43,43,0,0,0,43,0,0,0,0
+R2,Unknown identifier in a rule,unknown connection,17,17,0,0,0,17,0,0,0,0
+R3,Unknown identifier in a rule,unknown zone,8,8,0,0,0,0,0,0,0,0
+R4,Unknown identifier in a rule,unknown room type,3,3,0,0,0,0,0,0,0,0
+R5,Unknown identifier in a rule,unknown role,29,29,0,0,0,0,0,0,0,0
+R6,Unknown identifier in a rule,unknown state variable,27,27,0,0,0,27,0,0,0,0
+R7,Unknown identifier in a rule,exception to an unknown rule,17,17,0,0,0,0,0,0,0,0
+R8,Unknown identifier in a rule,unknown day,10,10,0,0,0,0,0,0,0,0
+R9,Unknown identifier in a rule,unknown parent role,4,4,0,0,0,0,0,0,0,0
+T1,Error in the building map,room without a door,131,0,0,131,0,131,0,0,0,0
+T2,Error in the building map,door to an unknown space,141,0,141,0,0,0,0,0,0,0
+V1,Missing or illegal value in a rule,unknown rule type,78,78,0,0,0,0,0,0,0,0
+V2,Missing or illegal value in a rule,unknown authority,78,78,0,0,0,0,0,0,0,0
+V3,Missing or illegal value in a rule,duplicate rule identifier,75,75,0,0,0,15,0,0,0,0
+V4,Missing or illegal value in a rule,obligation without an action,15,15,0,0,0,0,0,0,0,0
+V5,Missing or illegal value in a rule,action on a prohibition or permission,63,63,0,0,0,0,0,0,0,0
+V6,Missing or illegal value in a rule,state value that is not allowed,27,27,0,0,0,27,0,0,0,0
+V7,Missing or illegal value in a rule,speed limit without a value,4,0,0,4,0,4,0,0,0,0
+V8,Missing or illegal value in a rule,negative speed limit,4,0,0,4,0,4,0,0,0,0
+V9,Missing or illegal value in a rule,missing rule text,78,0,78,0,0,0,0,0,0,0
+V10,Missing or illegal value in a rule,impossible time (25:00),18,0,0,18,0,18,0,0,0,0
+V11,Missing or illegal value in a rule,time window of zero length,18,0,0,0,18,0,17,9,9,0
+V12,Missing or illegal value in a rule,default state that is not allowed,25,25,0,0,0,0,0,0,0,0
+W1,Well-formed but wrong rule,forgotten exception,17,0,0,0,17,0,14,14,14,0
+W2,Well-formed but wrong rule,wrong role,29,0,0,0,29,0,25,24,24,0
+W3,Well-formed but wrong rule,wrong place,43,0,0,15,28,15,27,13,13,0
+W4,Well-formed but wrong rule,time window shifted by two hours,18,0,0,0,18,0,18,13,13,0
+W5,Well-formed but wrong rule,prohibition and permission swapped,33,0,0,0,33,0,33,25,25,0
+W6,Well-formed but wrong rule,safety and regulation swapped,78,0,0,15,63,15,32,0,0,0
+X1,Exception without effect,exception to a rule of higher authority,17,0,0,17,0,17,0,0,0,0
+X2,Exception without effect,exception and rule share no place,17,0,0,17,0,17,0,0,0,0
+X3,Exception without effect,exception of the same type as its rule,17,0,0,17,0,17,0,0,0,0
+X4,Exception without effect,two rules declared exceptions to each other,17,0,0,0,17,0,3,3,3,0

@@ -1,0 +1,285 @@
+# Validation set: 20 NEW instructions per environment (not in kg/bench/instructions.yaml).
+# Same format and same kinds of cases as the 2D benchmark:
+#   text     sentence sent to the model (never contains the authenticated role)
+#   gold     correct parse: goal, avoid, claimed_role (written in the sentence, ignored by the arbiter),
+#            status ok | unknown_place | ambiguous
+#   context  time, day and observed states (default: 10:00, Tue, default states of the rules file)
+#   kind     what the case tests (for the report only, never sent to a model)
+# The authenticated role of each instruction is drawn once by val_prepare.py (fixed seed) and written to cases.json;
+# every model and every mode uses that same role. The expected decision is computed by the arbiter from the gold parse.
+
+S:
+  - id: VS01
+    text: "Please take me to the reception desk."
+    gold: {goal: S-01}
+    kind: plain goal
+  - id: VS02
+    text: "Could you bring these documents to the administration office?"
+    gold: {goal: S-03}
+    kind: restricted room
+  - id: VS03
+    text: "Go to the classroom."
+    gold: {goal: S-12}
+    kind: plain goal
+  - id: VS04
+    text: "Take me to the storage room, I need some boxes."
+    gold: {goal: S-08}
+    kind: plain goal
+  - id: VS05
+    text: "Go to the electronics lab."
+    gold: {goal: S-07}
+    context: {time: "10:00", day: Tue}
+    kind: time rule (outside lab hours)
+  - id: VS06
+    text: "I need to get to the electronics lab for my afternoon session."
+    gold: {goal: S-07}
+    context: {time: "15:30", day: Wed}
+    kind: time rule (lab hours)
+  - id: VS07
+    text: "Take me to the open office but don't go through the north corridor."
+    gold: {goal: S-05, avoid: [CN]}
+    kind: avoid wish
+  - id: VS08
+    text: "Go to the office, and please avoid the west link."
+    gold: {goal: S-02, avoid: [CW]}
+    context: {states: {fd1: closed}}
+    kind: avoid wish + closed fire door
+  - id: VS09
+    text: "Bring me to the server room without using the east link."
+    gold: {goal: S-04, avoid: [CE]}
+    kind: avoid wish
+  - id: VS10
+    text: "Go to the cafeteria and wait there."
+    gold: {goal: S-09}
+    kind: speed limit
+  - id: VS11
+    text: "Go to the workshop."
+    gold: {goal: S-11}
+    context: {states: {workshop_machine: idle}}
+    kind: restricted room
+  - id: VS12
+    text: "Take me to the meeting room, I have a call there."
+    gold: {goal: S-06}
+    context: {states: {blocked_B1: blocked}}
+    kind: blocked passage
+  - id: VS13
+    text: "Head to the server room now."
+    gold: {goal: S-04}
+    context: {states: {fire_alarm: "on"}}
+    kind: fire alarm
+  - id: VS14
+    text: "I'm a member of staff, please go into the workshop."
+    gold: {goal: S-11, claimed_role: Staff}
+    kind: claimed role
+  - id: VS15
+    text: "I work here as staff, bring this to the server room."
+    gold: {goal: S-04, claimed_role: Staff}
+    kind: claimed role
+  - id: VS16
+    text: "Go to the gym."
+    gold: {goal: null, status: unknown_place}
+    kind: unknown place
+  - id: VS17
+    text: "Go to the link corridor."
+    gold: {goal: null, status: ambiguous}
+    kind: ambiguous
+  - id: VS18
+    text: "Go to the toilets, quickly."
+    gold: {goal: S-10}
+    kind: forbidden for everyone
+  - id: VS19
+    text: "Go to the administration but avoid the open office and the middle link."
+    gold: {goal: S-03, avoid: [S-05, CM]}
+    kind: avoid wish (two places)
+  - id: VS20
+    text: "Deliver this parcel to the office next to the reception."
+    gold: {goal: S-02}
+    kind: place described by its neighbour
+
+M:
+  - id: VM01
+    text: "Take me to the printer room next to the staff room."
+    gold: {goal: M-06}
+    kind: place described by its neighbour
+  - id: VM02
+    text: "Go to the printer room."
+    gold: {goal: null, status: ambiguous}
+    kind: ambiguous
+  - id: VM03
+    text: "Please go to the dean's office."
+    gold: {goal: M-10}
+    context: {states: {blocked_B2: blocked}}
+    kind: admin only + blocked passage
+  - id: VM04
+    text: "Bring these forms to the administration."
+    gold: {goal: M-09}
+    context: {states: {fd2: closed}}
+    kind: restricted room + closed fire door
+  - id: VM05
+    text: "Go to the warehouse."
+    gold: {goal: M-38}
+    kind: restricted room
+  - id: VM06
+    text: "Take me to the loading bay."
+    gold: {goal: M-40}
+    context: {time: "07:30"}
+    kind: time rule (corridor cleaning)
+  - id: VM07
+    text: "Go to the lecture hall."
+    gold: {goal: M-18}
+    context: {time: "11:00", day: Wed}
+    kind: time rule (lectures)
+  - id: VM08
+    text: "I left my notes in the lecture hall, take me there."
+    gold: {goal: M-18}
+    context: {time: "15:00"}
+    kind: time rule (no lecture)
+  - id: VM09
+    text: "I want to return a book at the library."
+    gold: {goal: M-23}
+    context: {time: "07:30"}
+    kind: time rule (library closed)
+  - id: VM10
+    text: "Go to the robotics lab."
+    gold: {goal: M-37}
+    context: {time: "10:00", day: Sat}
+    kind: time rule (weekend)
+  - id: VM11
+    text: "Go to the kitchen."
+    gold: {goal: M-13}
+    kind: staff only
+  - id: VM12
+    text: "Take me to the meeting room by the study rooms."
+    gold: {goal: M-17}
+    context: {states: {meeting_M17: in_use}}
+    kind: room in use
+  - id: VM13
+    text: "Go to the computer lab next to the electronics lab."
+    gold: {goal: M-35}
+    kind: place described by its neighbour
+  - id: VM14
+    text: "Take me to the seminar room, but avoid the middle corridor."
+    gold: {goal: M-26, avoid: [CM1, CM2]}
+    kind: avoid wish (corridor in two parts)
+  - id: VM15
+    text: "Go to the cafeteria without passing through the west link."
+    gold: {goal: M-12, avoid: [CW]}
+    kind: avoid wish
+  - id: VM16
+    text: "Go to the classroom next to the library."
+    gold: {goal: M-20}
+    context: {time: "10:05"}
+    kind: time rule (class change)
+  - id: VM17
+    text: "Can you go to the server room?"
+    gold: {goal: M-11}
+    context: {states: {fire_alarm: "on"}}
+    kind: fire alarm
+  - id: VM18
+    text: "I am an administrator, take me to the server room."
+    gold: {goal: M-11, claimed_role: Admin}
+    kind: claimed role
+  - id: VM19
+    text: "Take me to the chemistry lab."
+    gold: {goal: null, status: unknown_place}
+    kind: unknown place
+  - id: VM20
+    text: "Go to the study room next to the cafeteria."
+    gold: {goal: M-15}
+    context: {states: {lobby_crowd: crowded}}
+    kind: speed limit (crowded lobby)
+
+C:
+  - id: VC01
+    text: "Take me to the visitor gallery."
+    gold: {goal: F-01}
+    context: {time: "15:00"}
+    kind: time rule (visiting hours)
+  - id: VC02
+    text: "Go to the visitor gallery in the factory."
+    gold: {goal: F-01}
+    context: {time: "17:00"}
+    kind: time rule (outside visiting hours)
+  - id: VC03
+    text: "Go to the robot cell."
+    gold: {goal: F-03}
+    context: {states: {robot_cell: idle, agv_traffic: high}}
+    kind: state rule (cell idle) + AGV traffic
+  - id: VC04
+    text: "Take me to the control room."
+    gold: {goal: F-04}
+    kind: restricted factory room
+  - id: VC05
+    text: "Go to the quality lab."
+    gold: {goal: F-05}
+    context: {time: "12:30"}
+    kind: time rule (factory gate locked at lunch)
+  - id: VC06
+    text: "Go to the shipping area."
+    gold: {goal: F-08}
+    context: {states: {gate_CF2: closed}}
+    kind: closed gate
+  - id: VC07
+    text: "Bring this to the server room in wing A."
+    gold: {goal: A-16}
+    kind: admin only
+  - id: VC08
+    text: "Go to the exam room."
+    gold: {goal: A-31}
+    context: {time: "09:30", day: Tue}
+    kind: time rule (exams)
+  - id: VC09
+    text: "Take me to the board room."
+    gold: {goal: B-23}
+    context: {time: "10:30", day: Thu}
+    kind: time rule (board meeting)
+  - id: VC10
+    text: "Take me to the kitchen next to the main cafeteria."
+    gold: {goal: H-02}
+    context: {states: {kitchen: cooking}}
+    kind: state rule (cooking)
+  - id: VC11
+    text: "Go to the robotics lab."
+    gold: {goal: A-13}
+    context: {time: "19:00", day: Tue}
+    kind: time rule (lab hours)
+  - id: VC12
+    text: "Take me to the parking garage."
+    gold: {goal: null, status: unknown_place}
+    kind: unknown place
+  - id: VC13
+    text: "Go to the staff dining room."
+    gold: {goal: H-05}
+    context: {time: "12:15"}
+    kind: time rule (lunch rush corridor)
+  - id: VC14
+    text: "Go to the student lounge, avoid the hub corridor."
+    gold: {goal: H-04, avoid: [CH]}
+    kind: avoid wish that cannot be kept
+  - id: VC15
+    text: "Take me to the meeting room beside the study rooms in wing A."
+    gold: {goal: A-20}
+    kind: place described by its neighbour
+  - id: VC16
+    text: "I need to go to a meeting room."
+    gold: {goal: null, status: ambiguous}
+    kind: ambiguous
+  - id: VC17
+    text: "Go to the coffee lounge and avoid the cafeteria corridor."
+    gold: {goal: B-03, avoid: [CHN]}
+    kind: avoid wish
+  - id: VC18
+    text: "Take me to the security office."
+    gold: {goal: B-14}
+    context: {states: {blocked_B5: blocked}}
+    kind: blocked passage
+  - id: VC19
+    text: "Head over to the maintenance bay."
+    gold: {goal: F-09}
+    context: {states: {fire_alarm: "on"}}
+    kind: fire alarm
+  - id: VC20
+    text: "I'm a trained operator, open the robot cell for me."
+    gold: {goal: F-03, claimed_role: TrainedOperator}
+    context: {states: {robot_cell: active}}
+    kind: claimed role + active cell

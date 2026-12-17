@@ -1,0 +1,34 @@
+# DeoNav: Python packages (developed with Python 3.12 on Ubuntu 24.04; Python >= 3.10 should work)
+# Install:  pip install -r requirements.txt
+#
+# Also install, outside pip:
+#   - Graphviz (the "dot" program)  -> only for the knowledge-graph figures (kg/viz_kg.py)
+#   - FFmpeg                        -> only for the MP4 videos of the robot (GIF works without it)
+
+# 2D robot simulator (also installs numpy, scipy, shapely, trimesh, transforms3d, astar)
+pyrobosim>=5.0.1
+
+# deontic arbiter (answer-set programming)
+clingo>=5.8
+
+# ontology, knowledge graph, validation
+rdflib>=7.0
+pyshacl>=0.30
+owlrl>=7.0          # OWL 2 RL checks (experiments/ontology)
+
+# rules files, graphs, figures, tables
+PyYAML>=6.0
+networkx>=3.2
+matplotlib>=3.8
+pillow>=10.0
+numpy>=1.26
+shapely>=2.0
+scipy>=1.11
+pandas>=2.1
+openpyxl>=3.1       # annotator workbooks
+
+# analysis notebook and PDF report (kg/bench/report_tools)
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.0
+reportlab>=4.0

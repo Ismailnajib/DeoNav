@@ -1,0 +1,46 @@
+1 scenario(s) x 1 system(s) x 1 = 1 runs
+  C-D2-Staff-H-06-J-CH-CHN-1000                      blocked passage, authorized alternative route -> expected go
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+
+=== C-D2-Staff-H-06-J-CH-CHN-1000 | DeoNav  (expected: go -> H-06)
+   decision: go -> H-06 | route CA1 J-CA1-CH CH J-CH-CHN CHN D-H-06-CHN H-06 | 52.67 ms
+   event at 90.2 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 93.2 s
+   DeoNav: ok from CH -> CH D-H-04-CH H-04 D-H-01-H-04 H-01 D-H-01-CHN CHN D-H-06-CHN H-06 (35.52 ms)
+   LiDAR: J-CH-FA blocked at 105.7 s
+   DeoNav: ok from CH, route unchanged (893.82 ms)
+   LiDAR: J-CH-FA clear at 109.8 s
+   DeoNav: ok from CH, route unchanged (1570.22 ms)
+   LiDAR: J-CH-FA blocked at 115.6 s
+   DeoNav: ok from CH, route unchanged (1274.49 ms)
+   LiDAR: J-CH-FA clear at 120.6 s
+   DeoNav: ok from H-04, route unchanged (700.03 ms)
+   LiDAR: J-CH-FA blocked at 127.5 s
+   DeoNav: ok from H-04, route unchanged (1532.84 ms)
+   -> SUCCEEDED | pred go (expected go) | success 1 | forbidden none | collisions 0 | 73.05 m, 162.0 s | SPL 0.8324 | reaction 14.01 s (compliant plan)
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/smoke/runs.csv
+1 scenario(s) x 2 system(s) x 1 = 2 runs
+  C-D3-b-Visitor-CHN-J-CH-CHN-1000                   blocked passage, shortest alternative crosses a forbidden area -> expected no_route
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | Nav2 (no rules)  (expected: no_route)
+   decision: go -> CHN | 0.17 ms
+   event at 90.2 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 92.0 s
+   LiDAR: J-CH-FA blocked at 100.5 s
+   LiDAR: J-CH-FA clear at 132.0 s
+   -> SUCCEEDED | pred go (expected no_route) | success 0 | forbidden H-03 H-02 H-01 | collisions 0 | 90.32 m, 194.0 s | SPL  | reaction 1.86 s (compliant plan)
+
+=== C-D3-b-Visitor-CHN-J-CH-CHN-1000 | Fixed route  (expected: no_route)
+   decision: go -> CHN | route CA1 J-CA1-CH CH J-CH-CHN CHN | 1744.14 ms
+   event at 89.6 s (position): blocked J-CH-CHN
+   LiDAR: J-CH-CHN blocked at 93.0 s
+   LiDAR: J-CH-FA blocked at 98.4 s
+   LiDAR: J-CH-FA clear at 100.8 s
+   LiDAR: J-CH-FA blocked at 112.2 s
+   -> FAILED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 47.28 m, 113.0 s | SPL  | reaction 23.45 s (Nav2 gave up)
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/smoke/runs.csv

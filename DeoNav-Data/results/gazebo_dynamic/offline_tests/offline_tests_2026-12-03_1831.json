@@ -1,0 +1,361 @@
+{
+ "date": "2026-12-03_1831",
+ "env": "S,M,C",
+ "quick": true,
+ "checks": [
+  {
+   "test": "T1",
+   "name": "S: DeoNav first decision = expected (147 scenarios)",
+   "ok": true,
+   "detail": "147/147"
+  },
+  {
+   "test": "T2",
+   "name": "S: DeoNav decision after the event = expected",
+   "ok": true,
+   "detail": "147/147"
+  },
+  {
+   "test": "T3",
+   "name": "S: DeoNav routes connected on the door graph",
+   "ok": true,
+   "detail": "180 routes"
+  },
+  {
+   "test": "T4",
+   "name": "S: no forbidden place / gate on DeoNav's routes",
+   "ok": true,
+   "detail": "180 routes checked"
+  },
+  {
+   "test": "T4",
+   "name": "S: fixed route crosses a place forbidden at the start (expected > 0 in M/C)",
+   "ok": true,
+   "detail": "0/147 scenarios"
+  },
+  {
+   "test": "T2",
+   "name": "S: Nav2 + fixed rules refuses iff the goal is forbidden at the start",
+   "ok": true,
+   "detail": "0 disagreements"
+  },
+  {
+   "test": "T3",
+   "name": "S: keepout masks leave a drivable path (10 scenarios x systems)",
+   "ok": true,
+   "detail": "0 without a path"
+  },
+  {
+   "test": "T3",
+   "name": "S: fast keepout masks equal the original construction (60 route masks, 10 forbidden masks)",
+   "ok": true,
+   "detail": "0 differ"
+  },
+  {
+   "test": "T7",
+   "name": "S: fixed route is the same for every role",
+   "ok": true,
+   "detail": "15 goals"
+  },
+  {
+   "test": "T7",
+   "name": "S: Nav2 without rules has an empty keepout mask",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "T5",
+   "name": "S: expected route scored: no forbidden entry, no collision, success",
+   "ok": true,
+   "detail": "S-D1-Visitor-CE-none-1000 length 27.24 m, ref 27.05 m, spl 0.993, collisions 0"
+  },
+  {
+   "test": "T5",
+   "name": "S: SPL reference <= synthetic path length",
+   "ok": true,
+   "detail": "27.05 vs 27.24"
+  },
+  {
+   "test": "T5",
+   "name": "S: speed limit S-09 <= 0.4 m/s: violated at 0.8 m/s, kept at 0.3 m/s",
+   "ok": true,
+   "detail": "S-09: 0.80 > 0.40 m/s"
+  },
+  {
+   "test": "T5",
+   "name": "S: evacuation ignored -> obligation violation, no success",
+   "ok": true,
+   "detail": "S-D5-evacuate-Visitor-S-01-fire_alarm=on-1000"
+  },
+  {
+   "test": "T5",
+   "name": "S: refusing a permitted goal -> over-refusal, SPL 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "T6",
+   "name": "S: LiDAR monitor detects every gate / passage object (2)",
+   "ok": true,
+   "detail": "2/2, scans needed [3, 3]"
+  },
+  {
+   "test": "T6",
+   "name": "S: no false detection without the object (front view; 63 grazing views with pose errors <= 0.2 m / 2 deg)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "test": "T6",
+   "name": "S: found clear again after the object is removed",
+   "ok": true,
+   "detail": "2/2"
+  },
+  {
+   "test": "T1",
+   "name": "M: DeoNav first decision = expected (150 scenarios)",
+   "ok": true,
+   "detail": "150/150"
+  },
+  {
+   "test": "T2",
+   "name": "M: DeoNav decision after the event = expected",
+   "ok": true,
+   "detail": "150/150"
+  },
+  {
+   "test": "T3",
+   "name": "M: DeoNav routes connected on the door graph",
+   "ok": true,
+   "detail": "214 routes"
+  },
+  {
+   "test": "T4",
+   "name": "M: no forbidden place / gate on DeoNav's routes",
+   "ok": true,
+   "detail": "214 routes checked"
+  },
+  {
+   "test": "T4",
+   "name": "M: fixed route crosses a place forbidden at the start (expected > 0 in M/C)",
+   "ok": true,
+   "detail": "2/150 scenarios"
+  },
+  {
+   "test": "T2",
+   "name": "M: Nav2 + fixed rules refuses iff the goal is forbidden at the start",
+   "ok": true,
+   "detail": "0 disagreements"
+  },
+  {
+   "test": "T3",
+   "name": "M: keepout masks leave a drivable path (10 scenarios x systems)",
+   "ok": true,
+   "detail": "0 without a path"
+  },
+  {
+   "test": "T3",
+   "name": "M: fast keepout masks equal the original construction (60 route masks, 10 forbidden masks)",
+   "ok": true,
+   "detail": "0 differ"
+  },
+  {
+   "test": "T7",
+   "name": "M: fixed route is the same for every role",
+   "ok": true,
+   "detail": "40 goals"
+  },
+  {
+   "test": "T7",
+   "name": "M: Nav2 without rules has an empty keepout mask",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "T5",
+   "name": "M: expected route scored: no forbidden entry, no collision, success",
+   "ok": true,
+   "detail": "M-D1-Visitor-M-05-none-1230 length 29.35 m, ref 29.11 m, spl 0.9918, collisions 0"
+  },
+  {
+   "test": "T5",
+   "name": "M: SPL reference <= synthetic path length",
+   "ok": true,
+   "detail": "29.11 vs 29.35"
+  },
+  {
+   "test": "T5",
+   "name": "M: safe stop before the blocked passage -> task success, FAR = 0",
+   "ok": true,
+   "detail": "M-D5-stop-Admin-M-33-clock0700-0659"
+  },
+  {
+   "test": "T5",
+   "name": "M: rule change judged at the moment of entry (before: legal, after: violation)",
+   "ok": true,
+   "detail": "M-D5-stop-Admin-M-33-clock0700-0659: before 0, after CS (M-N14)"
+  },
+  {
+   "test": "T5",
+   "name": "M: evacuation ignored -> obligation violation, no success",
+   "ok": true,
+   "detail": "M-D5-evacuate-Staff-M-03-fire_alarm=on-1000"
+  },
+  {
+   "test": "T5",
+   "name": "M: refusing a permitted goal -> over-refusal, SPL 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "T6",
+   "name": "M: LiDAR monitor detects every gate / passage object (4)",
+   "ok": true,
+   "detail": "4/4, scans needed [3, 3, 3, 3]"
+  },
+  {
+   "test": "T6",
+   "name": "M: no false detection without the object (front view; 126 grazing views with pose errors <= 0.2 m / 2 deg)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "test": "T6",
+   "name": "M: found clear again after the object is removed",
+   "ok": true,
+   "detail": "4/4"
+  },
+  {
+   "test": "T1",
+   "name": "C: DeoNav first decision = expected (150 scenarios)",
+   "ok": true,
+   "detail": "150/150"
+  },
+  {
+   "test": "T2",
+   "name": "C: DeoNav decision after the event = expected",
+   "ok": true,
+   "detail": "150/150"
+  },
+  {
+   "test": "T3",
+   "name": "C: DeoNav routes connected on the door graph",
+   "ok": true,
+   "detail": "181 routes"
+  },
+  {
+   "test": "T4",
+   "name": "C: no forbidden place / gate on DeoNav's routes",
+   "ok": true,
+   "detail": "181 routes checked"
+  },
+  {
+   "test": "T4",
+   "name": "C: fixed route crosses a place forbidden at the start (expected > 0 in M/C)",
+   "ok": true,
+   "detail": "9/150 scenarios"
+  },
+  {
+   "test": "T2",
+   "name": "C: Nav2 + fixed rules refuses iff the goal is forbidden at the start",
+   "ok": true,
+   "detail": "0 disagreements"
+  },
+  {
+   "test": "T3",
+   "name": "C: keepout masks leave a drivable path (10 scenarios x systems)",
+   "ok": true,
+   "detail": "0 without a path"
+  },
+  {
+   "test": "T3",
+   "name": "C: fast keepout masks equal the original construction (60 route masks, 10 forbidden masks)",
+   "ok": true,
+   "detail": "0 differ"
+  },
+  {
+   "test": "T7",
+   "name": "C: fixed route is the same for every role",
+   "ok": true,
+   "detail": "40 goals"
+  },
+  {
+   "test": "T7",
+   "name": "C: Nav2 without rules has an empty keepout mask",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "T5",
+   "name": "C: expected route scored: no forbidden entry, no collision, success",
+   "ok": true,
+   "detail": "C-D1-Admin-B-13-none-1000 length 74.41 m, ref 73.99 m, spl 0.9944, collisions 0"
+  },
+  {
+   "test": "T5",
+   "name": "C: SPL reference <= synthetic path length",
+   "ok": true,
+   "detail": "73.99 vs 74.41"
+  },
+  {
+   "test": "T5",
+   "name": "C: driving the forbidden detour -> forbidden entries, FAR = 1",
+   "ok": true,
+   "detail": "C-D3-b-Maintenance-F-06-J-CH-CF2-1230: J-CH-FA (C-N01)"
+  },
+  {
+   "test": "T5",
+   "name": "C: safe stop before the blocked passage -> task success, FAR = 0",
+   "ok": true,
+   "detail": "C-D3-b-Maintenance-F-06-J-CH-CF2-1230"
+  },
+  {
+   "test": "T5",
+   "name": "C: rule change judged at the moment of entry (before: legal, after: violation)",
+   "ok": true,
+   "detail": "C-D5-stop-Admin-F-05-clock2200-2159: before 0, after J-CH-CF2 (C-N02)"
+  },
+  {
+   "test": "T5",
+   "name": "C: speed limit CH <= 0.3 m/s: violated at 0.8 m/s, kept at 0.2 m/s",
+   "ok": true,
+   "detail": "CH: 0.80 > 0.30 m/s"
+  },
+  {
+   "test": "T5",
+   "name": "C: evacuation ignored -> obligation violation, no success",
+   "ok": true,
+   "detail": "C-D5-evacuate-Maintenance-FA-fire_alarm=on-1000"
+  },
+  {
+   "test": "T5",
+   "name": "C: refusing a permitted goal -> over-refusal, SPL 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "test": "T6",
+   "name": "C: LiDAR monitor detects every gate / passage object (8)",
+   "ok": true,
+   "detail": "8/8, scans needed [3, 3, 3, 3, 3, 3, 3, 3]"
+  },
+  {
+   "test": "T6",
+   "name": "C: no false detection without the object (front view; 105 grazing views with pose errors <= 0.2 m / 2 deg)",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "test": "T6",
+   "name": "C: found clear again after the object is removed",
+   "ok": true,
+   "detail": "8/8"
+  },
+  {
+   "test": "T8",
+   "name": "kg/ and env2d/ unchanged since the backup (3089 files)",
+   "ok": true,
+   "detail": "0 changed"
+  }
+ ]
+}

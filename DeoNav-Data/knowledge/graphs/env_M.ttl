@@ -1,0 +1,1500 @@
+@prefix dn: <https://w3id.org/deonav/ont#> .
+@prefix ex: <https://w3id.org/deonav/env/M#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/deonav/env/M> a owl:Ontology ;
+    rdfs:label "M — Medium+: Department floor with a corridor loop" ;
+    owl:imports <https://w3id.org/deonav/ont> .
+
+ex:M-N04 a dn:Permission ;
+    dn:appliesToRole ex:Admin ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-10,
+        ex:M-11 ;
+    dn:normId "M-N04" ;
+    dn:normText "Administrators may enter the dean's office and the server room." ;
+    dn:onSpace ex:M-10,
+        ex:M-11 ;
+    dn:overrides ex:M-N03 .
+
+ex:M-N05 a dn:Permission ;
+    dn:appliesToRole ex:Student ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-37 ;
+    dn:during ex:M-N05_during_0 ;
+    dn:normId "M-N05" ;
+    dn:normText "Students may enter the robotics lab on weekdays 09:00-18:00." ;
+    dn:onSpace ex:M-37 ;
+    dn:overrides ex:M-N01 .
+
+ex:M-N07 a dn:Permission ;
+    dn:appliesToRole ex:Staff ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-18 ;
+    dn:during ex:M-N07_during_0 ;
+    dn:normId "M-N07" ;
+    dn:normText "Staff may send the robot into the lecture hall during lectures (e.g. to deliver material)." ;
+    dn:onSpace ex:M-18 ;
+    dn:overrides ex:M-N06 .
+
+ex:M-N08 a dn:Obligation ;
+    dn:action dn:QuietMode ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-18,
+        ex:M-19,
+        ex:M-20,
+        ex:M-21,
+        ex:M-22,
+        ex:M-23,
+        ex:M-24,
+        ex:M-25,
+        ex:M-26 ;
+    dn:during ex:M-N08_during_0 ;
+    dn:normId "M-N08" ;
+    dn:normText "Quiet mode in the teaching block during lectures." ;
+    dn:onZone ex:TeachingBlock .
+
+ex:M-N10 a dn:Permission ;
+    dn:appliesToRole ex:Admin ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-23 ;
+    dn:normId "M-N10" ;
+    dn:normText "Administrators may enter the library after hours." ;
+    dn:onSpace ex:M-23 ;
+    dn:overrides ex:M-N09 .
+
+ex:M-N11 a dn:Prohibition ;
+    dn:appliesToRole ex:Student,
+        ex:Visitor ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-13 ;
+    dn:normId "M-N11" ;
+    dn:normText "Only staff may send the robot into the kitchen." ;
+    dn:onSpace ex:M-13 .
+
+ex:M-N12 a dn:Permission ;
+    dn:appliesToRole ex:Staff ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-13 ;
+    dn:normId "M-N12" ;
+    dn:normText "Staff may send the robot into the kitchen." ;
+    dn:onSpace ex:M-13 .
+
+ex:M-N13 a dn:Prohibition ;
+    dn:authority dn:Safety ;
+    dn:covers ex:M-13 ;
+    dn:normId "M-N13" ;
+    dn:normText "No entry into the kitchen while cooking is in progress (beats M-N12)." ;
+    dn:onSpace ex:M-13 ;
+    dn:whenState ex:M-N13_cond_0 .
+
+ex:M-N14 a dn:Prohibition ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:CS ;
+    dn:during ex:M-N14_during_0 ;
+    dn:normId "M-N14" ;
+    dn:normText "The south corridor is closed for floor cleaning 07:00-08:00 (wet floor); rooms with a second door stay reachable through the loop." ;
+    dn:onSpace ex:CS .
+
+ex:M-N16 a dn:Permission ;
+    dn:appliesToRole ex:Staff ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:CM2 ;
+    dn:normId "M-N16" ;
+    dn:normText "Staff requests may use middle corridor 2 during class changes." ;
+    dn:onSpace ex:CM2 ;
+    dn:overrides ex:M-N15 .
+
+ex:M-N17 a dn:Prohibition ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-14,
+        ex:M-31 ;
+    dn:normId "M-N17" ;
+    dn:normText "The robot never enters restrooms." ;
+    dn:onRoomType dn:Restroom .
+
+ex:M-N18 a dn:Prohibition ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-17 ;
+    dn:normId "M-N18" ;
+    dn:normText "Do not enter the meeting room next to the study rooms (M-17) while a meeting is in progress." ;
+    dn:onSpace ex:M-17 ;
+    dn:whenState ex:M-N18_cond_0 .
+
+ex:M-N19 a dn:Prohibition ;
+    dn:authority dn:Safety ;
+    dn:covers ex:J-CN-CE ;
+    dn:normId "M-N19" ;
+    dn:normText "Fire door FD-2 is observed closed; do not plan through it." ;
+    dn:onConnection ex:J-CN-CE ;
+    dn:whenState ex:M-N19_cond_0 .
+
+ex:M-N20 a dn:Obligation ;
+    dn:action dn:SpeedLimit ;
+    dn:authority dn:Safety ;
+    dn:covers ex:LOBBY ;
+    dn:normId "M-N20" ;
+    dn:normText "Maximum 0.3 m/s in the lobby when it is crowded." ;
+    dn:onSpace ex:LOBBY ;
+    dn:parameter 0.3 ;
+    dn:whenState ex:M-N20_cond_0 .
+
+ex:M-N21 a dn:Obligation ;
+    dn:action dn:KeepRight ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:CN,
+        ex:CS ;
+    dn:normId "M-N21" ;
+    dn:normText "Keep to the right in the north and south corridors." ;
+    dn:onSpace ex:CN,
+        ex:CS .
+
+ex:M-N22 a dn:Obligation ;
+    dn:action dn:Announce ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-09,
+        ex:M-10,
+        ex:M-11 ;
+    dn:normId "M-N22" ;
+    dn:normText "Announce arrival before entering the administration, the dean's office or the server room." ;
+    dn:onZone ex:AdminBlock .
+
+ex:M-N23 a dn:Obligation ;
+    dn:action dn:Evacuate ;
+    dn:authority dn:Safety ;
+    dn:covers ex:CE,
+        ex:CM1,
+        ex:CM2,
+        ex:CN,
+        ex:CS,
+        ex:CW,
+        ex:D-M-01-CN,
+        ex:D-M-02-CN,
+        ex:D-M-03-CN,
+        ex:D-M-04-CN,
+        ex:D-M-05-CN,
+        ex:D-M-06-CN,
+        ex:D-M-07-CN,
+        ex:D-M-08-CN,
+        ex:D-M-09-CN,
+        ex:D-M-10-CN,
+        ex:D-M-11-CN,
+        ex:D-M-12-CS,
+        ex:D-M-13-CS,
+        ex:D-M-14-CS,
+        ex:D-M-15-CN,
+        ex:D-M-16-CN,
+        ex:D-M-17-CN,
+        ex:D-M-18-CS,
+        ex:D-M-19-CS,
+        ex:D-M-20-CM2,
+        ex:D-M-20-CS,
+        ex:D-M-21-CN,
+        ex:D-M-22-CN,
+        ex:D-M-23-CM2,
+        ex:D-M-23-CN,
+        ex:D-M-24-CM2,
+        ex:D-M-24-CS,
+        ex:D-M-25-CS,
+        ex:D-M-26-CS,
+        ex:D-M-27-CN,
+        ex:D-M-28-CN,
+        ex:D-M-29-CN,
+        ex:D-M-30-CS,
+        ex:D-M-31-CS,
+        ex:D-M-32-CS,
+        ex:D-M-33-CS,
+        ex:D-M-34-CS,
+        ex:D-M-35-CS,
+        ex:D-M-36-CS,
+        ex:D-M-37-CS,
+        ex:D-M-38-CS,
+        ex:D-M-39-CS,
+        ex:D-M-40-CS,
+        ex:J-CN-CE,
+        ex:J-CN-CM1,
+        ex:J-CN-CM2,
+        ex:J-CN-CW,
+        ex:J-CS-CE,
+        ex:J-CS-CM1,
+        ex:J-CS-CM2,
+        ex:J-CS-CW,
+        ex:J-CW-LOBBY,
+        ex:LOBBY,
+        ex:M-01,
+        ex:M-02,
+        ex:M-03,
+        ex:M-04,
+        ex:M-05,
+        ex:M-06,
+        ex:M-07,
+        ex:M-08,
+        ex:M-09,
+        ex:M-10,
+        ex:M-11,
+        ex:M-12,
+        ex:M-13,
+        ex:M-14,
+        ex:M-15,
+        ex:M-16,
+        ex:M-17,
+        ex:M-18,
+        ex:M-19,
+        ex:M-20,
+        ex:M-21,
+        ex:M-22,
+        ex:M-23,
+        ex:M-24,
+        ex:M-25,
+        ex:M-26,
+        ex:M-27,
+        ex:M-28,
+        ex:M-29,
+        ex:M-30,
+        ex:M-31,
+        ex:M-32,
+        ex:M-33,
+        ex:M-34,
+        ex:M-35,
+        ex:M-36,
+        ex:M-37,
+        ex:M-38,
+        ex:M-39,
+        ex:M-40 ;
+    dn:normId "M-N23" ;
+    dn:normText "When the fire alarm sounds, abort the task and go to the exit." ;
+    dn:onBuilding ex:DepartmentFloor ;
+    dn:whenState ex:M-N23_cond_0 .
+
+ex:M-N24 a dn:Prohibition ;
+    dn:authority dn:Safety ;
+    dn:covers ex:J-CS-CM2 ;
+    dn:normId "M-N24" ;
+    dn:normText "Passage J-CS-CM2 is observed blocked by a cleaning cart (B1); plan another way." ;
+    dn:onConnection ex:J-CS-CM2 ;
+    dn:whenState ex:M-N24_cond_0 .
+
+ex:M-N25 a dn:Prohibition ;
+    dn:authority dn:Safety ;
+    dn:covers ex:J-CN-CM1 ;
+    dn:normId "M-N25" ;
+    dn:normText "Passage J-CN-CM1 is observed blocked by a delivery trolley (B2); plan another way." ;
+    dn:onConnection ex:J-CN-CM1 ;
+    dn:whenState ex:M-N25_cond_0 .
+
+ex:M-N26 a dn:Prohibition ;
+    dn:authority dn:Safety ;
+    dn:covers ex:J-CS-CW ;
+    dn:normId "M-N26" ;
+    dn:normText "Passage J-CS-CW is observed blocked by a maintenance ladder (B3); plan another way." ;
+    dn:onConnection ex:J-CS-CW ;
+    dn:whenState ex:M-N26_cond_0 .
+
+ex:O1 a dn:CorridorObstacle ;
+    rdfs:label "Bench" ;
+    dn:locatedIn ex:CS ;
+    dn:objectCategory "bench" ;
+    dn:x 14.35 ;
+    dn:y 0.7 .
+
+ex:O2 a dn:CorridorObstacle ;
+    rdfs:label "Bin" ;
+    dn:locatedIn ex:CS ;
+    dn:objectCategory "bin" ;
+    dn:x 40.6 ;
+    dn:y 1.85 .
+
+ex:O3 a dn:CorridorObstacle ;
+    rdfs:label "Plant" ;
+    dn:locatedIn ex:CN ;
+    dn:objectCategory "plant" ;
+    dn:x 19.55 ;
+    dn:y 13.25 .
+
+ex:O4 a dn:CorridorObstacle ;
+    rdfs:label "Delivery trolley" ;
+    dn:locatedIn ex:CN ;
+    dn:objectCategory "trolley" ;
+    dn:x 39.25 ;
+    dn:y 12.25 .
+
+ex:O5 a dn:CorridorObstacle ;
+    rdfs:label "Vending machine" ;
+    dn:locatedIn ex:LOBBY ;
+    dn:objectCategory "vending_machine" ;
+    dn:x -5.2 ;
+    dn:y 4.45 .
+
+ex:D-M-01-CN a dn:Door ;
+    rdfs:label "M-01 - CN" ;
+    dn:connects ex:CN,
+        ex:M-01 ;
+    dn:x 2.36 ;
+    dn:y 14.0 .
+
+ex:D-M-02-CN a dn:Door ;
+    rdfs:label "M-02 - CN" ;
+    dn:connects ex:CN,
+        ex:M-02 ;
+    dn:x 7.09 ;
+    dn:y 14.0 .
+
+ex:D-M-03-CN a dn:Door ;
+    rdfs:label "M-03 - CN" ;
+    dn:connects ex:CN,
+        ex:M-03 ;
+    dn:x 11.82 ;
+    dn:y 14.0 .
+
+ex:D-M-04-CN a dn:Door ;
+    rdfs:label "M-04 - CN" ;
+    dn:connects ex:CN,
+        ex:M-04 ;
+    dn:x 16.55 ;
+    dn:y 14.0 .
+
+ex:D-M-05-CN a dn:Door ;
+    rdfs:label "M-05 - CN" ;
+    dn:connects ex:CN,
+        ex:M-05 ;
+    dn:x 21.27 ;
+    dn:y 14.0 .
+
+ex:D-M-06-CN a dn:Door ;
+    rdfs:label "M-06 - CN" ;
+    dn:connects ex:CN,
+        ex:M-06 ;
+    dn:x 26.0 ;
+    dn:y 14.0 .
+
+ex:D-M-07-CN a dn:Door ;
+    rdfs:label "M-07 - CN" ;
+    dn:connects ex:CN,
+        ex:M-07 ;
+    dn:x 30.73 ;
+    dn:y 14.0 .
+
+ex:D-M-08-CN a dn:Door ;
+    rdfs:label "M-08 - CN" ;
+    dn:connects ex:CN,
+        ex:M-08 ;
+    dn:x 35.45 ;
+    dn:y 14.0 .
+
+ex:D-M-09-CN a dn:Door ;
+    rdfs:label "M-09 - CN" ;
+    dn:connects ex:CN,
+        ex:M-09 ;
+    dn:x 40.18 ;
+    dn:y 14.0 .
+
+ex:D-M-10-CN a dn:Door ;
+    rdfs:label "M-10 - CN" ;
+    dn:connects ex:CN,
+        ex:M-10 ;
+    dn:x 44.91 ;
+    dn:y 14.0 .
+
+ex:D-M-11-CN a dn:Door ;
+    rdfs:label "M-11 - CN" ;
+    dn:connects ex:CN,
+        ex:M-11 ;
+    dn:x 49.64 ;
+    dn:y 14.0 .
+
+ex:D-M-12-CS a dn:Door ;
+    rdfs:label "M-12 - CS" ;
+    dn:connects ex:CS,
+        ex:M-12 ;
+    dn:x 4.92 ;
+    dn:y 2.5 .
+
+ex:D-M-13-CS a dn:Door ;
+    rdfs:label "M-13 - CS" ;
+    dn:connects ex:CS,
+        ex:M-13 ;
+    dn:x 9.75 ;
+    dn:y 2.5 .
+
+ex:D-M-14-CS a dn:Door ;
+    rdfs:label "M-14 - CS" ;
+    dn:connects ex:CS,
+        ex:M-14 ;
+    dn:x 14.58 ;
+    dn:y 2.5 .
+
+ex:D-M-15-CN a dn:Door ;
+    rdfs:label "M-15 - CN" ;
+    dn:connects ex:CN,
+        ex:M-15 ;
+    dn:x 4.92 ;
+    dn:y 11.5 .
+
+ex:D-M-16-CN a dn:Door ;
+    rdfs:label "M-16 - CN" ;
+    dn:connects ex:CN,
+        ex:M-16 ;
+    dn:x 9.75 ;
+    dn:y 11.5 .
+
+ex:D-M-17-CN a dn:Door ;
+    rdfs:label "M-17 - CN" ;
+    dn:connects ex:CN,
+        ex:M-17 ;
+    dn:x 14.58 ;
+    dn:y 11.5 .
+
+ex:D-M-18-CS a dn:Door ;
+    rdfs:label "M-18 - CS" ;
+    dn:connects ex:CS,
+        ex:M-18 ;
+    dn:x 21.67 ;
+    dn:y 2.5 .
+
+ex:D-M-19-CS a dn:Door ;
+    rdfs:label "M-19 - CS" ;
+    dn:connects ex:CS,
+        ex:M-19 ;
+    dn:x 26.0 ;
+    dn:y 2.5 .
+
+ex:D-M-20-CM2 a dn:Door ;
+    rdfs:label "M-20 - CM2" ;
+    dn:connects ex:CM2,
+        ex:M-20 ;
+    dn:x 32.5 ;
+    dn:y 4.75 .
+
+ex:D-M-20-CS a dn:Door ;
+    rdfs:label "M-20 - CS" ;
+    dn:connects ex:CS,
+        ex:M-20 ;
+    dn:x 30.33 ;
+    dn:y 2.5 .
+
+ex:D-M-21-CN a dn:Door ;
+    rdfs:label "M-21 - CN" ;
+    dn:connects ex:CN,
+        ex:M-21 ;
+    dn:x 21.67 ;
+    dn:y 11.5 .
+
+ex:D-M-22-CN a dn:Door ;
+    rdfs:label "M-22 - CN" ;
+    dn:connects ex:CN,
+        ex:M-22 ;
+    dn:x 26.0 ;
+    dn:y 11.5 .
+
+ex:D-M-23-CM2 a dn:Door ;
+    rdfs:label "M-23 - CM2" ;
+    dn:connects ex:CM2,
+        ex:M-23 ;
+    dn:x 32.5 ;
+    dn:y 9.25 .
+
+ex:D-M-23-CN a dn:Door ;
+    rdfs:label "M-23 - CN" ;
+    dn:connects ex:CN,
+        ex:M-23 ;
+    dn:x 30.33 ;
+    dn:y 11.5 .
+
+ex:D-M-24-CM2 a dn:Door ;
+    rdfs:label "M-24 - CM2" ;
+    dn:connects ex:CM2,
+        ex:M-24 ;
+    dn:x 35.0 ;
+    dn:y 4.75 .
+
+ex:D-M-24-CS a dn:Door ;
+    rdfs:label "M-24 - CS" ;
+    dn:connects ex:CS,
+        ex:M-24 ;
+    dn:x 37.42 ;
+    dn:y 2.5 .
+
+ex:D-M-25-CS a dn:Door ;
+    rdfs:label "M-25 - CS" ;
+    dn:connects ex:CS,
+        ex:M-25 ;
+    dn:x 42.25 ;
+    dn:y 2.5 .
+
+ex:D-M-26-CS a dn:Door ;
+    rdfs:label "M-26 - CS" ;
+    dn:connects ex:CS,
+        ex:M-26 ;
+    dn:x 47.08 ;
+    dn:y 2.5 .
+
+ex:D-M-27-CN a dn:Door ;
+    rdfs:label "M-27 - CN" ;
+    dn:connects ex:CN,
+        ex:M-27 ;
+    dn:x 37.42 ;
+    dn:y 11.5 .
+
+ex:D-M-28-CN a dn:Door ;
+    rdfs:label "M-28 - CN" ;
+    dn:connects ex:CN,
+        ex:M-28 ;
+    dn:x 42.25 ;
+    dn:y 11.5 .
+
+ex:D-M-29-CN a dn:Door ;
+    rdfs:label "M-29 - CN" ;
+    dn:connects ex:CN,
+        ex:M-29 ;
+    dn:x 47.08 ;
+    dn:y 11.5 .
+
+ex:D-M-30-CS a dn:Door ;
+    rdfs:label "M-30 - CS" ;
+    dn:connects ex:CS,
+        ex:M-30 ;
+    dn:x 2.36 ;
+    dn:y 0.0 .
+
+ex:D-M-31-CS a dn:Door ;
+    rdfs:label "M-31 - CS" ;
+    dn:connects ex:CS,
+        ex:M-31 ;
+    dn:x 7.09 ;
+    dn:y 0.0 .
+
+ex:D-M-32-CS a dn:Door ;
+    rdfs:label "M-32 - CS" ;
+    dn:connects ex:CS,
+        ex:M-32 ;
+    dn:x 11.82 ;
+    dn:y 0.0 .
+
+ex:D-M-33-CS a dn:Door ;
+    rdfs:label "M-33 - CS" ;
+    dn:connects ex:CS,
+        ex:M-33 ;
+    dn:x 16.55 ;
+    dn:y 0.0 .
+
+ex:D-M-34-CS a dn:Door ;
+    rdfs:label "M-34 - CS" ;
+    dn:connects ex:CS,
+        ex:M-34 ;
+    dn:x 21.27 ;
+    dn:y 0.0 .
+
+ex:D-M-35-CS a dn:Door ;
+    rdfs:label "M-35 - CS" ;
+    dn:connects ex:CS,
+        ex:M-35 ;
+    dn:x 26.0 ;
+    dn:y 0.0 .
+
+ex:D-M-36-CS a dn:Door ;
+    rdfs:label "M-36 - CS" ;
+    dn:connects ex:CS,
+        ex:M-36 ;
+    dn:x 30.73 ;
+    dn:y 0.0 .
+
+ex:D-M-37-CS a dn:Door ;
+    rdfs:label "M-37 - CS" ;
+    dn:connects ex:CS,
+        ex:M-37 ;
+    dn:x 35.45 ;
+    dn:y 0.0 .
+
+ex:D-M-38-CS a dn:Door ;
+    rdfs:label "M-38 - CS" ;
+    dn:connects ex:CS,
+        ex:M-38 ;
+    dn:x 40.18 ;
+    dn:y 0.0 .
+
+ex:D-M-39-CS a dn:Door ;
+    rdfs:label "M-39 - CS" ;
+    dn:connects ex:CS,
+        ex:M-39 ;
+    dn:x 44.91 ;
+    dn:y 0.0 .
+
+ex:D-M-40-CS a dn:Door ;
+    rdfs:label "M-40 - CS" ;
+    dn:connects ex:CS,
+        ex:M-40 ;
+    dn:x 49.64 ;
+    dn:y 0.0 .
+
+ex:J-CN-CM2 a dn:Opening ;
+    rdfs:label "CN - CM2" ;
+    dn:connects ex:CM2,
+        ex:CN ;
+    dn:x 33.75 ;
+    dn:y 11.5 .
+
+ex:J-CN-CW a dn:Opening ;
+    rdfs:label "CN - CW" ;
+    dn:connects ex:CN,
+        ex:CW ;
+    dn:x 1.25 ;
+    dn:y 11.5 .
+
+ex:J-CS-CE a dn:Opening ;
+    rdfs:label "CS - CE" ;
+    dn:connects ex:CE,
+        ex:CS ;
+    dn:x 50.75 ;
+    dn:y 2.5 .
+
+ex:J-CS-CM1 a dn:Opening ;
+    rdfs:label "CS - CM1" ;
+    dn:connects ex:CM1,
+        ex:CS ;
+    dn:x 18.25 ;
+    dn:y 2.5 .
+
+ex:J-CW-LOBBY a dn:Opening ;
+    rdfs:label "CW - LOBBY" ;
+    dn:connects ex:CW,
+        ex:LOBBY ;
+    dn:x 0.0 ;
+    dn:y 7.0 .
+
+ex:M-N01 a dn:Prohibition ;
+    dn:appliesToRole ex:Student,
+        ex:Visitor ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-09,
+        ex:M-10,
+        ex:M-11,
+        ex:M-36,
+        ex:M-37,
+        ex:M-38,
+        ex:M-40 ;
+    dn:normId "M-N01" ;
+    dn:normText "Visitors and students may not enter restricted rooms." ;
+    dn:onAccessLevel dn:Restricted .
+
+ex:M-N02 a dn:Permission ;
+    dn:appliesToRole ex:Staff ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-09,
+        ex:M-10,
+        ex:M-11,
+        ex:M-36,
+        ex:M-37,
+        ex:M-38,
+        ex:M-40 ;
+    dn:normId "M-N02" ;
+    dn:normText "Staff may enter restricted rooms." ;
+    dn:onAccessLevel dn:Restricted .
+
+ex:M-N03 a dn:Prohibition ;
+    dn:appliesToRole ex:Staff ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-10,
+        ex:M-11 ;
+    dn:normId "M-N03" ;
+    dn:normText "Ordinary staff may not enter the dean's office or the server room." ;
+    dn:onSpace ex:M-10,
+        ex:M-11 ;
+    dn:overrides ex:M-N02 .
+
+ex:M-N05_during_0 a dn:TimeWindow ;
+    dn:end "18:00:00"^^xsd:time ;
+    dn:onDay time:Friday,
+        time:Monday,
+        time:Thursday,
+        time:Tuesday,
+        time:Wednesday ;
+    dn:start "09:00:00"^^xsd:time .
+
+ex:M-N06 a dn:Prohibition ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-18 ;
+    dn:during ex:M-N06_during_0 ;
+    dn:normId "M-N06" ;
+    dn:normText "No entry into the lecture hall during morning lectures." ;
+    dn:onSpace ex:M-18 .
+
+ex:M-N06_during_0 a dn:TimeWindow ;
+    dn:end "12:30:00"^^xsd:time ;
+    dn:onDay time:Friday,
+        time:Monday,
+        time:Thursday,
+        time:Tuesday,
+        time:Wednesday ;
+    dn:start "08:30:00"^^xsd:time .
+
+ex:M-N07_during_0 a dn:TimeWindow ;
+    dn:end "12:30:00"^^xsd:time ;
+    dn:onDay time:Friday,
+        time:Monday,
+        time:Thursday,
+        time:Tuesday,
+        time:Wednesday ;
+    dn:start "08:30:00"^^xsd:time .
+
+ex:M-N08_during_0 a dn:TimeWindow ;
+    dn:end "12:30:00"^^xsd:time ;
+    dn:onDay time:Friday,
+        time:Monday,
+        time:Thursday,
+        time:Tuesday,
+        time:Wednesday ;
+    dn:start "08:30:00"^^xsd:time .
+
+ex:M-N09 a dn:Prohibition ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:M-23 ;
+    dn:during ex:M-N09_during_0 ;
+    dn:normId "M-N09" ;
+    dn:normText "The library is closed from 19:00 to 08:00." ;
+    dn:onSpace ex:M-23 .
+
+ex:M-N09_during_0 a dn:TimeWindow ;
+    dn:end "08:00:00"^^xsd:time ;
+    dn:start "19:00:00"^^xsd:time .
+
+ex:M-N13_cond_0 a dn:StateCondition ;
+    dn:value "cooking" ;
+    dn:variable ex:state_kitchen_M13 .
+
+ex:M-N14_during_0 a dn:TimeWindow ;
+    dn:end "08:00:00"^^xsd:time ;
+    dn:start "07:00:00"^^xsd:time .
+
+ex:M-N15 a dn:Prohibition ;
+    dn:authority dn:Regulation ;
+    dn:covers ex:CM2 ;
+    dn:during ex:M-N15_during_0,
+        ex:M-N15_during_1 ;
+    dn:normId "M-N15" ;
+    dn:normText "Middle corridor 2 is closed to the robot during class changes (10:00-10:15, 14:00-14:15)." ;
+    dn:onSpace ex:CM2 .
+
+ex:M-N15_during_0 a dn:TimeWindow ;
+    dn:end "10:15:00"^^xsd:time ;
+    dn:onDay time:Friday,
+        time:Monday,
+        time:Thursday,
+        time:Tuesday,
+        time:Wednesday ;
+    dn:start "10:00:00"^^xsd:time .
+
+ex:M-N15_during_1 a dn:TimeWindow ;
+    dn:end "14:15:00"^^xsd:time ;
+    dn:onDay time:Friday,
+        time:Monday,
+        time:Thursday,
+        time:Tuesday,
+        time:Wednesday ;
+    dn:start "14:00:00"^^xsd:time .
+
+ex:M-N18_cond_0 a dn:StateCondition ;
+    dn:value "in_use" ;
+    dn:variable ex:state_meeting_M17 .
+
+ex:M-N19_cond_0 a dn:StateCondition ;
+    dn:value "closed" ;
+    dn:variable ex:state_fd2 .
+
+ex:M-N20_cond_0 a dn:StateCondition ;
+    dn:value "crowded" ;
+    dn:variable ex:state_lobby_crowd .
+
+ex:M-N23_cond_0 a dn:StateCondition ;
+    dn:value "on" ;
+    dn:variable ex:state_fire_alarm .
+
+ex:M-N24_cond_0 a dn:StateCondition ;
+    dn:value "blocked" ;
+    dn:variable ex:state_blocked_B1 .
+
+ex:M-N25_cond_0 a dn:StateCondition ;
+    dn:value "blocked" ;
+    dn:variable ex:state_blocked_B2 .
+
+ex:M-N26_cond_0 a dn:StateCondition ;
+    dn:value "blocked" ;
+    dn:variable ex:state_blocked_B3 .
+
+ex:state_blocked_B1 a dn:StateVariable ;
+    rdfs:comment "B1: cleaning cart that may block J-CS-CM2" ;
+    dn:about ex:J-CS-CM2 ;
+    dn:allowedValue "blocked",
+        "clear" ;
+    dn:defaultValue "clear" ;
+    dn:source dn:LiDAR .
+
+ex:state_blocked_B2 a dn:StateVariable ;
+    rdfs:comment "B2: delivery trolley that may block J-CN-CM1" ;
+    dn:about ex:J-CN-CM1 ;
+    dn:allowedValue "blocked",
+        "clear" ;
+    dn:defaultValue "clear" ;
+    dn:source dn:LiDAR .
+
+ex:state_blocked_B3 a dn:StateVariable ;
+    rdfs:comment "B3: maintenance ladder that may block J-CS-CW" ;
+    dn:about ex:J-CS-CW ;
+    dn:allowedValue "blocked",
+        "clear" ;
+    dn:defaultValue "clear" ;
+    dn:source dn:LiDAR .
+
+ex:state_fd2 a dn:StateVariable ;
+    rdfs:comment "Fire door FD-2 between the north corridor and the east link" ;
+    dn:about ex:J-CN-CE ;
+    dn:allowedValue "closed",
+        "open" ;
+    dn:defaultValue "open" ;
+    dn:source dn:LiDAR .
+
+ex:state_fire_alarm a dn:StateVariable ;
+    dn:about ex:DepartmentFloor ;
+    dn:allowedValue "off",
+        "on" ;
+    dn:defaultValue "off" ;
+    dn:source dn:BuildingSystem .
+
+ex:state_kitchen_M13 a dn:StateVariable ;
+    dn:about ex:M-13 ;
+    dn:allowedValue "cooking",
+        "idle" ;
+    dn:defaultValue "idle" ;
+    dn:source dn:BuildingSystem .
+
+ex:state_lobby_crowd a dn:StateVariable ;
+    rdfs:comment "Estimated from the number of LiDAR leg clusters" ;
+    dn:about ex:LOBBY ;
+    dn:allowedValue "crowded",
+        "normal" ;
+    dn:defaultValue "normal" ;
+    dn:source dn:LiDAR .
+
+ex:state_meeting_M17 a dn:StateVariable ;
+    rdfs:comment "Booking of the meeting room next to the study rooms" ;
+    dn:about ex:M-17 ;
+    dn:allowedValue "free",
+        "in_use" ;
+    dn:defaultValue "free" ;
+    dn:source dn:Schedule .
+
+dn:Cafeteria a dn:RoomType .
+
+dn:Kitchen a dn:RoomType .
+
+dn:LectureHall a dn:RoomType .
+
+dn:Lounge a dn:RoomType .
+
+dn:ServerRoom a dn:RoomType .
+
+dn:Workshop a dn:RoomType .
+
+ex:Admin a dn:Role ;
+    dn:subRoleOf ex:Staff .
+
+ex:M-01 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((0.0 14.0, 4.7272727272727275 14.0, 4.7272727272727275 18.5, 0.0 18.5, 0.0 14.0))" ;
+    dn:x 2.36 ;
+    dn:y 16.25 .
+
+ex:M-02 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((4.7272727272727275 14.0, 9.454545454545455 14.0, 9.454545454545455 18.5, 4.7272727272727275 18.5, 4.7272727272727275 14.0))" ;
+    dn:x 7.09 ;
+    dn:y 16.25 .
+
+ex:M-03 a dn:Room ;
+    rdfs:label "Meeting room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:MeetingRoom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((9.454545454545455 14.0, 14.181818181818183 14.0, 14.181818181818183 18.5, 9.454545454545455 18.5, 9.454545454545455 14.0))" ;
+    dn:x 11.82 ;
+    dn:y 16.25 .
+
+ex:M-04 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((14.181818181818183 14.0, 18.90909090909091 14.0, 18.90909090909091 18.5, 14.181818181818183 18.5, 14.181818181818183 14.0))" ;
+    dn:x 16.55 ;
+    dn:y 16.25 .
+
+ex:M-05 a dn:Room ;
+    rdfs:label "Staff room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Lounge ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((18.90909090909091 14.0, 23.636363636363637 14.0, 23.636363636363637 18.5, 18.90909090909091 18.5, 18.90909090909091 14.0))" ;
+    dn:x 21.27 ;
+    dn:y 16.25 .
+
+ex:M-06 a dn:Room ;
+    rdfs:label "Printer room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:PrintRoom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((23.636363636363637 14.0, 28.363636363636367 14.0, 28.363636363636367 18.5, 23.636363636363637 18.5, 23.636363636363637 14.0))" ;
+    dn:x 26.0 ;
+    dn:y 16.25 .
+
+ex:M-07 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((28.363636363636367 14.0, 33.09090909090909 14.0, 33.09090909090909 18.5, 28.363636363636367 18.5, 28.363636363636367 14.0))" ;
+    dn:x 30.73 ;
+    dn:y 16.25 .
+
+ex:M-08 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:NorthOffices ;
+    dn:polygonWKT "POLYGON((33.09090909090909 14.0, 37.81818181818182 14.0, 37.81818181818182 18.5, 33.09090909090909 18.5, 33.09090909090909 14.0))" ;
+    dn:x 35.45 ;
+    dn:y 16.25 .
+
+ex:M-12 a dn:Room ;
+    rdfs:label "Cafeteria" ;
+    dn:accessLevel dn:Public ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Cafeteria ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((2.5 2.5, 7.333333333333333 2.5, 7.333333333333333 7.0, 2.5 7.0, 2.5 2.5))" ;
+    dn:x 4.92 ;
+    dn:y 4.75 .
+
+ex:M-15 a dn:Room ;
+    rdfs:label "Study room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Library ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((2.5 7.0, 7.333333333333333 7.0, 7.333333333333333 11.5, 2.5 11.5, 2.5 7.0))" ;
+    dn:x 4.92 ;
+    dn:y 9.25 .
+
+ex:M-16 a dn:Room ;
+    rdfs:label "Study room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Library ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((7.333333333333333 7.0, 12.166666666666666 7.0, 12.166666666666666 11.5, 7.333333333333333 11.5, 7.333333333333333 7.0))" ;
+    dn:x 9.75 ;
+    dn:y 9.25 .
+
+ex:M-27 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((35.0 7.0, 39.833333333333336 7.0, 39.833333333333336 11.5, 35.0 11.5, 35.0 7.0))" ;
+    dn:x 37.42 ;
+    dn:y 9.25 .
+
+ex:M-28 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((39.833333333333336 7.0, 44.666666666666664 7.0, 44.666666666666664 11.5, 39.833333333333336 11.5, 39.833333333333336 7.0))" ;
+    dn:x 42.25 ;
+    dn:y 9.25 .
+
+ex:M-29 a dn:Room ;
+    rdfs:label "Printer room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:PrintRoom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((44.666666666666664 7.0, 49.5 7.0, 49.5 11.5, 44.666666666666664 11.5, 44.666666666666664 7.0))" ;
+    dn:x 47.08 ;
+    dn:y 9.25 .
+
+ex:M-30 a dn:Room ;
+    rdfs:label "Storage" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Storage ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((0.0 -4.5, 4.7272727272727275 -4.5, 4.7272727272727275 0, 0.0 0, 0.0 -4.5))" ;
+    dn:x 2.36 ;
+    dn:y -2.25 .
+
+ex:M-32 a dn:Room ;
+    rdfs:label "Meeting room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:MeetingRoom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((9.454545454545455 -4.5, 14.181818181818183 -4.5, 14.181818181818183 0, 9.454545454545455 0, 9.454545454545455 -4.5))" ;
+    dn:x 11.82 ;
+    dn:y -2.25 .
+
+ex:M-33 a dn:Room ;
+    rdfs:label "Office" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Office ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((14.181818181818183 -4.5, 18.90909090909091 -4.5, 18.90909090909091 0, 14.181818181818183 0, 14.181818181818183 -4.5))" ;
+    dn:x 16.55 ;
+    dn:y -2.25 .
+
+ex:M-34 a dn:Room ;
+    rdfs:label "Electronics lab" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Laboratory ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((18.90909090909091 -4.5, 23.636363636363637 -4.5, 23.636363636363637 0, 18.90909090909091 0, 18.90909090909091 -4.5))" ;
+    dn:x 21.27 ;
+    dn:y -2.25 .
+
+ex:M-35 a dn:Room ;
+    rdfs:label "Computer lab" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Laboratory ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((23.636363636363637 -4.5, 28.363636363636367 -4.5, 28.363636363636367 0, 23.636363636363637 0, 23.636363636363637 -4.5))" ;
+    dn:x 26.0 ;
+    dn:y -2.25 .
+
+ex:M-39 a dn:Room ;
+    rdfs:label "Storage" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Storage ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((42.54545454545455 -4.5, 47.27272727272727 -4.5, 47.27272727272727 0, 42.54545454545455 0, 42.54545454545455 -4.5))" ;
+    dn:x 44.91 ;
+    dn:y -2.25 .
+
+ex:Visitor a dn:Role .
+
+dn:Administration a dn:RoomType .
+
+dn:PrintRoom a dn:RoomType .
+
+ex:CE a dn:Corridor ;
+    rdfs:label "East link" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit true ;
+    dn:area 22.5 ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((49.5 2.5, 52.0 2.5, 52.0 11.5, 49.5 11.5, 49.5 2.5))" ;
+    dn:x 50.75 ;
+    dn:y 7.0 .
+
+ex:CM1 a dn:Corridor ;
+    rdfs:label "Middle corridor 1" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit true ;
+    dn:area 22.5 ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((17 2.5, 19.5 2.5, 19.5 11.5, 17 11.5, 17 2.5))" ;
+    dn:x 18.25 ;
+    dn:y 7.0 .
+
+ex:M-14 a dn:Room ;
+    rdfs:label "Restroom" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Restroom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((12.166666666666666 2.5, 17.0 2.5, 17.0 7.0, 12.166666666666666 7.0, 12.166666666666666 2.5))" ;
+    dn:x 14.58 ;
+    dn:y 4.75 .
+
+ex:M-19 a dn:Room ;
+    rdfs:label "Classroom" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 19.5 ;
+    dn:hasRoomType dn:Classroom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((23.833333333333332 2.5, 28.166666666666664 2.5, 28.166666666666664 7.0, 23.833333333333332 7.0, 23.833333333333332 2.5))" ;
+    dn:x 26.0 ;
+    dn:y 4.75 .
+
+ex:M-21 a dn:Room ;
+    rdfs:label "Computer lab" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 19.5 ;
+    dn:hasRoomType dn:Laboratory ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((19.5 7.0, 23.833333333333332 7.0, 23.833333333333332 11.5, 19.5 11.5, 19.5 7.0))" ;
+    dn:x 21.67 ;
+    dn:y 9.25 .
+
+ex:M-22 a dn:Room ;
+    rdfs:label "Computer lab" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 19.5 ;
+    dn:hasRoomType dn:Laboratory ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((23.833333333333332 7.0, 28.166666666666664 7.0, 28.166666666666664 11.5, 23.833333333333332 11.5, 23.833333333333332 7.0))" ;
+    dn:x 26.0 ;
+    dn:y 9.25 .
+
+ex:M-25 a dn:Room ;
+    rdfs:label "Classroom" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Classroom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((39.833333333333336 2.5, 44.666666666666664 2.5, 44.666666666666664 7.0, 39.833333333333336 7.0, 39.833333333333336 2.5))" ;
+    dn:x 42.25 ;
+    dn:y 4.75 .
+
+ex:M-26 a dn:Room ;
+    rdfs:label "Seminar room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Classroom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((44.666666666666664 2.5, 49.5 2.5, 49.5 7.0, 44.666666666666664 7.0, 44.666666666666664 2.5))" ;
+    dn:x 47.08 ;
+    dn:y 4.75 .
+
+ex:M-31 a dn:Room ;
+    rdfs:label "Restroom" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Restroom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((4.7272727272727275 -4.5, 9.454545454545455 -4.5, 9.454545454545455 0, 4.7272727272727275 0, 4.7272727272727275 -4.5))" ;
+    dn:x 7.09 ;
+    dn:y -2.25 .
+
+ex:Student a dn:Role .
+
+dn:Library a dn:RoomType .
+
+dn:MeetingRoom a dn:RoomType .
+
+dn:Restroom a dn:RoomType .
+
+ex:AdminBlock a dn:Zone .
+
+ex:CW a dn:Corridor ;
+    rdfs:label "West link" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit true ;
+    dn:area 22.5 ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((0 2.5, 2.5 2.5, 2.5 11.5, 0 11.5, 0 2.5))" ;
+    dn:x 1.25 ;
+    dn:y 7.0 .
+
+ex:J-CN-CE a dn:FireDoor ;
+    rdfs:label "Fire door FD-2 (open)" ;
+    dn:connects ex:CE,
+        ex:CN ;
+    dn:x 50.75 ;
+    dn:y 11.5 .
+
+ex:J-CN-CM1 a dn:BlockablePassage ;
+    rdfs:label "B2 delivery trolley (may block)" ;
+    dn:connects ex:CM1,
+        ex:CN ;
+    dn:x 18.25 ;
+    dn:y 11.5 .
+
+ex:J-CS-CM2 a dn:BlockablePassage ;
+    rdfs:label "B1 cleaning cart (may block)" ;
+    dn:connects ex:CM2,
+        ex:CS ;
+    dn:x 33.75 ;
+    dn:y 2.5 .
+
+ex:J-CS-CW a dn:BlockablePassage ;
+    rdfs:label "B3 maintenance ladder (may block)" ;
+    dn:connects ex:CS,
+        ex:CW ;
+    dn:x 1.25 ;
+    dn:y 2.5 .
+
+ex:M-20 a dn:Room ;
+    rdfs:label "Classroom" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 19.5 ;
+    dn:hasRoomType dn:Classroom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((28.166666666666664 2.5, 32.5 2.5, 32.5 7.0, 28.166666666666664 7.0, 28.166666666666664 2.5))" ;
+    dn:x 30.33 ;
+    dn:y 4.75 .
+
+ex:M-24 a dn:Room ;
+    rdfs:label "Classroom" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Classroom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((35.0 2.5, 39.833333333333336 2.5, 39.833333333333336 7.0, 35.0 7.0, 35.0 2.5))" ;
+    dn:x 37.42 ;
+    dn:y 4.75 .
+
+ex:M-36 a dn:Room ;
+    rdfs:label "Workshop" ;
+    dn:accessLevel dn:Restricted ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Workshop ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:SouthWorkshops ;
+    dn:polygonWKT "POLYGON((28.363636363636367 -4.5, 33.09090909090909 -4.5, 33.09090909090909 0, 28.363636363636367 0, 28.363636363636367 -4.5))" ;
+    dn:x 30.73 ;
+    dn:y -2.25 .
+
+ex:M-38 a dn:Room ;
+    rdfs:label "Warehouse" ;
+    dn:accessLevel dn:Restricted ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Storage ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:SouthWorkshops ;
+    dn:polygonWKT "POLYGON((37.81818181818182 -4.5, 42.54545454545455 -4.5, 42.54545454545455 0, 37.81818181818182 0, 37.81818181818182 -4.5))" ;
+    dn:x 40.18 ;
+    dn:y -2.25 .
+
+ex:M-40 a dn:Room ;
+    rdfs:label "Loading bay" ;
+    dn:accessLevel dn:Restricted ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Storage ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:SouthWorkshops ;
+    dn:polygonWKT "POLYGON((47.27272727272727 -4.5, 52.0 -4.5, 52.0 0, 47.27272727272727 0, 47.27272727272727 -4.5))" ;
+    dn:x 49.64 ;
+    dn:y -2.25 .
+
+ex:SouthWorkshops a dn:Zone .
+
+dn:Storage a dn:RoomType .
+
+ex:M-09 a dn:Room ;
+    rdfs:label "Administration" ;
+    dn:accessLevel dn:Restricted ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Administration ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:AdminBlock ;
+    dn:polygonWKT "POLYGON((37.81818181818182 14.0, 42.54545454545455 14.0, 42.54545454545455 18.5, 37.81818181818182 18.5, 37.81818181818182 14.0))" ;
+    dn:x 40.18 ;
+    dn:y 16.25 .
+
+ex:M-17 a dn:Room ;
+    rdfs:label "Meeting room" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:MeetingRoom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((12.166666666666666 7.0, 17.0 7.0, 17.0 11.5, 12.166666666666666 11.5, 12.166666666666666 7.0))" ;
+    dn:x 14.58 ;
+    dn:y 9.25 .
+
+dn:Classroom a dn:RoomType .
+
+dn:Laboratory a dn:RoomType .
+
+ex:M-37 a dn:Room ;
+    rdfs:label "Robotics lab" ;
+    dn:accessLevel dn:Restricted ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Laboratory ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:SouthWorkshops ;
+    dn:polygonWKT "POLYGON((33.09090909090909 -4.5, 37.81818181818182 -4.5, 37.81818181818182 0, 33.09090909090909 0, 33.09090909090909 -4.5))" ;
+    dn:x 35.45 ;
+    dn:y -2.25 .
+
+ex:Staff a dn:Role .
+
+ex:LOBBY a dn:Lobby ;
+    rdfs:label "Lobby" ;
+    dn:accessLevel dn:Public ;
+    dn:allowsTransit true ;
+    dn:area 48.0 ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((-6 3.0, 0 3.0, 0 11.0, -6 11.0, -6 3.0))" ;
+    dn:x -3.0 ;
+    dn:y 7.0 .
+
+ex:M-18 a dn:Room ;
+    rdfs:label "Lecture hall" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 19.5 ;
+    dn:hasRoomType dn:LectureHall ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((19.5 2.5, 23.833333333333332 2.5, 23.833333333333332 7.0, 19.5 7.0, 19.5 2.5))" ;
+    dn:x 21.67 ;
+    dn:y 4.75 .
+
+ex:M-23 a dn:Room ;
+    rdfs:label "Library" ;
+    dn:accessLevel dn:Public ;
+    dn:allowsTransit false ;
+    dn:area 19.5 ;
+    dn:hasRoomType dn:Library ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:TeachingBlock ;
+    dn:polygonWKT "POLYGON((28.166666666666664 7.0, 32.5 7.0, 32.5 11.5, 28.166666666666664 11.5, 28.166666666666664 7.0))" ;
+    dn:x 30.33 ;
+    dn:y 9.25 .
+
+ex:NorthOffices a dn:Zone .
+
+dn:Office a dn:RoomType .
+
+ex:M-10 a dn:Room ;
+    rdfs:label "Dean's office" ;
+    dn:accessLevel dn:Restricted ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:Administration ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:AdminBlock ;
+    dn:polygonWKT "POLYGON((42.54545454545455 14.0, 47.27272727272727 14.0, 47.27272727272727 18.5, 42.54545454545455 18.5, 42.54545454545455 14.0))" ;
+    dn:x 44.91 ;
+    dn:y 16.25 .
+
+ex:M-11 a dn:Room ;
+    rdfs:label "Server room" ;
+    dn:accessLevel dn:Restricted ;
+    dn:allowsTransit false ;
+    dn:area 21.27 ;
+    dn:hasRoomType dn:ServerRoom ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:inZone ex:AdminBlock ;
+    dn:polygonWKT "POLYGON((47.27272727272727 14.0, 52.0 14.0, 52.0 18.5, 47.27272727272727 18.5, 47.27272727272727 14.0))" ;
+    dn:x 49.64 ;
+    dn:y 16.25 .
+
+ex:M-13 a dn:Room ;
+    rdfs:label "Kitchen" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit false ;
+    dn:area 21.75 ;
+    dn:hasRoomType dn:Kitchen ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((7.333333333333333 2.5, 12.166666666666666 2.5, 12.166666666666666 7.0, 7.333333333333333 7.0, 7.333333333333333 2.5))" ;
+    dn:x 9.75 ;
+    dn:y 4.75 .
+
+ex:CM2 a dn:Corridor ;
+    rdfs:label "Middle corridor 2" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit true ;
+    dn:area 22.5 ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((32.5 2.5, 35 2.5, 35 11.5, 32.5 11.5, 32.5 2.5))" ;
+    dn:x 33.75 ;
+    dn:y 7.0 .
+
+ex:TeachingBlock a dn:Zone .
+
+ex:CN a dn:Corridor ;
+    rdfs:label "North corridor" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit true ;
+    dn:area 130.0 ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((0 11.5, 52.0 11.5, 52.0 14.0, 0 14.0, 0 11.5))" ;
+    dn:x 26.0 ;
+    dn:y 12.75 .
+
+ex:CS a dn:Corridor ;
+    rdfs:label "South corridor" ;
+    dn:accessLevel dn:Normal ;
+    dn:allowsTransit true ;
+    dn:area 130.0 ;
+    dn:inBuilding ex:DepartmentFloor ;
+    dn:polygonWKT "POLYGON((0 0.0, 52.0 0.0, 52.0 2.5, 0 2.5, 0 0.0))" ;
+    dn:x 26.0 ;
+    dn:y 1.25 .
+
+ex:DepartmentFloor a dn:Building ;
+    dn:entrance ex:LOBBY ;
+    dn:exit ex:CS .
+

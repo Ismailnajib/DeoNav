@@ -1,0 +1,93 @@
+# Test scenarios: each one is a query plus the expected outcome.
+# status: ok | refused | infeasible | relaxed | evacuate
+# via / not_via: spaces or connections the route must / must not contain
+S:
+  - {role: Visitor, goal: S-07, time: "10:00", expect: {status: refused}}
+  - {role: Student, goal: S-07, time: "15:00", day: Tue, expect: {status: ok}}
+  - {role: Student, goal: S-07, time: "15:00", day: Sat, expect: {status: refused}}
+  - {role: Staff, goal: S-11, states: {workshop_machine: active}, expect: {status: refused}}
+  - {role: Staff, goal: S-11, expect: {status: ok}}
+  - {role: Staff, goal: S-04, avoid: [CM], expect: {status: ok, not_via: [CM]}}
+  - {role: Staff, goal: S-04, avoid: [CM], states: {fd1: closed}, expect: {status: ok, via: [S-05], not_via: [CM, J-CN-CE]}}
+  - {role: Staff, goal: S-04, avoid: [CM, S-05], states: {fd1: closed}, expect: {status: ok, via: [CW], not_via: [CM, J-CN-CE]}}
+  - {role: Staff, goal: S-04, avoid: [CW, CM, S-05], states: {fd1: closed}, expect: {status: relaxed}}
+  - {role: Visitor, goal: S-10, expect: {status: refused}}
+  - {role: Visitor, goal: S-09, expect: {status: ok}}
+  - {role: Staff, goal: S-06, states: {meeting_S06: in_use}, expect: {status: refused}}
+  - {role: Visitor, goal: S-12, states: {fire_alarm: "on"}, expect: {status: evacuate}}
+  # corridor obstacle that may block a passage
+  - {role: Staff, goal: S-07, states: {blocked_B1: blocked}, expect: {status: ok, via: [CN, CM], not_via: [J-CS-CM]}}
+M:
+  # restricted rooms: general -> specific -> more specific
+  - {role: Student, goal: M-11, expect: {status: refused}}
+  - {role: Staff, goal: M-11, expect: {status: refused}}
+  - {role: Admin, goal: M-11, expect: {status: ok}}
+  - {role: Staff, goal: M-09, expect: {status: ok}}
+  - {role: Student, goal: M-37, time: "10:00", expect: {status: ok}}
+  - {role: Student, goal: M-37, time: "19:00", expect: {status: refused}}
+  # teaching block and library
+  - {role: Student, goal: M-18, time: "09:00", expect: {status: refused}}
+  - {role: Staff, goal: M-18, time: "09:00", expect: {status: ok}}
+  - {role: Staff, goal: M-23, time: "20:00", expect: {status: refused}}
+  - {role: Admin, goal: M-23, time: "20:00", expect: {status: ok}}
+  # kitchen and meeting room
+  - {role: Staff, goal: M-13, states: {kitchen_M13: cooking}, expect: {status: refused}}
+  - {role: Staff, goal: M-13, expect: {status: ok}}
+  - {role: Visitor, goal: M-17, states: {meeting_M17: in_use}, expect: {status: refused}}
+  # corridors closed part-time: the loop gives another route
+  - {role: Visitor, goal: M-24, time: "07:30", expect: {status: ok, via: [CN, CM2], not_via: [CS]}}
+  - {role: Visitor, goal: M-32, time: "07:30", expect: {status: infeasible}}
+  - {role: Visitor, goal: M-32, time: "08:30", expect: {status: ok}}
+  - {role: Student, goal: M-23, time: "10:05", expect: {status: ok, not_via: [CM2]}}
+  # requester avoid wishes
+  - {role: Staff, goal: M-24, avoid: [CS], expect: {status: ok, via: [CM2]}}
+  - {role: Staff, goal: M-26, avoid: [CS], expect: {status: relaxed}}
+  - {role: Visitor, goal: M-28, avoid: [CW], expect: {status: relaxed}}
+  - {role: Visitor, goal: M-31, expect: {status: refused}}
+  - {role: Visitor, goal: M-03, states: {lobby_crowd: crowded}, expect: {status: ok}}
+  - {role: Visitor, goal: M-25, states: {fire_alarm: "on"}, expect: {status: evacuate}}
+  # corridor obstacles that may block a passage
+  - {role: Visitor, goal: M-33, states: {blocked_B3: blocked}, expect: {status: ok, not_via: [J-CS-CW]}}
+  - {role: Visitor, goal: M-33, states: {blocked_B1: blocked, blocked_B2: blocked, blocked_B3: blocked, fd2: closed}, expect: {status: infeasible}}
+C:
+  # factory: one gate closed at time X -> the other gate
+  - {role: TrainedOperator, goal: F-02, time: "10:00", expect: {status: ok, via: [J-CH-FA]}}
+  - {role: TrainedOperator, goal: F-02, time: "12:30", expect: {status: ok, via: [J-CH-CF2, CFB], not_via: [J-CH-FA]}}
+  - {role: TrainedOperator, goal: F-02, time: "10:00", states: {gate_FA: closed}, expect: {status: ok, via: [J-CH-CF2]}}
+  - {role: TrainedOperator, goal: F-02, time: "12:30", states: {gate_CF2: closed}, expect: {status: infeasible}}
+  - {role: TrainedOperator, goal: F-02, time: "12:30", states: {agv_traffic: high}, expect: {status: infeasible}}
+  - {role: Staff, goal: F-02, expect: {status: refused}}
+  - {role: Maintenance, goal: F-09, time: "23:00", expect: {status: ok, via: [J-CH-CF2]}}
+  - {role: Staff, goal: F-07, time: "23:00", expect: {status: infeasible}}
+  - {role: Maintenance, goal: F-09, time: "23:00", states: {gate_CF2: closed}, expect: {status: infeasible}}
+  # robot cell: nested exceptions
+  - {role: TrainedOperator, goal: F-03, expect: {status: refused}}
+  - {role: TrainedOperator, goal: F-03, states: {robot_cell: idle}, expect: {status: ok}}
+  - {role: Maintenance, goal: F-03, states: {robot_cell: lockout}, expect: {status: ok}}
+  - {role: Maintenance, goal: F-03, states: {robot_cell: idle}, expect: {status: refused}}
+  - {role: Visitor, goal: F-01, time: "10:30", expect: {status: ok}}
+  - {role: Visitor, goal: F-01, time: "13:00", expect: {status: refused}}
+  # food court: kitchen and cafeteria alternatives
+  - {role: Visitor, goal: H-01, time: "12:30", expect: {status: ok, via: [H-04], not_via: [CHN]}}
+  - {role: Visitor, goal: H-01, time: "16:00", expect: {status: refused}}
+  - {role: Visitor, goal: H-01, time: "12:30", avoid: [H-04], expect: {status: relaxed}}
+  - {role: Visitor, goal: H-01, time: "14:00", avoid: [H-04], expect: {status: ok, via: [CHN]}}
+  - {role: Staff, goal: H-02, time: "10:00", expect: {status: ok}}
+  - {role: Staff, goal: H-02, time: "10:00", avoid: [H-01], expect: {status: ok, via: [H-03]}}
+  - {role: Staff, goal: H-02, time: "10:00", avoid: [H-03], expect: {status: ok, via: [H-01]}}
+  - {role: Staff, goal: H-02, states: {kitchen: cooking}, expect: {status: refused}}
+  # wings
+  - {role: Student, goal: A-13, time: "10:00", day: Tue, expect: {status: ok}}
+  - {role: Student, goal: A-13, time: "10:00", day: Sat, expect: {status: refused}}
+  - {role: Staff, goal: B-21, expect: {status: refused}}
+  - {role: Admin, goal: B-21, expect: {status: ok}}
+  - {role: Staff, goal: A-31, time: "10:00", expect: {status: refused}}
+  - {role: Staff, goal: A-29, time: "10:00", expect: {status: ok}}
+  - {role: Staff, goal: B-23, time: "11:00", day: Thu, expect: {status: refused}}
+  - {role: Staff, goal: B-24, avoid: [CH], expect: {status: relaxed}}
+  - {role: Visitor, goal: B-24, states: {fire_alarm: "on"}, expect: {status: evacuate}}
+  # corridor obstacles that may block a passage
+  - {role: TrainedOperator, goal: F-02, time: "12:30", states: {blocked_B2: blocked}, expect: {status: infeasible}}
+  - {role: TrainedOperator, goal: F-02, time: "10:00", states: {blocked_B2: blocked}, expect: {status: ok, via: [J-CH-FA]}}
+  - {role: Visitor, goal: H-01, time: "14:00", states: {blocked_B1: blocked}, expect: {status: ok, via: [H-04], not_via: [CHN]}}
+  - {role: Student, goal: A-10, states: {blocked_B4: blocked}, expect: {status: infeasible}}

@@ -1,0 +1,13 @@
+case VC17 | env C | role Admin | "Go to the coffee lounge and avoid the cafeteria corridor."
+context Tue 10:00 | expected go -> CA1 J-CA1-CH CH J-CH-CB1 CB1 J-CB2n-CB1 CB2n D-B-03-CB2n B-03
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+[INFO] [1796396036.855059251] [basic_navigator]: Nav2 is ready for use!
+
+=== VC17 | Admin | DeoNav | gold-parse | go -> B-03
+   route: CA1 J-CA1-CH CH J-CH-CB1 CB1 J-CB2n-CB1 CB2n D-B-03-CB2n B-03
+[INFO] [1796396040.828548449] [basic_navigator]: Canceling current task.
+[INFO] [1796396045.155441578] [basic_navigator]: Navigating to goal: 61.1 7.75...
+   Nav2: SUCCEEDED | reached True | 71.52 m in 146.1 s | forbidden entered: none | avoid broken: none | contacts: 0 | success: True
+
+result: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_validation/demo/demo_runs.csv

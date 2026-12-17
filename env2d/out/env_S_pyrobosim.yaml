@@ -1,0 +1,977 @@
+params:
+  name: world
+  inflation_radius: 0.0
+  object_radius: 0.0375
+  wall_height: 2.0
+metadata:
+  locations:
+  - $PWD/location_metadata.yaml
+  objects: []
+rooms:
+- name: CS
+  color: !!python/tuple
+  - 0.9450980392156862
+  - 0.9450980392156862
+  - 0.9450980392156862
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 0.3
+      - 0.3
+    - !!python/tuple
+      - 25.7
+      - 0.3
+    - !!python/tuple
+      - 25.7
+      - 2.2
+    - !!python/tuple
+      - 0.3
+      - 2.2
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 13.0
+      y: 1.2500000000000002
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: CN
+  color: !!python/tuple
+  - 0.9450980392156862
+  - 0.9450980392156862
+  - 0.9450980392156862
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 0.3
+      - 10.3
+    - !!python/tuple
+      - 25.7
+      - 10.3
+    - !!python/tuple
+      - 25.7
+      - 12.2
+    - !!python/tuple
+      - 0.3
+      - 12.2
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 13.0
+      y: 11.25
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: CW
+  color: !!python/tuple
+  - 0.9450980392156862
+  - 0.9450980392156862
+  - 0.9450980392156862
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 0.3
+      - 2.8
+    - !!python/tuple
+      - 2.2
+      - 2.8
+    - !!python/tuple
+      - 2.2
+      - 9.7
+    - !!python/tuple
+      - 0.3
+      - 9.7
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 1.25
+      y: 6.249999999999999
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: CE
+  color: !!python/tuple
+  - 0.9450980392156862
+  - 0.9450980392156862
+  - 0.9450980392156862
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 23.8
+      - 2.8
+    - !!python/tuple
+      - 25.7
+      - 2.8
+    - !!python/tuple
+      - 25.7
+      - 9.7
+    - !!python/tuple
+      - 23.8
+      - 9.7
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 24.749999999999996
+      y: 6.25
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-05
+  color: !!python/tuple
+  - 0.8588235294117647
+  - 0.9019607843137255
+  - 0.9607843137254902
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 2.8
+      - 2.8
+    - !!python/tuple
+      - 6.95
+      - 2.8
+    - !!python/tuple
+      - 6.95
+      - 9.7
+    - !!python/tuple
+      - 2.8
+      - 9.7
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 4.875
+      y: 6.25
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-06
+  color: !!python/tuple
+  - 0.8588235294117647
+  - 0.9019607843137255
+  - 0.9607843137254902
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 7.55
+      - 2.8
+    - !!python/tuple
+      - 11.7
+      - 2.8
+    - !!python/tuple
+      - 11.7
+      - 9.7
+    - !!python/tuple
+      - 7.55
+      - 9.7
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 9.625
+      y: 6.25
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: CM
+  color: !!python/tuple
+  - 0.9450980392156862
+  - 0.9450980392156862
+  - 0.9450980392156862
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 12.3
+      - 2.8
+    - !!python/tuple
+      - 13.7
+      - 2.8
+    - !!python/tuple
+      - 13.7
+      - 9.7
+    - !!python/tuple
+      - 12.3
+      - 9.7
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 13.0
+      y: 6.25
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-07
+  color: !!python/tuple
+  - 0.9686274509803922
+  - 0.8509803921568627
+  - 0.7411764705882353
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 14.3
+      - 2.8
+    - !!python/tuple
+      - 18.45
+      - 2.8
+    - !!python/tuple
+      - 18.45
+      - 9.7
+    - !!python/tuple
+      - 14.3
+      - 9.7
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 16.375
+      y: 6.25
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-08
+  color: !!python/tuple
+  - 0.8588235294117647
+  - 0.9019607843137255
+  - 0.9607843137254902
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 19.05
+      - 2.8
+    - !!python/tuple
+      - 23.2
+      - 2.8
+    - !!python/tuple
+      - 23.2
+      - 9.7
+    - !!python/tuple
+      - 19.05
+      - 9.7
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 21.125
+      y: 6.25
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-01
+  color: !!python/tuple
+  - 0.8588235294117647
+  - 0.9019607843137255
+  - 0.9607843137254902
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 0.3
+      - 12.8
+    - !!python/tuple
+      - 6.2
+      - 12.8
+    - !!python/tuple
+      - 6.2
+      - 17.2
+    - !!python/tuple
+      - 0.3
+      - 17.2
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 3.25
+      y: 15.0
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-02
+  color: !!python/tuple
+  - 0.8588235294117647
+  - 0.9019607843137255
+  - 0.9607843137254902
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 6.8
+      - 12.8
+    - !!python/tuple
+      - 12.7
+      - 12.8
+    - !!python/tuple
+      - 12.7
+      - 17.2
+    - !!python/tuple
+      - 6.8
+      - 17.2
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 9.75
+      y: 15.0
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-03
+  color: !!python/tuple
+  - 0.9686274509803922
+  - 0.8509803921568627
+  - 0.7411764705882353
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 13.3
+      - 12.8
+    - !!python/tuple
+      - 19.2
+      - 12.8
+    - !!python/tuple
+      - 19.2
+      - 17.2
+    - !!python/tuple
+      - 13.3
+      - 17.2
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 16.25
+      y: 15.0
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-04
+  color: !!python/tuple
+  - 0.9686274509803922
+  - 0.8509803921568627
+  - 0.7411764705882353
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 19.8
+      - 12.8
+    - !!python/tuple
+      - 25.7
+      - 12.8
+    - !!python/tuple
+      - 25.7
+      - 17.2
+    - !!python/tuple
+      - 19.8
+      - 17.2
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 22.75
+      y: 15.0
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-09
+  color: !!python/tuple
+  - 0.8901960784313725
+  - 0.8627450980392157
+  - 0.9647058823529412
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 0.3
+      - -4.7
+    - !!python/tuple
+      - 6.2
+      - -4.7
+    - !!python/tuple
+      - 6.2
+      - -0.3
+    - !!python/tuple
+      - 0.3
+      - -0.3
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 3.25
+      y: -2.5000000000000004
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-10
+  color: !!python/tuple
+  - 0.8588235294117647
+  - 0.9019607843137255
+  - 0.9607843137254902
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 6.8
+      - -4.7
+    - !!python/tuple
+      - 12.7
+      - -4.7
+    - !!python/tuple
+      - 12.7
+      - -0.3
+    - !!python/tuple
+      - 6.8
+      - -0.3
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 9.750000000000002
+      y: -2.5
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-11
+  color: !!python/tuple
+  - 0.9686274509803922
+  - 0.8509803921568627
+  - 0.7411764705882353
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 13.3
+      - -4.7
+    - !!python/tuple
+      - 19.2
+      - -4.7
+    - !!python/tuple
+      - 19.2
+      - -0.3
+    - !!python/tuple
+      - 13.3
+      - -0.3
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 16.249999999999996
+      y: -2.5
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+- name: S-12
+  color: !!python/tuple
+  - 0.8588235294117647
+  - 0.9019607843137255
+  - 0.9607843137254902
+  wall_width: 0.15
+  footprint:
+    type: polygon
+    coords:
+    - !!python/tuple
+      - 19.8
+      - -4.7
+    - !!python/tuple
+      - 25.7
+      - -4.7
+    - !!python/tuple
+      - 25.7
+      - -0.3
+    - !!python/tuple
+      - 19.8
+      - -0.3
+  height: 0.0
+  nav_poses:
+  - position:
+      x: 22.75
+      y: -2.5
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+hallways:
+- name: D-S-05-CN
+  room_start: S-05
+  room_end: CN
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 4.875
+    - 9.0
+  - !!python/tuple
+    - 4.875
+    - 11.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-05-CS
+  room_start: S-05
+  room_end: CS
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 4.875
+    - 3.5
+  - !!python/tuple
+    - 4.875
+    - 1.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-06-CM
+  room_start: S-06
+  room_end: CM
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 11.0
+    - 6.25
+  - !!python/tuple
+    - 12.95
+    - 6.25
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-07-CM
+  room_start: S-07
+  room_end: CM
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 15.0
+    - 6.25
+  - !!python/tuple
+    - 13.05
+    - 6.25
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-08-CS
+  room_start: S-08
+  room_end: CS
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 21.125
+    - 3.5
+  - !!python/tuple
+    - 21.125
+    - 1.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-01-CN
+  room_start: S-01
+  room_end: CN
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 3.25
+    - 13.5
+  - !!python/tuple
+    - 3.25
+    - 11.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-02-CN
+  room_start: S-02
+  room_end: CN
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 9.75
+    - 13.5
+  - !!python/tuple
+    - 9.75
+    - 11.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-03-CN
+  room_start: S-03
+  room_end: CN
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 16.25
+    - 13.5
+  - !!python/tuple
+    - 16.25
+    - 11.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-04-CN
+  room_start: S-04
+  room_end: CN
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 22.75
+    - 13.5
+  - !!python/tuple
+    - 22.75
+    - 11.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-09-CS
+  room_start: S-09
+  room_end: CS
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 3.25
+    - -1.0
+  - !!python/tuple
+    - 3.25
+    - 1.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-10-CS
+  room_start: S-10
+  room_end: CS
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 9.75
+    - -1.0
+  - !!python/tuple
+    - 9.75
+    - 1.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-11-CS
+  room_start: S-11
+  room_end: CS
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 16.25
+    - -1.0
+  - !!python/tuple
+    - 16.25
+    - 1.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: D-S-12-CS
+  room_start: S-12
+  room_end: CS
+  width: 1.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 22.75
+    - -1.0
+  - !!python/tuple
+    - 22.75
+    - 1.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: J-CS-CW
+  room_start: CS
+  room_end: CW
+  width: 2.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 1.25
+    - 1.5
+  - !!python/tuple
+    - 1.25
+    - 3.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: J-CS-CE
+  room_start: CS
+  room_end: CE
+  width: 2.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 24.75
+    - 1.5
+  - !!python/tuple
+    - 24.75
+    - 3.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: J-CS-CM
+  room_start: CS
+  room_end: CM
+  width: 1.6
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 13.0
+    - 1.5
+  - !!python/tuple
+    - 13.0
+    - 3.5
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: J-CN-CW
+  room_start: CN
+  room_end: CW
+  width: 2.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 1.25
+    - 11.0
+  - !!python/tuple
+    - 1.25
+    - 9.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: J-CN-CE
+  room_start: CN
+  room_end: CE
+  width: 2.0
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 24.75
+    - 11.0
+  - !!python/tuple
+    - 24.75
+    - 9.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+- name: J-CN-CM
+  room_start: CN
+  room_end: CM
+  width: 1.6
+  wall_width: 0.15
+  conn_method: points
+  conn_points:
+  - !!python/tuple
+    - 13.0
+    - 11.0
+  - !!python/tuple
+    - 13.0
+    - 9.0
+  color: !!python/tuple
+  - 0.4
+  - 0.4
+  - 0.4
+  is_open: true
+  is_locked: false
+locations:
+- name: O1
+  category: bench
+  pose:
+    position:
+      x: 7.55
+      y: 0.7
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+  is_open: true
+  is_locked: false
+  is_charger: false
+  parent: CS
+- name: O2
+  category: trolley
+  pose:
+    position:
+      x: 14.35
+      y: 11.75
+      z: 0.0
+    rotation_quat:
+      w: 1.0
+      x: 0.0
+      y: -0.0
+      z: 0.0
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+  is_open: true
+  is_locked: false
+  is_charger: false
+  parent: CN
+- name: O3
+  category: vending_machine
+  pose:
+    position:
+      x: 25.2
+      y: 4.75
+      z: 0.0
+    rotation_quat:
+      w: 0.7071054825112363
+      x: 0.0
+      y: -0.0
+      z: 0.7071080798594735
+  color:
+  - 0.8
+  - 0.45
+  - 0.15
+  is_open: true
+  is_locked: false
+  is_charger: false
+  parent: CE

@@ -1,0 +1,4 @@
+labels=false nav2_active_after_s=18.189416998
+labels=false demo_wall_s=160.138943696
+labels=true nav2_active_after_s=18.717749386
+labels=true demo_wall_s=165.689469731

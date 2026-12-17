@@ -1,0 +1,408 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="indoor_world">
+
+    <!-- ================= PLUGINS GAZEBO HARMONIC ================= -->
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics"/>
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"/>
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands"/>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu"/>
+
+    <!-- ================= CONFIGURATION PHYSIQUE ================= -->
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.002</max_step_size>
+      <real_time_factor>1.0</real_time_factor>
+    </physics>
+
+    <!-- ================= ÉCLAIRAGE ================= -->
+    <light type="directional" name="sun">
+      <cast_shadows>true</cast_shadows>
+      <pose>0 0 12 0 0 0</pose>
+      <diffuse>0.85 0.85 0.85 1</diffuse>
+      <specular>0.3 0.3 0.3 1</specular>
+      <direction>-0.4 0.2 -0.9</direction>
+    </light>
+
+    <light type="point" name="room_light_1">
+      <pose>0 0 3.5 0 0 0</pose>
+      <diffuse>0.5 0.5 0.5 1</diffuse>
+      <specular>0.1 0.1 0.1 1</specular>
+      <attenuation>
+        <range>20</range>
+        <linear>0.04</linear>
+        <constant>0.2</constant>
+        <quadratic>0.008</quadratic>
+      </attenuation>
+      <cast_shadows>false</cast_shadows>
+    </light>
+
+    <!-- ================= PLANCHER DU BÂTIMENT ================= -->
+    <model name="ground_plane">
+      <static>true</static>
+      <link name="link">
+        <collision name="collision">
+          <geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry>
+        </collision>
+        <visual name="visual">
+          <geometry><plane><normal>0 0 1</normal><size>30 30</size></plane></geometry>
+          <material>
+            <ambient>0.75 0.75 0.75 1</ambient>
+            <diffuse>0.85 0.85 0.85 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= REPÈRE DE DÉPART (COIN SUD-OUEST : -4.5, -3.8) ================= -->
+    <model name="start_position_marker">
+      <static>true</static>
+      <pose>-4.5 -3.8 0.002 0 0 0</pose>
+      <link name="start_pad">
+        <visual name="circle">
+          <geometry><cylinder><radius>0.55</radius><length>0.004</length></cylinder></geometry>
+          <material>
+            <ambient>0.05 0.85 0.15 1.0</ambient>
+            <diffuse>0.1 0.9 0.2 1.0</diffuse>
+          </material>
+        </visual>
+        <visual name="outer_ring">
+          <pose>0 0 0.001 0 0 0</pose>
+          <geometry><cylinder><radius>0.65</radius><length>0.002</length></cylinder></geometry>
+          <material>
+            <ambient>0.0 0.6 0.1 1.0</ambient>
+            <diffuse>0.0 0.6 0.1 1.0</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= REPÈRE D'ARRIVÉE SANS AUCUN OBSTACLE BLOQUANT (COIN NORD-EST : 4.5, 3.5) ================= -->
+    <!-- STRICTEMENT VISUEL AU SOL POUR PERMETTRE AU ROBOT DE ROULER DESSUS LIBREMENT -->
+    <model name="goal_position_marker">
+      <static>true</static>
+      <pose>4.5 3.5 0.002 0 0 0</pose>
+      <link name="goal_pad">
+        <!-- Disque rouge vif au sol -->
+        <visual name="goal_circle">
+          <geometry><cylinder><radius>0.60</radius><length>0.004</length></cylinder></geometry>
+          <material>
+            <ambient>0.95 0.05 0.05 1.0</ambient>
+            <diffuse>1.0 0.1 0.1 1.0</diffuse>
+          </material>
+        </visual>
+        <!-- Anneau extérieur rouge foncé -->
+        <visual name="outer_ring">
+          <pose>0 0 0.001 0 0 0</pose>
+          <geometry><cylinder><radius>0.72</radius><length>0.002</length></cylinder></geometry>
+          <material>
+            <ambient>0.6 0.05 0.05 1.0</ambient>
+            <diffuse>0.6 0.05 0.05 1.0</diffuse>
+          </material>
+        </visual>
+        <!-- Repère en croix centrale blanche pour RViz et caméras -->
+        <visual name="cross_h">
+          <pose>0 0 0.003 0 0 0</pose>
+          <geometry><box><size>0.8 0.08 0.002</size></box></geometry>
+          <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse></material>
+        </visual>
+        <visual name="cross_v">
+          <pose>0 0 0.003 0 0 0</pose>
+          <geometry><box><size>0.08 0.8 0.002</size></box></geometry>
+          <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= ENCEINTE DU BÂTIMENT (12m x 10m x 2.5m) ================= -->
+    <model name="outer_walls">
+      <static>true</static>
+
+      <!-- Mur Nord -->
+      <link name="wall_north">
+        <pose>0 5.1 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>12.4 0.2 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>12.4 0.2 2.5</size></box></geometry>
+          <material><ambient>0.6 0.6 0.65 1</ambient><diffuse>0.6 0.6 0.65 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Mur Sud -->
+      <link name="wall_south">
+        <pose>0 -5.1 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>12.4 0.2 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>12.4 0.2 2.5</size></box></geometry>
+          <material><ambient>0.6 0.6 0.65 1</ambient><diffuse>0.6 0.6 0.65 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Mur Est -->
+      <link name="wall_east">
+        <pose>6.1 0 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.2 10.2 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 10.2 2.5</size></box></geometry>
+          <material><ambient>0.6 0.6 0.65 1</ambient><diffuse>0.6 0.6 0.65 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Mur Ouest -->
+      <link name="wall_west">
+        <pose>-6.1 0 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.2 10.2 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 10.2 2.5</size></box></geometry>
+          <material><ambient>0.6 0.6 0.65 1</ambient><diffuse>0.6 0.6 0.65 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= CLOISONS INTÉRIEURES ET PORTES ================= -->
+    <model name="interior_partitions">
+      <static>true</static>
+
+      <!-- Cloison Ouest / Couloir (Partie Nord) -->
+      <link name="partition_west_1">
+        <pose>-2.0 3.1 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.2 3.8 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 3.8 2.5</size></box></geometry>
+          <material><ambient>0.7 0.7 0.75 1</ambient><diffuse>0.7 0.7 0.75 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Cloison Ouest / Couloir (Partie Sud) - Laisse une large porte de 1.6m à y=-0.5 -->
+      <link name="partition_west_2">
+        <pose>-2.0 -3.4 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.2 3.2 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 3.2 2.5</size></box></geometry>
+          <material><ambient>0.7 0.7 0.75 1</ambient><diffuse>0.7 0.7 0.75 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Cloison Est / Couloir (Partie Nord) - Laisse une large porte de 1.8m à y=1.5 menant à la zone rouge -->
+      <link name="partition_east_1">
+        <pose>2.0 3.8 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.2 2.4 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 2.4 2.5</size></box></geometry>
+          <material><ambient>0.7 0.7 0.75 1</ambient><diffuse>0.7 0.7 0.75 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Cloison Est / Couloir (Partie Sud) -->
+      <link name="partition_east_2">
+        <pose>2.0 -2.6 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>0.2 4.8 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 4.8 2.5</size></box></geometry>
+          <material><ambient>0.7 0.7 0.75 1</ambient><diffuse>0.7 0.7 0.75 1</diffuse></material>
+        </visual>
+      </link>
+
+      <!-- Cloison horizontale séparant le labo Nord-Est du stockage Sud-Est -->
+      <link name="partition_east_horizontal">
+        <pose>4.2 0.2 1.25 0 0 0</pose>
+        <collision name="c"><geometry><box><size>3.8 0.2 2.5</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>3.8 0.2 2.5</size></box></geometry>
+          <material><ambient>0.7 0.7 0.75 1</ambient><diffuse>0.7 0.7 0.75 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= PILIERS CENTRAUX ================= -->
+    <model name="pillar_central_1">
+      <static>true</static>
+      <pose>0.0 2.2 1.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.22</radius><length>2.5</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.22</radius><length>2.5</length></cylinder></geometry>
+          <material><ambient>0.3 0.4 0.5 1</ambient><diffuse>0.3 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="pillar_central_2">
+      <static>true</static>
+      <pose>0.0 -2.2 1.25 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.22</radius><length>2.5</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.22</radius><length>2.5</length></cylinder></geometry>
+          <material><ambient>0.3 0.4 0.5 1</ambient><diffuse>0.3 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= PIÈCE 1 (OUEST) : ZONE DE DÉPART (COIN VERT LIBRE À -4.5, -3.8) ================= -->
+    <!-- Table de travail au Nord -->
+    <model name="table_office">
+      <static>true</static>
+      <pose>-4.0 3.2 0.4 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.6 0.8 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.6 0.8 0.8</size></box></geometry>
+          <material><ambient>0.4 0.25 0.15 1</ambient><diffuse>0.5 0.3 0.2 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Chaise de bureau -->
+    <model name="chair_office">
+      <static>true</static>
+      <pose>-4.0 2.4 0.35 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.5 0.5 0.7</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.5 0.5 0.7</size></box></geometry>
+          <material><ambient>0.2 0.2 0.2 1</ambient><diffuse>0.2 0.2 0.2 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Bibliothèque le long du mur Nord-Ouest -->
+    <model name="bookshelf_west">
+      <static>true</static>
+      <pose>-5.8 2.0 0.9 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.4 1.8 1.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.4 1.8 1.8</size></box></geometry>
+          <material><ambient>0.3 0.2 0.1 1</ambient><diffuse>0.4 0.25 0.15 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Canapé le long du mur Ouest -->
+    <model name="couch">
+      <static>true</static>
+      <pose>-5.4 -1.2 0.3 0 0 1.5707963</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.8 1.8 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.8 1.8 0.6</size></box></geometry>
+          <material><ambient>0.15 0.35 0.25 1</ambient><diffuse>0.2 0.5 0.35 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= COULOIR CENTRAL : NOUVEAUX OBJETS D'OBSTACLES ================= -->
+    <!-- Baril métallique bleu -->
+    <model name="corridor_barrel_blue">
+      <static>true</static>
+      <pose>0.8 0.4 0.4 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.25</radius><length>0.8</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.25</radius><length>0.8</length></cylinder></geometry>
+          <material><ambient>0.1 0.3 0.7 1</ambient><diffuse>0.1 0.4 0.8 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Baril métallique jaune -->
+    <model name="corridor_barrel_yellow">
+      <static>true</static>
+      <pose>-0.8 -0.4 0.4 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><cylinder><radius>0.25</radius><length>0.8</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.25</radius><length>0.8</length></cylinder></geometry>
+          <material><ambient>0.8 0.7 0.1 1</ambient><diffuse>0.9 0.8 0.1 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Barrière de chantier orange -->
+    <model name="corridor_barrier_1">
+      <static>true</static>
+      <pose>-0.7 3.5 0.35 0 0 0.4</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.2 1.2 0.7</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.2 1.2 0.7</size></box></geometry>
+          <material><ambient>0.9 0.4 0.0 1</ambient><diffuse>1.0 0.5 0.0 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Caisse de fret dans le couloir Sud -->
+    <model name="corridor_box_1">
+      <static>true</static>
+      <pose>0.7 -3.6 0.3 0 0 0.2</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.6 0.6 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.6 0.6 0.6</size></box></geometry>
+          <material><ambient>0.6 0.4 0.2 1</ambient><diffuse>0.7 0.5 0.25 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= PIÈCE 2 (SUD-EST) : ZONE DE STOCKAGE COMPLEXE ================= -->
+    <!-- Étagères 1 -->
+    <model name="shelf_rack_1">
+      <static>true</static>
+      <pose>4.2 -4.4 0.9 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>3.0 0.5 1.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>3.0 0.5 1.8</size></box></geometry>
+          <material><ambient>0.2 0.3 0.4 1</ambient><diffuse>0.3 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Étagères 2 -->
+    <model name="shelf_rack_2">
+      <static>true</static>
+      <pose>5.5 -2.2 0.9 0 0 1.5707963</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>2.6 0.5 1.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>2.6 0.5 1.8</size></box></geometry>
+          <material><ambient>0.2 0.3 0.4 1</ambient><diffuse>0.3 0.4 0.5 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Pile de caisses 1 -->
+    <model name="crate_stack_1">
+      <static>true</static>
+      <pose>3.2 -2.0 0.4 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.8 0.8 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.8 0.8 0.8</size></box></geometry>
+          <material><ambient>0.7 0.4 0.15 1</ambient><diffuse>0.8 0.5 0.2 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Pile de caisses 2 -->
+    <model name="crate_stack_2">
+      <static>true</static>
+      <pose>4.4 -1.8 0.3 0 0 0.3</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.6 0.6 0.6</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.6 0.6 0.6</size></box></geometry>
+          <material><ambient>0.2 0.5 0.7 1</ambient><diffuse>0.25 0.6 0.8 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Palette en bois au sol -->
+    <model name="wooden_pallet">
+      <static>true</static>
+      <pose>3.2 -3.4 0.08 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>1.2 0.8 0.16</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>1.2 0.8 0.16</size></box></geometry>
+          <material><ambient>0.5 0.35 0.2 1</ambient><diffuse>0.6 0.45 0.25 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- ================= PIÈCE 3 (NORD-EST) : SALLE DE L'OBJECTIF ROUGE (AUCUN OBSTACLE DANS LA ZONE ROUGE) ================= -->
+    <!-- Petit casier rangé contre le mur Sud du labo (très loin du coin rouge à 4.5, 3.5) -->
+    <model name="lab_cabinet">
+      <static>true</static>
+      <pose>3.2 0.6 0.4 0 0 0</pose>
+      <link name="link">
+        <collision name="c"><geometry><box><size>0.6 0.5 0.8</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.6 0.5 0.8</size></box></geometry>
+          <material><ambient>0.3 0.3 0.35 1</ambient><diffuse>0.4 0.4 0.45 1</diffuse></material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- Tout le reste de la pièce Nord-Est est 100% dégagé pour l'accès direct et sans collision au cercle rouge (4.5, 3.5) -->
+
+  </world>
+</sdf>

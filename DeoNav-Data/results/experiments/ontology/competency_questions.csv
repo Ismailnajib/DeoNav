@@ -1,0 +1,19 @@
+id,question,env,answers,expected,match,example
+CQ1,"Which rules apply to a given place, with their type and authority?",S,4,4,True,"S-11: S-N01, S-N03, S-N06, S-N08"
+CQ1,"Which rules apply to a given place, with their type and authority?",M,4,4,True,"M-13: M-N11, M-N12, M-N13, M-N23"
+CQ1,"Which rules apply to a given place, with their type and authority?",C,6,6,True,"F-03: C-N06, C-N10, C-N11, C-N12, C-N13, C-N52"
+CQ2,"Which gates and passages can be closed, which rules close them, and does a state or a schedule trigger it?",S,2,2,True,"2 gates or passages, 2 closing rules"
+CQ2,"Which gates and passages can be closed, which rules close them, and does a state or a schedule trigger it?",M,4,4,True,"4 gates or passages, 4 closing rules"
+CQ2,"Which gates and passages can be closed, which rules close them, and does a state or a schedule trigger it?",C,10,10,True,"8 gates or passages, 10 closing rules"
+CQ3,"Which rules are exceptions to which rules, directly or through other exceptions?",S,1,1,True,1 pairs
+CQ3,"Which rules are exceptions to which rules, directly or through other exceptions?",M,7,7,True,7 pairs
+CQ3,"Which rules are exceptions to which rules, directly or through other exceptions?",C,11,11,True,11 pairs
+CQ4,"Which rules are addressed to a role, directly or through one of its parent roles?",S,1,1,True,Staff: S-N03
+CQ4,"Which rules are addressed to a role, directly or through one of its parent roles?",M,7,7,True,"Admin: M-N02, M-N03, M-N04, M-N07, M-N10, M-N12, M-N16"
+CQ4,"Which rules are addressed to a role, directly or through one of its parent roles?",C,6,6,True,"TrainedOperator: C-N08, C-N09, C-N11, C-N14, C-N31, C-N32"
+CQ5,"Which rules depend on a state observed by the LiDAR, and with which value?",S,2,2,True,2 rules
+CQ5,"Which rules depend on a state observed by the LiDAR, and with which value?",M,5,5,True,5 rules
+CQ5,"Which rules depend on a state observed by the LiDAR, and with which value?",C,8,8,True,8 rules
+CQ6,Which restricted rooms are opened to a role by a permission declared as an exception?,S,1,1,True,S-07
+CQ6,Which restricted rooms are opened to a role by a permission declared as an exception?,M,3,3,True,"M-10, M-11, M-37"
+CQ6,Which restricted rooms are opened to a role by a permission declared as an exception?,C,10,10,True,"A-13, A-14, A-16, B-21, B-22, B-31, F-02, F-03, F-09"

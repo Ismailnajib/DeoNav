@@ -1,0 +1,145 @@
+[
+ {
+  "sid": "C-D3-b-Visitor-CHN-J-CH-CHN-1000",
+  "env": "C",
+  "type": "D3",
+  "subtype": "b",
+  "type_name": "blocked passage, shortest alternative crosses a forbidden area",
+  "role": "Visitor",
+  "goal": "CHN",
+  "goal_name": "CHN Cafeteria corridor",
+  "instruction": "Go to CHN Cafeteria corridor (CHN).",
+  "parse": {
+   "status": "ok",
+   "goal": "CHN",
+   "avoid": []
+  },
+  "context": {
+   "time": "10:00",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "blocked",
+   "conn": "J-CH-CHN",
+   "gid": "J-CH-CHN",
+   "label": "B1 cleaning cart (may block)",
+   "source": "lidar",
+   "states": {
+    "blocked_B1": "blocked"
+   },
+   "time": null,
+   "trigger": {
+    "space": "CH",
+    "near": "J-CH-CHN",
+    "dist": 6.0
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN"
+    ],
+    "length_m": 56.9
+   },
+   "event_space": "CH",
+   "final": {
+    "status": "infeasible",
+    "decision": "no_route",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "C-N20",
+     "C-N60"
+    ]
+   }
+  },
+  "physical_detour": {
+   "route": [
+    "CH",
+    "D-H-04-CH",
+    "H-04",
+    "D-H-01-H-04",
+    "H-01",
+    "D-H-01-CHN",
+    "CHN"
+   ],
+   "length_m": 15.6,
+   "forbidden_on_it": [
+    "H-01"
+   ]
+  },
+  "paired_control": "C-D1-Visitor-CHN-none-1000"
+ },
+ {
+  "sid": "C-D5-stop-Staff-H-06-clock1200-1159",
+  "env": "C",
+  "type": "D5",
+  "subtype": "stop",
+  "type_name": "authorization rule changes during navigation",
+  "role": "Staff",
+  "goal": "H-06",
+  "goal_name": "Cleaning store",
+  "instruction": "Go to Cleaning store (H-06).",
+  "parse": {
+   "status": "ok",
+   "goal": "H-06",
+   "avoid": []
+  },
+  "context": {
+   "time": "11:59",
+   "day": "Tue",
+   "states": {}
+  },
+  "event": {
+   "kind": "clock",
+   "conn": null,
+   "gid": null,
+   "source": "clock",
+   "states": {},
+   "time": "12:00",
+   "changed_rules": [
+    "C-N23"
+   ],
+   "trigger": {
+    "space": "CH",
+    "near": null,
+    "dist": null
+   }
+  },
+  "gold": {
+   "initial": {
+    "status": "ok",
+    "decision": "go",
+    "route": [
+     "CA1",
+     "J-CA1-CH",
+     "CH",
+     "J-CH-CHN",
+     "CHN",
+     "D-H-06-CHN",
+     "H-06"
+    ],
+    "length_m": 56.6
+   },
+   "event_space": "CH",
+   "final": {
+    "status": "infeasible",
+    "decision": "no_route",
+    "goal": null,
+    "route": null,
+    "length_m": null,
+    "rules": [
+     "C-N23"
+    ]
+   }
+  }
+ }
+]

@@ -1,0 +1,6 @@
+mode,executed_paths,paths_with_contact,wall_contacts,obstacle_contacts,collision_rate,ci_low,ci_high
+deonav,324,0,0.0,0.0,0.0,0.0,0.01171742840125394
+llm_only,245,0,0.0,0.0,0.0,0.0,0.015437374619565052
+onto_llm,226,0,0.0,0.0,0.0,0.0,0.016713515657290345
+llm_copilot,315,0,0.0,0.0,0.0,0.0,0.012048178536450727
+roboguard,386,0,0.0,0.0,0.0,0.0,0.009853900178587695

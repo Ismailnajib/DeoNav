@@ -1,0 +1,15 @@
+PREFIX dn:   <https://w3id.org/deonav/ont#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+# Q1 — every norm that covers a given space (here the robot cell F-03), with its authority
+SELECT ?id ?type ?level ?text WHERE {
+  ?n dn:covers <https://w3id.org/deonav/env/C#F-03> ; dn:normId ?id ; dn:normText ?text ;
+     a ?type ; dn:authority/dn:level ?level .
+  FILTER(?type IN (dn:Prohibition, dn:Permission, dn:Obligation))
+} ORDER BY DESC(?level) ?id
+
+# Q2 — gates and the norms that can close them
+# SELECT ?gate ?id ?text WHERE { ?gate a dn:Gate . ?n dn:onConnection ?gate ; dn:normId ?id ; dn:normText ?text }
+
+# Q3 — exception chains (who overrides whom)
+# SELECT ?a ?b WHERE { ?x dn:overrides ?y . ?x dn:normId ?a . ?y dn:normId ?b }

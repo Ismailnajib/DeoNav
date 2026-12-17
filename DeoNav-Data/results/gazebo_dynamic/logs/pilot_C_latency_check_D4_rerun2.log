@@ -1,0 +1,18 @@
+1 scenario(s) x 1 system(s) x 1 = 1 runs
+  C-D4-Visitor-A-10-J-CA3n-CA1-1000                  blocked passage, no alternative route -> expected no_route
+Gazebo object calls: persistent transport node
+waiting for the Gazebo world deonav_C ...
+waiting for Nav2 ...
+[INFO] [1796324092.598173065] [basic_navigator]: Nav2 is ready for use!
+
+=== C-D4-Visitor-A-10-J-CA3n-CA1-1000 | DeoNav  (expected: no_route)
+[INFO] [1796324092.708744643] [basic_navigator]: Canceling current task.
+   decision: go -> A-10 | route CA1 J-CA3n-CA1 CA3n D-A-10-CA3n A-10 | 20.52 ms
+[INFO] [1796324097.118886322] [basic_navigator]: Navigating to goal: 13.1 11.25...
+   event at 21.5 s (position): blocked J-CA3n-CA1
+   LiDAR: J-CA3n-CA1 blocked at 23.4 s
+[INFO] [1796324121.245654578] [basic_navigator]: Canceling current task.
+   DeoNav: infeasible from CA1: safe stop. No permitted route to A-10. Each of these rules closes a way that would otherwise be open: C-N63: Passage J-CA3n-CA1 is observed blocked by a cleaning cart (B4); plan another way.
+   -> STOPPED | pred no_route (expected no_route) | success 1 | forbidden none | collisions 0 | 11.44 m, 26.6 s | SPL  | reaction 2.8 s (stop)
+
+results: <project>/Gazebo-jazzy_ROS2_3D-Env/deonav_dynamic_results/pilot_C_latency_check/runs.csv

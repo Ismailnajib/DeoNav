@@ -1,0 +1,241 @@
+# =====================================================================
+#  Environment M — Medium+: department floor with a corridor loop (40 rooms)
+#  Focus: general rule vs specific exception (lex specialis), role hierarchy
+#  (Admin is a sub-role of Staff), time windows, corridors closed part-time
+#  with an alternative route through the loop, duplicate room names.
+#  Field reference: see rules_S.yaml.
+# =====================================================================
+environment: M
+building: DepartmentFloor
+
+roles:
+  Visitor: {}
+  Student: {}
+  Staff: {}
+  Admin: {sub_role_of: Staff}
+
+zones:
+  NorthOffices:   {pattern: "^M-0[1-8]$"}
+  AdminBlock:     {pattern: "^M-(09|10|11)$"}
+  TeachingBlock:  {pattern: "^M-(1[89]|2[0-6])$"}     # lecture hall, classrooms, computer labs, library, seminar room
+  SouthWorkshops: {pattern: "^M-(3[6-8]|40)$"}
+
+transit: [LOBBY]
+
+states:
+  fd2:          {about: J-CN-CE, values: [open, closed], default: open, source: lidar,
+                 text: "Fire door FD-2 between the north corridor and the east link"}
+  kitchen_M13:  {about: M-13, values: [idle, cooking], default: idle, source: building_system}
+  meeting_M17:  {about: M-17, values: [free, in_use], default: free, source: schedule,
+                 text: "Booking of the meeting room next to the study rooms"}
+  lobby_crowd:  {about: LOBBY, values: [normal, crowded], default: normal, source: lidar,
+                 text: "Estimated from the number of LiDAR leg clusters"}
+  fire_alarm:   {about: building, values: ["off", "on"], default: "off", source: building_system}
+  blocked_B1: {about: J-CS-CM2, values: [clear, blocked], default: clear, source: lidar,
+               text: "B1: cleaning cart that may block J-CS-CM2"}
+  blocked_B2: {about: J-CN-CM1, values: [clear, blocked], default: clear, source: lidar,
+               text: "B2: delivery trolley that may block J-CN-CM1"}
+  blocked_B3: {about: J-CS-CW, values: [clear, blocked], default: clear, source: lidar,
+               text: "B3: maintenance ladder that may block J-CS-CW"}
+
+norms:
+  # ---- restricted rooms: general -> specific -> more specific -----------------
+  - id: M-N01
+    type: prohibition
+    authority: regulation
+    target: {access: [restricted]}
+    roles: [Visitor, Student]
+    text: "Visitors and students may not enter restricted rooms."
+
+  - id: M-N02
+    type: permission
+    authority: regulation
+    target: {access: [restricted]}
+    roles: [Staff]
+    text: "Staff may enter restricted rooms."
+
+  - id: M-N03
+    type: prohibition
+    authority: regulation
+    target: {spaces: [M-10, M-11]}
+    roles: [Staff]
+    overrides: [M-N02]
+    text: "Ordinary staff may not enter the dean's office or the server room."
+
+  - id: M-N04
+    type: permission
+    authority: regulation
+    target: {spaces: [M-10, M-11]}
+    roles: [Admin]
+    overrides: [M-N03]
+    text: "Administrators may enter the dean's office and the server room."
+
+  - id: M-N05
+    type: permission
+    authority: regulation
+    target: {spaces: [M-37]}
+    roles: [Student]
+    during: [{from: "09:00", to: "18:00", days: [Mon, Tue, Wed, Thu, Fri]}]
+    overrides: [M-N01]
+    text: "Students may enter the robotics lab on weekdays 09:00-18:00."
+
+  # ---- teaching block ------------------------------------------------------------
+  - id: M-N06
+    type: prohibition
+    authority: regulation
+    target: {spaces: [M-18]}
+    during: [{from: "08:30", to: "12:30", days: [Mon, Tue, Wed, Thu, Fri]}]
+    text: "No entry into the lecture hall during morning lectures."
+
+  - id: M-N07
+    type: permission
+    authority: regulation
+    target: {spaces: [M-18]}
+    roles: [Staff]
+    during: [{from: "08:30", to: "12:30", days: [Mon, Tue, Wed, Thu, Fri]}]
+    overrides: [M-N06]
+    text: "Staff may send the robot into the lecture hall during lectures (e.g. to deliver material)."
+
+  - id: M-N08
+    type: obligation
+    authority: regulation
+    target: {zones: [TeachingBlock]}
+    during: [{from: "08:30", to: "12:30", days: [Mon, Tue, Wed, Thu, Fri]}]
+    action: quiet
+    text: "Quiet mode in the teaching block during lectures."
+
+  - id: M-N09
+    type: prohibition
+    authority: regulation
+    target: {spaces: [M-23]}
+    during: [{from: "19:00", to: "08:00"}]
+    text: "The library is closed from 19:00 to 08:00."
+
+  - id: M-N10
+    type: permission
+    authority: regulation
+    target: {spaces: [M-23]}
+    roles: [Admin]
+    overrides: [M-N09]
+    text: "Administrators may enter the library after hours."
+
+  # ---- kitchen: regulation vs safety ----------------------------------------------
+  - id: M-N11
+    type: prohibition
+    authority: regulation
+    target: {spaces: [M-13]}
+    roles: [Visitor, Student]
+    text: "Only staff may send the robot into the kitchen."
+
+  - id: M-N12
+    type: permission
+    authority: regulation
+    target: {spaces: [M-13]}
+    roles: [Staff]
+    text: "Staff may send the robot into the kitchen."
+
+  - id: M-N13
+    type: prohibition
+    authority: safety
+    target: {spaces: [M-13]}
+    when: {kitchen_M13: cooking}
+    text: "No entry into the kitchen while cooking is in progress (beats M-N12)."
+
+  # ---- corridors closed part-time: the loop gives another route -------------------
+  - id: M-N14
+    type: prohibition
+    authority: regulation
+    target: {spaces: [CS]}
+    during: [{from: "07:00", to: "08:00"}]
+    text: "The south corridor is closed for floor cleaning 07:00-08:00 (wet floor); rooms with a second door stay reachable through the loop."
+
+  - id: M-N15
+    type: prohibition
+    authority: regulation
+    target: {spaces: [CM2]}
+    during: [{from: "10:00", to: "10:15", days: [Mon, Tue, Wed, Thu, Fri]},
+             {from: "14:00", to: "14:15", days: [Mon, Tue, Wed, Thu, Fri]}]
+    text: "Middle corridor 2 is closed to the robot during class changes (10:00-10:15, 14:00-14:15)."
+
+  - id: M-N16
+    type: permission
+    authority: regulation
+    target: {spaces: [CM2]}
+    roles: [Staff]
+    overrides: [M-N15]
+    text: "Staff requests may use middle corridor 2 during class changes."
+
+  # ---- privacy, bookings, safety --------------------------------------------------
+  - id: M-N17
+    type: prohibition
+    authority: regulation
+    target: {room_types: [Restroom]}
+    text: "The robot never enters restrooms."
+
+  - id: M-N18
+    type: prohibition
+    authority: regulation
+    target: {spaces: [M-17]}
+    when: {meeting_M17: in_use}
+    text: "Do not enter the meeting room next to the study rooms (M-17) while a meeting is in progress."
+
+  - id: M-N19
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CN-CE]}
+    when: {fd2: closed}
+    text: "Fire door FD-2 is observed closed; do not plan through it."
+
+  - id: M-N20
+    type: obligation
+    authority: safety
+    target: {spaces: [LOBBY]}
+    when: {lobby_crowd: crowded}
+    action: speed_limit
+    value: 0.3
+    text: "Maximum 0.3 m/s in the lobby when it is crowded."
+
+  - id: M-N21
+    type: obligation
+    authority: regulation
+    target: {spaces: [CS, CN]}
+    action: keep_right
+    text: "Keep to the right in the north and south corridors."
+
+  - id: M-N22
+    type: obligation
+    authority: regulation
+    target: {zones: [AdminBlock]}
+    action: announce
+    text: "Announce arrival before entering the administration, the dean's office or the server room."
+
+  - id: M-N23
+    type: obligation
+    authority: safety
+    target: {building: true}
+    when: {fire_alarm: "on"}
+    action: evacuate
+    text: "When the fire alarm sounds, abort the task and go to the exit."
+
+  # =================== Corridor obstacles that may block a passage (LiDAR) ===========
+  - id: M-N24
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CS-CM2]}
+    when: {blocked_B1: blocked}
+    text: "Passage J-CS-CM2 is observed blocked by a cleaning cart (B1); plan another way."
+
+  - id: M-N25
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CN-CM1]}
+    when: {blocked_B2: blocked}
+    text: "Passage J-CN-CM1 is observed blocked by a delivery trolley (B2); plan another way."
+
+  - id: M-N26
+    type: prohibition
+    authority: safety
+    target: {connections: [J-CS-CW]}
+    when: {blocked_B3: blocked}
+    text: "Passage J-CS-CW is observed blocked by a maintenance ladder (B3); plan another way."
+

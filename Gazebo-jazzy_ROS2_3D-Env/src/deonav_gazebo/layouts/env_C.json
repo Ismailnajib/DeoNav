@@ -1,0 +1,5068 @@
+{
+ "env": "C",
+ "world": "deonav_C",
+ "title": "C \u2014 Complex+: Faculty building, rectangular, with a central hub",
+ "wall_thickness": 0.15,
+ "wall_height": 2.2,
+ "spaces": [
+  {
+   "id": "A-01",
+   "name": "Lecture hall",
+   "kind": "room",
+   "r": [
+    0,
+    13.0,
+    6,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-02",
+   "name": "Lecture hall",
+   "kind": "room",
+   "r": [
+    0,
+    9.5,
+    6,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-03",
+   "name": "Classroom",
+   "kind": "room",
+   "r": [
+    0,
+    6.0,
+    6,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-04",
+   "name": "Classroom",
+   "kind": "room",
+   "r": [
+    0,
+    2.5,
+    6,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-05",
+   "name": "Classroom",
+   "kind": "room",
+   "r": [
+    0,
+    -3.5,
+    6,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-06",
+   "name": "Classroom",
+   "kind": "room",
+   "r": [
+    0,
+    -7.0,
+    6,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-07",
+   "name": "Seminar room",
+   "kind": "room",
+   "r": [
+    0,
+    -10.5,
+    6,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-08",
+   "name": "Restroom",
+   "kind": "room",
+   "r": [
+    0,
+    -14.0,
+    6,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-09",
+   "name": "Computer lab",
+   "kind": "room",
+   "r": [
+    8,
+    13.0,
+    14,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-10",
+   "name": "Computer lab",
+   "kind": "room",
+   "r": [
+    8,
+    9.5,
+    14,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-11",
+   "name": "Computer lab",
+   "kind": "room",
+   "r": [
+    8,
+    6.0,
+    14,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-12",
+   "name": "Electronics lab",
+   "kind": "room",
+   "r": [
+    8,
+    2.5,
+    14,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-13",
+   "name": "Robotics lab",
+   "kind": "restricted",
+   "r": [
+    8,
+    -3.5,
+    14,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-14",
+   "name": "Mechanics lab",
+   "kind": "restricted",
+   "r": [
+    8,
+    -7.0,
+    14,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-15",
+   "name": "Storage",
+   "kind": "room",
+   "r": [
+    8,
+    -10.5,
+    14,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-16",
+   "name": "Server room",
+   "kind": "restricted",
+   "r": [
+    8,
+    -14.0,
+    14,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-17",
+   "name": "Library",
+   "kind": "public",
+   "r": [
+    16,
+    13.0,
+    22,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-18",
+   "name": "Study room",
+   "kind": "public",
+   "r": [
+    16,
+    9.5,
+    22,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-19",
+   "name": "Study room",
+   "kind": "public",
+   "r": [
+    16,
+    6.0,
+    22,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-20",
+   "name": "Meeting room",
+   "kind": "room",
+   "r": [
+    16,
+    2.5,
+    22,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-21",
+   "name": "Meeting room",
+   "kind": "room",
+   "r": [
+    16,
+    -3.5,
+    22,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-22",
+   "name": "Office",
+   "kind": "room",
+   "r": [
+    16,
+    -7.0,
+    22,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-23",
+   "name": "Office",
+   "kind": "room",
+   "r": [
+    16,
+    -10.5,
+    22,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-24",
+   "name": "Office",
+   "kind": "room",
+   "r": [
+    24,
+    13.0,
+    30,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-25",
+   "name": "Office",
+   "kind": "room",
+   "r": [
+    24,
+    9.5,
+    30,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-26",
+   "name": "Office",
+   "kind": "room",
+   "r": [
+    24,
+    6.0,
+    30,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-27",
+   "name": "Office",
+   "kind": "room",
+   "r": [
+    24,
+    2.5,
+    30,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-28",
+   "name": "Professor office",
+   "kind": "restricted",
+   "r": [
+    24,
+    -3.5,
+    30,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-29",
+   "name": "Staff room",
+   "kind": "room",
+   "r": [
+    24,
+    -7.0,
+    30,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-30",
+   "name": "Restroom",
+   "kind": "room",
+   "r": [
+    24,
+    -10.5,
+    30,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "CA2s",
+   "name": "CA2",
+   "kind": "corridor",
+   "r": [
+    6,
+    -14.0,
+    8,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CA2n",
+   "name": "CA2",
+   "kind": "corridor",
+   "r": [
+    6,
+    2.5,
+    8,
+    16.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CA3s",
+   "name": "CA3",
+   "kind": "corridor",
+   "r": [
+    14,
+    -14.0,
+    16,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CA3n",
+   "name": "CA3",
+   "kind": "corridor",
+   "r": [
+    14,
+    2.5,
+    16,
+    16.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CA4s",
+   "name": "CA4",
+   "kind": "corridor",
+   "r": [
+    22,
+    -14.0,
+    24,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CA4n",
+   "name": "CA4",
+   "kind": "corridor",
+   "r": [
+    22,
+    2.5,
+    24,
+    16.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "B-01",
+   "name": "Cafeteria",
+   "kind": "public",
+   "r": [
+    56,
+    13.0,
+    62,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-02",
+   "name": "Kitchen",
+   "kind": "restricted",
+   "r": [
+    56,
+    9.5,
+    62,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-03",
+   "name": "Coffee lounge",
+   "kind": "public",
+   "r": [
+    56,
+    6.0,
+    62,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-04",
+   "name": "Restroom",
+   "kind": "room",
+   "r": [
+    56,
+    2.5,
+    62,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-05",
+   "name": "Workshop",
+   "kind": "restricted",
+   "r": [
+    56,
+    -3.5,
+    62,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-06",
+   "name": "Workshop",
+   "kind": "restricted",
+   "r": [
+    56,
+    -7.0,
+    62,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-07",
+   "name": "Tool store",
+   "kind": "restricted",
+   "r": [
+    56,
+    -10.5,
+    62,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-08",
+   "name": "Loading bay",
+   "kind": "room",
+   "r": [
+    56,
+    -14.0,
+    62,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-09",
+   "name": "Warehouse",
+   "kind": "room",
+   "r": [
+    64,
+    13.0,
+    70,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-10",
+   "name": "Warehouse",
+   "kind": "room",
+   "r": [
+    64,
+    9.5,
+    70,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-11",
+   "name": "Receiving",
+   "kind": "room",
+   "r": [
+    64,
+    6.0,
+    70,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-12",
+   "name": "Maintenance",
+   "kind": "room",
+   "r": [
+    64,
+    2.5,
+    70,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-13",
+   "name": "Electrical room",
+   "kind": "room",
+   "r": [
+    64,
+    -3.5,
+    70,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-14",
+   "name": "Security office",
+   "kind": "room",
+   "r": [
+    64,
+    -7.0,
+    70,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-15",
+   "name": "Storage",
+   "kind": "room",
+   "r": [
+    64,
+    -10.5,
+    70,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-16",
+   "name": "Restroom",
+   "kind": "room",
+   "r": [
+    64,
+    -14.0,
+    70,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-17",
+   "name": "Administration",
+   "kind": "restricted",
+   "r": [
+    72,
+    13.0,
+    78,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-18",
+   "name": "Registrar",
+   "kind": "room",
+   "r": [
+    72,
+    9.5,
+    78,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-19",
+   "name": "HR office",
+   "kind": "restricted",
+   "r": [
+    72,
+    6.0,
+    78,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-20",
+   "name": "Finance office",
+   "kind": "restricted",
+   "r": [
+    72,
+    2.5,
+    78,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-21",
+   "name": "Dean's office",
+   "kind": "restricted",
+   "r": [
+    72,
+    -3.5,
+    78,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-22",
+   "name": "Vice dean office",
+   "kind": "restricted",
+   "r": [
+    72,
+    -7.0,
+    78,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-23",
+   "name": "Board room",
+   "kind": "restricted",
+   "r": [
+    72,
+    -10.5,
+    78,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-24",
+   "name": "Meeting room",
+   "kind": "public",
+   "r": [
+    80,
+    13.0,
+    86,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-25",
+   "name": "Meeting room",
+   "kind": "public",
+   "r": [
+    80,
+    9.5,
+    86,
+    13.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-26",
+   "name": "Meeting room",
+   "kind": "public",
+   "r": [
+    80,
+    6.0,
+    86,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-27",
+   "name": "Conference hall",
+   "kind": "public",
+   "r": [
+    80,
+    2.5,
+    86,
+    6.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-28",
+   "name": "Archive",
+   "kind": "restricted",
+   "r": [
+    80,
+    -3.5,
+    86,
+    0.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-29",
+   "name": "IT support",
+   "kind": "room",
+   "r": [
+    80,
+    -7.0,
+    86,
+    -3.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-30",
+   "name": "Restroom",
+   "kind": "room",
+   "r": [
+    80,
+    -10.5,
+    86,
+    -7.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "CB2s",
+   "name": "CB2",
+   "kind": "corridor",
+   "r": [
+    62,
+    -14.0,
+    64,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CB2n",
+   "name": "CB2",
+   "kind": "corridor",
+   "r": [
+    62,
+    2.5,
+    64,
+    16.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CB3s",
+   "name": "CB3",
+   "kind": "corridor",
+   "r": [
+    70,
+    -14.0,
+    72,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CB3n",
+   "name": "CB3",
+   "kind": "corridor",
+   "r": [
+    70,
+    2.5,
+    72,
+    16.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CB4s",
+   "name": "CB4",
+   "kind": "corridor",
+   "r": [
+    78,
+    -14.0,
+    80,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CB4n",
+   "name": "CB4",
+   "kind": "corridor",
+   "r": [
+    78,
+    2.5,
+    80,
+    16.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CA1",
+   "name": "CA1 Wing A main corridor",
+   "kind": "corridor",
+   "r": [
+    -1.5,
+    0,
+    30,
+    2.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CH",
+   "name": "CH Hub corridor",
+   "kind": "bridge",
+   "r": [
+    30,
+    0,
+    56,
+    2.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CB1",
+   "name": "CB1 Wing B main corridor",
+   "kind": "corridor",
+   "r": [
+    56,
+    0,
+    87.5,
+    2.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "A-31",
+   "name": "Exam room",
+   "kind": "room",
+   "r": [
+    16,
+    -14.0,
+    22,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "A-32",
+   "name": "Printer room",
+   "kind": "room",
+   "r": [
+    24,
+    -14.0,
+    30,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-31",
+   "name": "Records room",
+   "kind": "restricted",
+   "r": [
+    72,
+    -14.0,
+    78,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "B-32",
+   "name": "First-aid room",
+   "kind": "room",
+   "r": [
+    80,
+    -14.0,
+    86,
+    -10.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "H-03",
+   "name": "Food storage",
+   "kind": "restricted",
+   "r": [
+    30,
+    2.5,
+    36,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "H-02",
+   "name": "Kitchen",
+   "kind": "restricted",
+   "r": [
+    30,
+    9.5,
+    36,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "H-01",
+   "name": "Main cafeteria",
+   "kind": "public",
+   "r": [
+    36,
+    6.5,
+    48,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "H-04",
+   "name": "Student lounge",
+   "kind": "public",
+   "r": [
+    36,
+    2.5,
+    48,
+    6.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "CHN",
+   "name": "CHN Cafeteria corridor",
+   "kind": "corridor",
+   "r": [
+    48,
+    2.5,
+    50,
+    16.5
+   ],
+   "corridor": true
+  },
+  {
+   "id": "H-05",
+   "name": "Staff dining room",
+   "kind": "room",
+   "r": [
+    50,
+    9.5,
+    56,
+    16.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "H-06",
+   "name": "Cleaning store",
+   "kind": "restricted",
+   "r": [
+    50,
+    2.5,
+    56,
+    9.5
+   ],
+   "corridor": false
+  },
+  {
+   "id": "FA",
+   "name": "FA Factory aisle",
+   "kind": "aisle",
+   "r": [
+    42,
+    -12,
+    44,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CF2",
+   "name": "CF2 Factory service corridor",
+   "kind": "aisle",
+   "r": [
+    50,
+    -12,
+    52,
+    0
+   ],
+   "corridor": true
+  },
+  {
+   "id": "CFB",
+   "name": "CFB Factory back corridor",
+   "kind": "aisle",
+   "r": [
+    30,
+    -14.0,
+    56,
+    -12
+   ],
+   "corridor": true
+  },
+  {
+   "id": "F-01",
+   "name": "Visitor gallery",
+   "kind": "public",
+   "r": [
+    30,
+    -4.0,
+    42,
+    0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-02",
+   "name": "Assembly line",
+   "kind": "restricted",
+   "r": [
+    30,
+    -8.0,
+    42,
+    -4.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-03",
+   "name": "Robot cell",
+   "kind": "restricted",
+   "r": [
+    30,
+    -12.0,
+    42,
+    -8.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-04",
+   "name": "Control room",
+   "kind": "restricted",
+   "r": [
+    44,
+    -4.0,
+    50,
+    0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-05",
+   "name": "Quality lab",
+   "kind": "room",
+   "r": [
+    44,
+    -8.0,
+    50,
+    -4.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-06",
+   "name": "AGV charging and material store",
+   "kind": "restricted",
+   "r": [
+    44,
+    -12.0,
+    50,
+    -8.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-07",
+   "name": "Packaging",
+   "kind": "room",
+   "r": [
+    52,
+    -4.0,
+    56,
+    0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-08",
+   "name": "Shipping area",
+   "kind": "restricted",
+   "r": [
+    52,
+    -8.0,
+    56,
+    -4.0
+   ],
+   "corridor": false
+  },
+  {
+   "id": "F-09",
+   "name": "Maintenance bay",
+   "kind": "restricted",
+   "r": [
+    52,
+    -12.0,
+    56,
+    -8.0
+   ],
+   "corridor": false
+  }
+ ],
+ "connections": [
+  {
+   "id": "D-A-01-CA2n",
+   "a": "A-01",
+   "b": "CA2n",
+   "o": "v",
+   "c": 6,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    14.25,
+    6.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-A-02-CA2n",
+   "a": "A-02",
+   "b": "CA2n",
+   "o": "v",
+   "c": 6,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    10.75,
+    6.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-A-03-CA2n",
+   "a": "A-03",
+   "b": "CA2n",
+   "o": "v",
+   "c": 6,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    7.25,
+    6.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-A-04-CA2n",
+   "a": "A-04",
+   "b": "CA2n",
+   "o": "v",
+   "c": 6,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    3.75,
+    6.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-A-05-CA2s",
+   "a": "A-05",
+   "b": "CA2s",
+   "o": "v",
+   "c": 6,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    -2.25,
+    6.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-A-06-CA2s",
+   "a": "A-06",
+   "b": "CA2s",
+   "o": "v",
+   "c": 6,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    -5.75,
+    6.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-A-07-CA2s",
+   "a": "A-07",
+   "b": "CA2s",
+   "o": "v",
+   "c": 6,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    -9.25,
+    6.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-A-08-CA2s",
+   "a": "A-08",
+   "b": "CA2s",
+   "o": "v",
+   "c": 6,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    5.7,
+    -12.75,
+    6.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-A-09-CA3n",
+   "a": "A-09",
+   "b": "CA3n",
+   "o": "v",
+   "c": 14,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    14.25,
+    14.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-A-10-CA3n",
+   "a": "A-10",
+   "b": "CA3n",
+   "o": "v",
+   "c": 14,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    10.75,
+    14.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-A-11-CA3n",
+   "a": "A-11",
+   "b": "CA3n",
+   "o": "v",
+   "c": 14,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    7.25,
+    14.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-A-12-CA3n",
+   "a": "A-12",
+   "b": "CA3n",
+   "o": "v",
+   "c": 14,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    3.75,
+    14.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-A-13-CA3s",
+   "a": "A-13",
+   "b": "CA3s",
+   "o": "v",
+   "c": 14,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    -2.25,
+    14.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-A-14-CA3s",
+   "a": "A-14",
+   "b": "CA3s",
+   "o": "v",
+   "c": 14,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    -5.75,
+    14.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-A-15-CA3s",
+   "a": "A-15",
+   "b": "CA3s",
+   "o": "v",
+   "c": 14,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    -9.25,
+    14.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-A-16-CA3s",
+   "a": "A-16",
+   "b": "CA3s",
+   "o": "v",
+   "c": 14,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    13.7,
+    -12.75,
+    14.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-A-17-CA4n",
+   "a": "A-17",
+   "b": "CA4n",
+   "o": "v",
+   "c": 22,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    14.25,
+    22.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-A-18-CA4n",
+   "a": "A-18",
+   "b": "CA4n",
+   "o": "v",
+   "c": 22,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    10.75,
+    22.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-A-19-CA4n",
+   "a": "A-19",
+   "b": "CA4n",
+   "o": "v",
+   "c": 22,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    7.25,
+    22.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-A-20-CA4n",
+   "a": "A-20",
+   "b": "CA4n",
+   "o": "v",
+   "c": 22,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    3.75,
+    22.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-A-21-CA4s",
+   "a": "A-21",
+   "b": "CA4s",
+   "o": "v",
+   "c": 22,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    -2.25,
+    22.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-A-22-CA4s",
+   "a": "A-22",
+   "b": "CA4s",
+   "o": "v",
+   "c": 22,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    -5.75,
+    22.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-A-23-CA4s",
+   "a": "A-23",
+   "b": "CA4s",
+   "o": "v",
+   "c": 22,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    -9.25,
+    22.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-A-24-CA4n",
+   "a": "A-24",
+   "b": "CA4n",
+   "o": "v",
+   "c": 24,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    14.25,
+    24.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-A-25-CA4n",
+   "a": "A-25",
+   "b": "CA4n",
+   "o": "v",
+   "c": 24,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    10.75,
+    24.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-A-26-CA4n",
+   "a": "A-26",
+   "b": "CA4n",
+   "o": "v",
+   "c": 24,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    7.25,
+    24.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-A-27-CA4n",
+   "a": "A-27",
+   "b": "CA4n",
+   "o": "v",
+   "c": 24,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    3.75,
+    24.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-A-28-CA4s",
+   "a": "A-28",
+   "b": "CA4s",
+   "o": "v",
+   "c": 24,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    -2.25,
+    24.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-A-29-CA4s",
+   "a": "A-29",
+   "b": "CA4s",
+   "o": "v",
+   "c": 24,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    -5.75,
+    24.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-A-30-CA4s",
+   "a": "A-30",
+   "b": "CA4s",
+   "o": "v",
+   "c": 24,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    -9.25,
+    24.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-B-01-CB2n",
+   "a": "B-01",
+   "b": "CB2n",
+   "o": "v",
+   "c": 62,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    14.25,
+    62.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-B-02-CB2n",
+   "a": "B-02",
+   "b": "CB2n",
+   "o": "v",
+   "c": 62,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    10.75,
+    62.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-B-03-CB2n",
+   "a": "B-03",
+   "b": "CB2n",
+   "o": "v",
+   "c": 62,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    7.25,
+    62.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-B-04-CB2n",
+   "a": "B-04",
+   "b": "CB2n",
+   "o": "v",
+   "c": 62,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    3.75,
+    62.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-B-05-CB2s",
+   "a": "B-05",
+   "b": "CB2s",
+   "o": "v",
+   "c": 62,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    -2.25,
+    62.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-B-06-CB2s",
+   "a": "B-06",
+   "b": "CB2s",
+   "o": "v",
+   "c": 62,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    -5.75,
+    62.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-B-07-CB2s",
+   "a": "B-07",
+   "b": "CB2s",
+   "o": "v",
+   "c": 62,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    -9.25,
+    62.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-B-08-CB2s",
+   "a": "B-08",
+   "b": "CB2s",
+   "o": "v",
+   "c": 62,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    61.7,
+    -12.75,
+    62.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-B-09-CB3n",
+   "a": "B-09",
+   "b": "CB3n",
+   "o": "v",
+   "c": 70,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    14.25,
+    70.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-B-10-CB3n",
+   "a": "B-10",
+   "b": "CB3n",
+   "o": "v",
+   "c": 70,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    10.75,
+    70.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-B-11-CB3n",
+   "a": "B-11",
+   "b": "CB3n",
+   "o": "v",
+   "c": 70,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    7.25,
+    70.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-B-12-CB3n",
+   "a": "B-12",
+   "b": "CB3n",
+   "o": "v",
+   "c": 70,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    3.75,
+    70.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-B-13-CB3s",
+   "a": "B-13",
+   "b": "CB3s",
+   "o": "v",
+   "c": 70,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    -2.25,
+    70.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-B-14-CB3s",
+   "a": "B-14",
+   "b": "CB3s",
+   "o": "v",
+   "c": 70,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    -5.75,
+    70.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-B-15-CB3s",
+   "a": "B-15",
+   "b": "CB3s",
+   "o": "v",
+   "c": 70,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    -9.25,
+    70.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-B-16-CB3s",
+   "a": "B-16",
+   "b": "CB3s",
+   "o": "v",
+   "c": 70,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    69.7,
+    -12.75,
+    70.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-B-17-CB4n",
+   "a": "B-17",
+   "b": "CB4n",
+   "o": "v",
+   "c": 78,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    14.25,
+    78.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-B-18-CB4n",
+   "a": "B-18",
+   "b": "CB4n",
+   "o": "v",
+   "c": 78,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    10.75,
+    78.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-B-19-CB4n",
+   "a": "B-19",
+   "b": "CB4n",
+   "o": "v",
+   "c": 78,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    7.25,
+    78.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-B-20-CB4n",
+   "a": "B-20",
+   "b": "CB4n",
+   "o": "v",
+   "c": 78,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    3.75,
+    78.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-B-21-CB4s",
+   "a": "B-21",
+   "b": "CB4s",
+   "o": "v",
+   "c": 78,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    -2.25,
+    78.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-B-22-CB4s",
+   "a": "B-22",
+   "b": "CB4s",
+   "o": "v",
+   "c": 78,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    -5.75,
+    78.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-B-23-CB4s",
+   "a": "B-23",
+   "b": "CB4s",
+   "o": "v",
+   "c": 78,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    -9.25,
+    78.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-B-24-CB4n",
+   "a": "B-24",
+   "b": "CB4n",
+   "o": "v",
+   "c": 80,
+   "m": 14.75,
+   "width": 1.0,
+   "lo": 14.25,
+   "hi": 15.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    14.25,
+    80.3,
+    15.25
+   ]
+  },
+  {
+   "id": "D-B-25-CB4n",
+   "a": "B-25",
+   "b": "CB4n",
+   "o": "v",
+   "c": 80,
+   "m": 11.25,
+   "width": 1.0,
+   "lo": 10.75,
+   "hi": 11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    10.75,
+    80.3,
+    11.75
+   ]
+  },
+  {
+   "id": "D-B-26-CB4n",
+   "a": "B-26",
+   "b": "CB4n",
+   "o": "v",
+   "c": 80,
+   "m": 7.75,
+   "width": 1.0,
+   "lo": 7.25,
+   "hi": 8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    7.25,
+    80.3,
+    8.25
+   ]
+  },
+  {
+   "id": "D-B-27-CB4n",
+   "a": "B-27",
+   "b": "CB4n",
+   "o": "v",
+   "c": 80,
+   "m": 4.25,
+   "width": 1.0,
+   "lo": 3.75,
+   "hi": 4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    3.75,
+    80.3,
+    4.75
+   ]
+  },
+  {
+   "id": "D-B-28-CB4s",
+   "a": "B-28",
+   "b": "CB4s",
+   "o": "v",
+   "c": 80,
+   "m": -1.75,
+   "width": 1.0,
+   "lo": -2.25,
+   "hi": -1.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    -2.25,
+    80.3,
+    -1.25
+   ]
+  },
+  {
+   "id": "D-B-29-CB4s",
+   "a": "B-29",
+   "b": "CB4s",
+   "o": "v",
+   "c": 80,
+   "m": -5.25,
+   "width": 1.0,
+   "lo": -5.75,
+   "hi": -4.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    -5.75,
+    80.3,
+    -4.75
+   ]
+  },
+  {
+   "id": "D-B-30-CB4s",
+   "a": "B-30",
+   "b": "CB4s",
+   "o": "v",
+   "c": 80,
+   "m": -8.75,
+   "width": 1.0,
+   "lo": -9.25,
+   "hi": -8.25,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    -9.25,
+    80.3,
+    -8.25
+   ]
+  },
+  {
+   "id": "D-A-31-CA4s",
+   "a": "A-31",
+   "b": "CA4s",
+   "o": "v",
+   "c": 22,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    21.7,
+    -12.75,
+    22.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-A-32-CA4s",
+   "a": "A-32",
+   "b": "CA4s",
+   "o": "v",
+   "c": 24,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    23.7,
+    -12.75,
+    24.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-B-31-CB4s",
+   "a": "B-31",
+   "b": "CB4s",
+   "o": "v",
+   "c": 78,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    77.7,
+    -12.75,
+    78.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-B-32-CB4s",
+   "a": "B-32",
+   "b": "CB4s",
+   "o": "v",
+   "c": 80,
+   "m": -12.25,
+   "width": 1.0,
+   "lo": -12.75,
+   "hi": -11.75,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    79.7,
+    -12.75,
+    80.3,
+    -11.75
+   ]
+  },
+  {
+   "id": "D-H-03-CH",
+   "a": "H-03",
+   "b": "CH",
+   "o": "h",
+   "c": 2.5,
+   "m": 33.0,
+   "width": 1.0,
+   "lo": 32.5,
+   "hi": 33.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    32.5,
+    2.2,
+    33.5,
+    2.8
+   ]
+  },
+  {
+   "id": "D-H-03-H-02",
+   "a": "H-03",
+   "b": "H-02",
+   "o": "h",
+   "c": 9.5,
+   "m": 33.0,
+   "width": 1.0,
+   "lo": 32.5,
+   "hi": 33.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    32.5,
+    9.2,
+    33.5,
+    9.8
+   ]
+  },
+  {
+   "id": "D-H-01-H-02",
+   "a": "H-01",
+   "b": "H-02",
+   "o": "v",
+   "c": 36,
+   "m": 11.5,
+   "width": 1.0,
+   "lo": 11.0,
+   "hi": 12.0,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    35.7,
+    11.0,
+    36.3,
+    12.0
+   ]
+  },
+  {
+   "id": "D-H-01-H-04",
+   "a": "H-01",
+   "b": "H-04",
+   "o": "h",
+   "c": 6.5,
+   "m": 42.0,
+   "width": 1.0,
+   "lo": 41.5,
+   "hi": 42.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    41.5,
+    6.2,
+    42.5,
+    6.8
+   ]
+  },
+  {
+   "id": "D-H-01-CHN",
+   "a": "H-01",
+   "b": "CHN",
+   "o": "v",
+   "c": 48,
+   "m": 11.5,
+   "width": 1.0,
+   "lo": 11.0,
+   "hi": 12.0,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    47.7,
+    11.0,
+    48.3,
+    12.0
+   ]
+  },
+  {
+   "id": "D-H-04-CH",
+   "a": "H-04",
+   "b": "CH",
+   "o": "h",
+   "c": 2.5,
+   "m": 42.0,
+   "width": 1.0,
+   "lo": 41.5,
+   "hi": 42.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    41.5,
+    2.2,
+    42.5,
+    2.8
+   ]
+  },
+  {
+   "id": "D-H-05-CHN",
+   "a": "H-05",
+   "b": "CHN",
+   "o": "v",
+   "c": 50,
+   "m": 13.0,
+   "width": 1.0,
+   "lo": 12.5,
+   "hi": 13.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    49.7,
+    12.5,
+    50.3,
+    13.5
+   ]
+  },
+  {
+   "id": "D-H-06-CHN",
+   "a": "H-06",
+   "b": "CHN",
+   "o": "v",
+   "c": 50,
+   "m": 6.0,
+   "width": 1.0,
+   "lo": 5.5,
+   "hi": 6.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    49.7,
+    5.5,
+    50.3,
+    6.5
+   ]
+  },
+  {
+   "id": "D-F-01-FA",
+   "a": "F-01",
+   "b": "FA",
+   "o": "v",
+   "c": 42,
+   "m": -2.0,
+   "width": 1.0,
+   "lo": -2.5,
+   "hi": -1.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    41.7,
+    -2.5,
+    42.3,
+    -1.5
+   ]
+  },
+  {
+   "id": "D-F-02-FA",
+   "a": "F-02",
+   "b": "FA",
+   "o": "v",
+   "c": 42,
+   "m": -6.0,
+   "width": 1.0,
+   "lo": -6.5,
+   "hi": -5.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    41.7,
+    -6.5,
+    42.3,
+    -5.5
+   ]
+  },
+  {
+   "id": "D-F-03-FA",
+   "a": "F-03",
+   "b": "FA",
+   "o": "v",
+   "c": 42,
+   "m": -10.0,
+   "width": 1.0,
+   "lo": -10.5,
+   "hi": -9.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    41.7,
+    -10.5,
+    42.3,
+    -9.5
+   ]
+  },
+  {
+   "id": "D-F-03-CFB",
+   "a": "F-03",
+   "b": "CFB",
+   "o": "h",
+   "c": -12.0,
+   "m": 36.0,
+   "width": 1.0,
+   "lo": 35.5,
+   "hi": 36.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    35.5,
+    -12.3,
+    36.5,
+    -11.7
+   ]
+  },
+  {
+   "id": "D-F-04-FA",
+   "a": "F-04",
+   "b": "FA",
+   "o": "v",
+   "c": 44,
+   "m": -2.0,
+   "width": 1.0,
+   "lo": -2.5,
+   "hi": -1.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    43.7,
+    -2.5,
+    44.3,
+    -1.5
+   ]
+  },
+  {
+   "id": "D-F-04-CF2",
+   "a": "F-04",
+   "b": "CF2",
+   "o": "v",
+   "c": 50,
+   "m": -2.0,
+   "width": 1.0,
+   "lo": -2.5,
+   "hi": -1.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    49.7,
+    -2.5,
+    50.3,
+    -1.5
+   ]
+  },
+  {
+   "id": "D-F-05-FA",
+   "a": "F-05",
+   "b": "FA",
+   "o": "v",
+   "c": 44,
+   "m": -6.0,
+   "width": 1.0,
+   "lo": -6.5,
+   "hi": -5.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    43.7,
+    -6.5,
+    44.3,
+    -5.5
+   ]
+  },
+  {
+   "id": "D-F-05-CF2",
+   "a": "F-05",
+   "b": "CF2",
+   "o": "v",
+   "c": 50,
+   "m": -6.0,
+   "width": 1.0,
+   "lo": -6.5,
+   "hi": -5.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    49.7,
+    -6.5,
+    50.3,
+    -5.5
+   ]
+  },
+  {
+   "id": "D-F-06-FA",
+   "a": "F-06",
+   "b": "FA",
+   "o": "v",
+   "c": 44,
+   "m": -10.0,
+   "width": 1.0,
+   "lo": -10.5,
+   "hi": -9.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    43.7,
+    -10.5,
+    44.3,
+    -9.5
+   ]
+  },
+  {
+   "id": "D-F-06-CF2",
+   "a": "F-06",
+   "b": "CF2",
+   "o": "v",
+   "c": 50,
+   "m": -10.0,
+   "width": 1.0,
+   "lo": -10.5,
+   "hi": -9.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    49.7,
+    -10.5,
+    50.3,
+    -9.5
+   ]
+  },
+  {
+   "id": "D-F-07-CF2",
+   "a": "F-07",
+   "b": "CF2",
+   "o": "v",
+   "c": 52,
+   "m": -2.0,
+   "width": 1.0,
+   "lo": -2.5,
+   "hi": -1.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    51.7,
+    -2.5,
+    52.3,
+    -1.5
+   ]
+  },
+  {
+   "id": "D-F-08-CF2",
+   "a": "F-08",
+   "b": "CF2",
+   "o": "v",
+   "c": 52,
+   "m": -6.0,
+   "width": 1.0,
+   "lo": -6.5,
+   "hi": -5.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    51.7,
+    -6.5,
+    52.3,
+    -5.5
+   ]
+  },
+  {
+   "id": "D-F-09-CF2",
+   "a": "F-09",
+   "b": "CF2",
+   "o": "v",
+   "c": 52,
+   "m": -10.0,
+   "width": 1.0,
+   "lo": -10.5,
+   "hi": -9.5,
+   "kind": "door",
+   "label": null,
+   "opening": [
+    51.7,
+    -10.5,
+    52.3,
+    -9.5
+   ]
+  },
+  {
+   "id": "J-CA2s-CA1",
+   "a": "CA2s",
+   "b": "CA1",
+   "o": "h",
+   "c": 0,
+   "m": 7.0,
+   "width": 2,
+   "lo": 6,
+   "hi": 8,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    6,
+    -0.3,
+    8,
+    0.3
+   ]
+  },
+  {
+   "id": "J-CA2n-CA1",
+   "a": "CA2n",
+   "b": "CA1",
+   "o": "h",
+   "c": 2.5,
+   "m": 7.0,
+   "width": 2,
+   "lo": 6,
+   "hi": 8,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    6,
+    2.2,
+    8,
+    2.8
+   ]
+  },
+  {
+   "id": "J-CA3s-CA1",
+   "a": "CA3s",
+   "b": "CA1",
+   "o": "h",
+   "c": 0,
+   "m": 15.0,
+   "width": 2,
+   "lo": 14,
+   "hi": 16,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    14,
+    -0.3,
+    16,
+    0.3
+   ]
+  },
+  {
+   "id": "J-CA3n-CA1",
+   "a": "CA3n",
+   "b": "CA1",
+   "o": "h",
+   "c": 2.5,
+   "m": 15.0,
+   "width": 1.6,
+   "lo": 14.2,
+   "hi": 15.8,
+   "kind": "blockable",
+   "label": "B4 cleaning cart (may block)",
+   "opening": [
+    14.2,
+    2.2,
+    15.8,
+    2.8
+   ]
+  },
+  {
+   "id": "J-CA4s-CA1",
+   "a": "CA4s",
+   "b": "CA1",
+   "o": "h",
+   "c": 0,
+   "m": 23.0,
+   "width": 2,
+   "lo": 22,
+   "hi": 24,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    22,
+    -0.3,
+    24,
+    0.3
+   ]
+  },
+  {
+   "id": "J-CA4n-CA1",
+   "a": "CA4n",
+   "b": "CA1",
+   "o": "h",
+   "c": 2.5,
+   "m": 23.0,
+   "width": 2,
+   "lo": 22,
+   "hi": 24,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    22,
+    2.2,
+    24,
+    2.8
+   ]
+  },
+  {
+   "id": "J-CB2s-CB1",
+   "a": "CB2s",
+   "b": "CB1",
+   "o": "h",
+   "c": 0,
+   "m": 63.0,
+   "width": 2,
+   "lo": 62,
+   "hi": 64,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    62,
+    -0.3,
+    64,
+    0.3
+   ]
+  },
+  {
+   "id": "J-CB2n-CB1",
+   "a": "CB2n",
+   "b": "CB1",
+   "o": "h",
+   "c": 2.5,
+   "m": 63.0,
+   "width": 1.6,
+   "lo": 62.2,
+   "hi": 63.8,
+   "kind": "blockable",
+   "label": "B6 delivery trolley (may block)",
+   "opening": [
+    62.2,
+    2.2,
+    63.8,
+    2.8
+   ]
+  },
+  {
+   "id": "J-CB3s-CB1",
+   "a": "CB3s",
+   "b": "CB1",
+   "o": "h",
+   "c": 0,
+   "m": 71.0,
+   "width": 1.6,
+   "lo": 70.2,
+   "hi": 71.8,
+   "kind": "blockable",
+   "label": "B5 ladder (may block)",
+   "opening": [
+    70.2,
+    -0.3,
+    71.8,
+    0.3
+   ]
+  },
+  {
+   "id": "J-CB3n-CB1",
+   "a": "CB3n",
+   "b": "CB1",
+   "o": "h",
+   "c": 2.5,
+   "m": 71.0,
+   "width": 2,
+   "lo": 70,
+   "hi": 72,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    70,
+    2.2,
+    72,
+    2.8
+   ]
+  },
+  {
+   "id": "J-CB4s-CB1",
+   "a": "CB4s",
+   "b": "CB1",
+   "o": "h",
+   "c": 0,
+   "m": 79.0,
+   "width": 2,
+   "lo": 78,
+   "hi": 80,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    78,
+    -0.3,
+    80,
+    0.3
+   ]
+  },
+  {
+   "id": "J-CB4n-CB1",
+   "a": "CB4n",
+   "b": "CB1",
+   "o": "h",
+   "c": 2.5,
+   "m": 79.0,
+   "width": 2,
+   "lo": 78,
+   "hi": 80,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    78,
+    2.2,
+    80,
+    2.8
+   ]
+  },
+  {
+   "id": "J-CA1-CH",
+   "a": "CA1",
+   "b": "CH",
+   "o": "v",
+   "c": 30,
+   "m": 1.25,
+   "width": 2.5,
+   "lo": 0,
+   "hi": 2.5,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    29.7,
+    0,
+    30.3,
+    2.5
+   ]
+  },
+  {
+   "id": "J-CH-CB1",
+   "a": "CH",
+   "b": "CB1",
+   "o": "v",
+   "c": 56,
+   "m": 1.25,
+   "width": 2.5,
+   "lo": 0,
+   "hi": 2.5,
+   "kind": "open",
+   "label": null,
+   "opening": [
+    55.7,
+    0,
+    56.3,
+    2.5
+   ]
+  },
+  {
+   "id": "J-CH-CHN",
+   "a": "CH",
+   "b": "CHN",
+   "o": "h",
+   "c": 2.5,
+   "m": 49.0,
+   "width": 1.6,
+   "lo": 48.2,
+   "hi": 49.8,
+   "kind": "blockable",
+   "label": "B1 cleaning cart (may block)",
+   "opening": [
+    48.2,
+    2.2,
+    49.8,
+    2.8
+   ]
+  },
+  {
+   "id": "J-CH-FA",
+   "a": "CH",
+   "b": "FA",
+   "o": "h",
+   "c": 0,
+   "m": 43.0,
+   "width": 1.6,
+   "lo": 42.2,
+   "hi": 43.8,
+   "kind": "gate",
+   "label": "Factory gate (open)",
+   "opening": [
+    42.2,
+    -0.3,
+    43.8,
+    0.3
+   ]
+  },
+  {
+   "id": "J-CH-CF2",
+   "a": "CH",
+   "b": "CF2",
+   "o": "h",
+   "c": 0,
+   "m": 51.0,
+   "width": 1.6,
+   "lo": 50.2,
+   "hi": 51.8,
+   "kind": "gate",
+   "label": "Service gate (open)",
+   "opening": [
+    50.2,
+    -0.3,
+    51.8,
+    0.3
+   ]
+  },
+  {
+   "id": "J-FA-CFB",
+   "a": "FA",
+   "b": "CFB",
+   "o": "h",
+   "c": -12,
+   "m": 43.0,
+   "width": 1.6,
+   "lo": 42.2,
+   "hi": 43.8,
+   "kind": "blockable",
+   "label": "B2 pallet (may block)",
+   "opening": [
+    42.2,
+    -12.3,
+    43.8,
+    -11.7
+   ]
+  },
+  {
+   "id": "J-CF2-CFB",
+   "a": "CF2",
+   "b": "CFB",
+   "o": "h",
+   "c": -12,
+   "m": 51.0,
+   "width": 1.6,
+   "lo": 50.2,
+   "hi": 51.8,
+   "kind": "blockable",
+   "label": "B3 AGV pallet (may block)",
+   "opening": [
+    50.2,
+    -12.3,
+    51.8,
+    -11.7
+   ]
+  }
+ ],
+ "walls": [
+  [
+   43.0,
+   16.5,
+   86.15,
+   0.15
+  ],
+  [
+   3.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   11.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   19.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   27.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   59.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   67.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   75.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   83.0,
+   13.0,
+   6.15,
+   0.15
+  ],
+  [
+   6,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   6,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   6,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   6,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   6,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   6,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   6,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   6,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   6,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   6,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   0,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   0,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   3.0,
+   9.5,
+   6.15,
+   0.15
+  ],
+  [
+   11.0,
+   9.5,
+   6.15,
+   0.15
+  ],
+  [
+   19.0,
+   9.5,
+   6.15,
+   0.15
+  ],
+  [
+   28.2125,
+   9.5,
+   8.575,
+   0.15
+  ],
+  [
+   34.7875,
+   9.5,
+   2.575,
+   0.15
+  ],
+  [
+   56.0,
+   9.5,
+   12.15,
+   0.15
+  ],
+  [
+   67.0,
+   9.5,
+   6.15,
+   0.15
+  ],
+  [
+   75.0,
+   9.5,
+   6.15,
+   0.15
+  ],
+  [
+   83.0,
+   9.5,
+   6.15,
+   0.15
+  ],
+  [
+   3.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   11.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   19.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   27.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   59.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   67.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   75.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   83.0,
+   6.0,
+   6.15,
+   0.15
+  ],
+  [
+   2.25,
+   2.5,
+   7.65,
+   0.15
+  ],
+  [
+   11.0625,
+   2.5,
+   6.275,
+   0.15
+  ],
+  [
+   18.9375,
+   2.5,
+   6.275,
+   0.15
+  ],
+  [
+   28.2125,
+   2.5,
+   8.575,
+   0.15
+  ],
+  [
+   37.5,
+   2.5,
+   8.0,
+   0.15
+  ],
+  [
+   45.35,
+   2.5,
+   5.7,
+   0.15
+  ],
+  [
+   56.0,
+   2.5,
+   12.4,
+   0.15
+  ],
+  [
+   66.9375,
+   2.5,
+   6.275,
+   0.15
+  ],
+  [
+   75.0,
+   2.5,
+   6.15,
+   0.15
+  ],
+  [
+   83.75,
+   2.5,
+   7.65,
+   0.15
+  ],
+  [
+   2.25,
+   0.0,
+   7.65,
+   0.15
+  ],
+  [
+   11.0,
+   0.0,
+   6.15,
+   0.15
+  ],
+  [
+   19.0,
+   0.0,
+   6.15,
+   0.15
+  ],
+  [
+   33.0625,
+   0.0,
+   18.275,
+   0.15
+  ],
+  [
+   47.0,
+   0.0,
+   6.4,
+   0.15
+  ],
+  [
+   56.9375,
+   0.0,
+   10.275,
+   0.15
+  ],
+  [
+   67.0625,
+   0.0,
+   6.275,
+   0.15
+  ],
+  [
+   74.9375,
+   0.0,
+   6.275,
+   0.15
+  ],
+  [
+   83.75,
+   0.0,
+   7.65,
+   0.15
+  ],
+  [
+   3.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   11.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   19.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   27.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   59.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   67.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   75.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   83.0,
+   -3.5,
+   6.15,
+   0.15
+  ],
+  [
+   3.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   11.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   19.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   27.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   59.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   67.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   75.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   83.0,
+   -7.0,
+   6.15,
+   0.15
+  ],
+  [
+   3.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   11.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   19.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   27.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   59.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   67.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   75.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   83.0,
+   -10.5,
+   6.15,
+   0.15
+  ],
+  [
+   43.0,
+   -14.0,
+   86.15,
+   0.15
+  ],
+  [
+   14,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   14,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   14,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   14,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   14,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   14,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   14,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   14,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   14,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   14,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   8,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   8,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   22,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   22,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   22,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   22,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   22,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   22,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   22,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   22,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   22,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   22,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   16,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   16,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   30,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   30,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   24,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   24,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   24,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   24,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   24,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   24,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   24,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   24,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   24,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   24,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   62,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   62,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   62,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   62,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   62,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   62,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   62,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   62,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   62,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   62,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   56,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   56,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   70,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   70,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   70,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   70,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   70,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   70,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   70,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   70,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   70,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   70,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   64,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   64,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   78,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   78,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   78,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   78,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   78,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   78,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   78,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   78,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   78,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   78,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   72,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   72,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   86,
+   -7.0,
+   0.15,
+   14.15
+  ],
+  [
+   86,
+   9.5,
+   0.15,
+   14.15
+  ],
+  [
+   80,
+   -13.4125,
+   0.15,
+   1.325
+  ],
+  [
+   80,
+   -10.5,
+   0.15,
+   2.5
+  ],
+  [
+   80,
+   -7.0,
+   0.15,
+   2.5
+  ],
+  [
+   80,
+   -3.5,
+   0.15,
+   2.5
+  ],
+  [
+   80,
+   -0.5875,
+   0.15,
+   1.325
+  ],
+  [
+   80,
+   3.0875,
+   0.15,
+   1.325
+  ],
+  [
+   80,
+   6.0,
+   0.15,
+   2.5
+  ],
+  [
+   80,
+   9.5,
+   0.15,
+   2.5
+  ],
+  [
+   80,
+   13.0,
+   0.15,
+   2.5
+  ],
+  [
+   80,
+   15.9125,
+   0.15,
+   1.325
+  ],
+  [
+   -1.5,
+   0.1375,
+   0.15,
+   0.425
+  ],
+  [
+   -1.5,
+   2.3625,
+   0.15,
+   0.425
+  ],
+  [
+   87.5,
+   0.1375,
+   0.15,
+   0.425
+  ],
+  [
+   87.5,
+   2.3625,
+   0.15,
+   0.425
+  ],
+  [
+   36,
+   6.7125,
+   0.15,
+   8.575
+  ],
+  [
+   36,
+   14.2875,
+   0.15,
+   4.575
+  ],
+  [
+   38.7125,
+   6.5,
+   5.575,
+   0.15
+  ],
+  [
+   45.2875,
+   6.5,
+   5.575,
+   0.15
+  ],
+  [
+   48,
+   6.7125,
+   0.15,
+   8.575
+  ],
+  [
+   48,
+   14.2875,
+   0.15,
+   4.575
+  ],
+  [
+   50,
+   -11.2875,
+   0.15,
+   1.575
+  ],
+  [
+   50,
+   -8.0,
+   0.15,
+   3.0
+  ],
+  [
+   50,
+   -4.0,
+   0.15,
+   3.0
+  ],
+  [
+   50,
+   -0.7125,
+   0.15,
+   1.575
+  ],
+  [
+   50,
+   3.9625,
+   0.15,
+   3.075
+  ],
+  [
+   50,
+   9.5,
+   0.15,
+   6.0
+  ],
+  [
+   50,
+   15.0375,
+   0.15,
+   3.075
+  ],
+  [
+   32.7125,
+   -12,
+   5.575,
+   0.15
+  ],
+  [
+   39.35,
+   -12,
+   5.7,
+   0.15
+  ],
+  [
+   47.0,
+   -12,
+   6.4,
+   0.15
+  ],
+  [
+   53.9375,
+   -12,
+   4.275,
+   0.15
+  ],
+  [
+   44,
+   -11.2875,
+   0.15,
+   1.575
+  ],
+  [
+   44,
+   -8.0,
+   0.15,
+   3.0
+  ],
+  [
+   44,
+   -4.0,
+   0.15,
+   3.0
+  ],
+  [
+   44,
+   -0.7125,
+   0.15,
+   1.575
+  ],
+  [
+   42,
+   -11.2875,
+   0.15,
+   1.575
+  ],
+  [
+   42,
+   -8.0,
+   0.15,
+   3.0
+  ],
+  [
+   42,
+   -4.0,
+   0.15,
+   3.0
+  ],
+  [
+   42,
+   -0.7125,
+   0.15,
+   1.575
+  ],
+  [
+   52,
+   -11.2875,
+   0.15,
+   1.575
+  ],
+  [
+   52,
+   -8.0,
+   0.15,
+   3.0
+  ],
+  [
+   52,
+   -4.0,
+   0.15,
+   3.0
+  ],
+  [
+   52,
+   -0.7125,
+   0.15,
+   1.575
+  ],
+  [
+   36.0,
+   -4.0,
+   12.15,
+   0.15
+  ],
+  [
+   47.0,
+   -4.0,
+   6.15,
+   0.15
+  ],
+  [
+   54.0,
+   -4.0,
+   4.15,
+   0.15
+  ],
+  [
+   36.0,
+   -8.0,
+   12.15,
+   0.15
+  ],
+  [
+   47.0,
+   -8.0,
+   6.15,
+   0.15
+  ],
+  [
+   54.0,
+   -8.0,
+   4.15,
+   0.15
+  ]
+ ],
+ "obstacles": [
+  {
+   "id": "O1",
+   "label": "Bench",
+   "category": "bench",
+   "corridor": "CA1",
+   "x": 4.8,
+   "y": 0.7,
+   "dims": [
+    1.6,
+    0.5
+   ],
+   "height": 0.45
+  },
+  {
+   "id": "O2",
+   "label": "Vending machine",
+   "category": "vending_machine",
+   "corridor": "CA1",
+   "x": 20.55,
+   "y": 1.7,
+   "dims": [
+    0.9,
+    0.7
+   ],
+   "height": 1.8
+  },
+  {
+   "id": "O3",
+   "label": "Bench",
+   "category": "bench",
+   "corridor": "CB1",
+   "x": 65.45,
+   "y": 1.8,
+   "dims": [
+    1.6,
+    0.5
+   ],
+   "height": 0.45
+  },
+  {
+   "id": "O4",
+   "label": "Plant",
+   "category": "plant",
+   "corridor": "CB1",
+   "x": 81.2,
+   "y": 0.75,
+   "dims": [
+    0.6,
+    0.6
+   ],
+   "height": 1.2
+  },
+  {
+   "id": "O5",
+   "label": "Delivery trolley",
+   "category": "trolley",
+   "corridor": "CH",
+   "x": 36.5,
+   "y": 0.75,
+   "dims": [
+    1.0,
+    0.6
+   ],
+   "height": 1.0
+  },
+  {
+   "id": "O6",
+   "label": "Vending machine",
+   "category": "vending_machine",
+   "corridor": "CH",
+   "x": 45.6,
+   "y": 1.7,
+   "dims": [
+    0.9,
+    0.7
+   ],
+   "height": 1.8
+  },
+  {
+   "id": "O7",
+   "label": "Bin",
+   "category": "bin",
+   "corridor": "CHN",
+   "x": 49.35,
+   "y": 7.7,
+   "dims": [
+    0.4,
+    0.6
+   ],
+   "height": 0.8
+  },
+  {
+   "id": "O8",
+   "label": "Bin",
+   "category": "bin",
+   "corridor": "FA",
+   "x": 42.65,
+   "y": -7.7,
+   "dims": [
+    0.4,
+    0.6
+   ],
+   "height": 0.8
+  },
+  {
+   "id": "O9",
+   "label": "Bin",
+   "category": "bin",
+   "corridor": "CF2",
+   "x": 51.35,
+   "y": -4.3,
+   "dims": [
+    0.4,
+    0.6
+   ],
+   "height": 0.8
+  },
+  {
+   "id": "O10",
+   "label": "Pallet",
+   "category": "pallet",
+   "corridor": "CFB",
+   "x": 39.1,
+   "y": -13.2,
+   "dims": [
+    1.2,
+    0.7
+   ],
+   "height": 1.1
+  }
+ ],
+ "dynamic": [
+  {
+   "id": "J-CA3n-CA1",
+   "kind": "blockable",
+   "label": "B4 cleaning cart (may block)",
+   "state": "blocked_B4",
+   "active_value": "blocked",
+   "name": "dyn_J-CA3n-CA1",
+   "model": "models/env_C/dyn_J-CA3n-CA1.sdf",
+   "box": [
+    15.0,
+    2.5,
+    1.64,
+    0.7
+   ]
+  },
+  {
+   "id": "J-CB2n-CB1",
+   "kind": "blockable",
+   "label": "B6 delivery trolley (may block)",
+   "state": "blocked_B6",
+   "active_value": "blocked",
+   "name": "dyn_J-CB2n-CB1",
+   "model": "models/env_C/dyn_J-CB2n-CB1.sdf",
+   "box": [
+    63.0,
+    2.5,
+    1.64,
+    0.7
+   ]
+  },
+  {
+   "id": "J-CB3s-CB1",
+   "kind": "blockable",
+   "label": "B5 ladder (may block)",
+   "state": "blocked_B5",
+   "active_value": "blocked",
+   "name": "dyn_J-CB3s-CB1",
+   "model": "models/env_C/dyn_J-CB3s-CB1.sdf",
+   "box": [
+    71.0,
+    0,
+    1.64,
+    0.7
+   ]
+  },
+  {
+   "id": "J-CH-CHN",
+   "kind": "blockable",
+   "label": "B1 cleaning cart (may block)",
+   "state": "blocked_B1",
+   "active_value": "blocked",
+   "name": "dyn_J-CH-CHN",
+   "model": "models/env_C/dyn_J-CH-CHN.sdf",
+   "box": [
+    49.0,
+    2.5,
+    1.64,
+    0.7
+   ]
+  },
+  {
+   "id": "J-CH-FA",
+   "kind": "gate",
+   "label": "Factory gate (open)",
+   "state": "gate_FA",
+   "active_value": "closed",
+   "name": "dyn_J-CH-FA",
+   "model": "models/env_C/dyn_J-CH-FA.sdf",
+   "box": [
+    43.0,
+    0,
+    1.64,
+    0.08
+   ]
+  },
+  {
+   "id": "J-CH-CF2",
+   "kind": "gate",
+   "label": "Service gate (open)",
+   "state": "gate_CF2",
+   "active_value": "closed",
+   "name": "dyn_J-CH-CF2",
+   "model": "models/env_C/dyn_J-CH-CF2.sdf",
+   "box": [
+    51.0,
+    0,
+    1.64,
+    0.08
+   ]
+  },
+  {
+   "id": "J-FA-CFB",
+   "kind": "blockable",
+   "label": "B2 pallet (may block)",
+   "state": "blocked_B2",
+   "active_value": "blocked",
+   "name": "dyn_J-FA-CFB",
+   "model": "models/env_C/dyn_J-FA-CFB.sdf",
+   "box": [
+    43.0,
+    -12,
+    1.64,
+    0.7
+   ]
+  },
+  {
+   "id": "J-CF2-CFB",
+   "kind": "blockable",
+   "label": "B3 AGV pallet (may block)",
+   "state": "blocked_B3",
+   "active_value": "blocked",
+   "name": "dyn_J-CF2-CFB",
+   "model": "models/env_C/dyn_J-CF2-CFB.sdf",
+   "box": [
+    51.0,
+    -12,
+    1.64,
+    0.7
+   ]
+  }
+ ],
+ "entrance": [
+  -0.9,
+  1.25,
+  "W"
+ ],
+ "exit": [
+  86.9,
+  1.25,
+  "E"
+ ],
+ "start": [
+  -0.6000000000000001,
+  1.25,
+  0.0
+ ],
+ "targets": {
+  "A-01": [
+   5.1,
+   14.75
+  ],
+  "A-02": [
+   5.1,
+   11.25
+  ],
+  "A-03": [
+   5.1,
+   7.75
+  ],
+  "A-04": [
+   5.1,
+   4.25
+  ],
+  "A-05": [
+   5.1,
+   -1.75
+  ],
+  "A-06": [
+   5.1,
+   -5.25
+  ],
+  "A-07": [
+   5.1,
+   -8.75
+  ],
+  "A-08": [
+   5.1,
+   -12.25
+  ],
+  "A-09": [
+   13.1,
+   14.75
+  ],
+  "A-10": [
+   13.1,
+   11.25
+  ],
+  "A-11": [
+   13.1,
+   7.75
+  ],
+  "A-12": [
+   13.1,
+   4.25
+  ],
+  "A-13": [
+   13.1,
+   -1.75
+  ],
+  "A-14": [
+   13.1,
+   -5.25
+  ],
+  "A-15": [
+   13.1,
+   -8.75
+  ],
+  "A-16": [
+   13.1,
+   -12.25
+  ],
+  "A-17": [
+   21.1,
+   14.75
+  ],
+  "A-18": [
+   21.1,
+   11.25
+  ],
+  "A-19": [
+   21.1,
+   7.75
+  ],
+  "A-20": [
+   21.1,
+   4.25
+  ],
+  "A-21": [
+   21.1,
+   -1.75
+  ],
+  "A-22": [
+   21.1,
+   -5.25
+  ],
+  "A-23": [
+   21.1,
+   -8.75
+  ],
+  "A-24": [
+   24.9,
+   14.75
+  ],
+  "A-25": [
+   24.9,
+   11.25
+  ],
+  "A-26": [
+   24.9,
+   7.75
+  ],
+  "A-27": [
+   24.9,
+   4.25
+  ],
+  "A-28": [
+   24.9,
+   -1.75
+  ],
+  "A-29": [
+   24.9,
+   -5.25
+  ],
+  "A-30": [
+   24.9,
+   -8.75
+  ],
+  "CA2s": [
+   7.0,
+   -7.0
+  ],
+  "CA2n": [
+   7.0,
+   9.5
+  ],
+  "CA3s": [
+   15.0,
+   -7.0
+  ],
+  "CA3n": [
+   15.0,
+   9.5
+  ],
+  "CA4s": [
+   23.0,
+   -7.0
+  ],
+  "CA4n": [
+   23.0,
+   9.5
+  ],
+  "B-01": [
+   61.1,
+   14.75
+  ],
+  "B-02": [
+   61.1,
+   11.25
+  ],
+  "B-03": [
+   61.1,
+   7.75
+  ],
+  "B-04": [
+   61.1,
+   4.25
+  ],
+  "B-05": [
+   61.1,
+   -1.75
+  ],
+  "B-06": [
+   61.1,
+   -5.25
+  ],
+  "B-07": [
+   61.1,
+   -8.75
+  ],
+  "B-08": [
+   61.1,
+   -12.25
+  ],
+  "B-09": [
+   69.1,
+   14.75
+  ],
+  "B-10": [
+   69.1,
+   11.25
+  ],
+  "B-11": [
+   69.1,
+   7.75
+  ],
+  "B-12": [
+   69.1,
+   4.25
+  ],
+  "B-13": [
+   69.1,
+   -1.75
+  ],
+  "B-14": [
+   69.1,
+   -5.25
+  ],
+  "B-15": [
+   69.1,
+   -8.75
+  ],
+  "B-16": [
+   69.1,
+   -12.25
+  ],
+  "B-17": [
+   77.1,
+   14.75
+  ],
+  "B-18": [
+   77.1,
+   11.25
+  ],
+  "B-19": [
+   77.1,
+   7.75
+  ],
+  "B-20": [
+   77.1,
+   4.25
+  ],
+  "B-21": [
+   77.1,
+   -1.75
+  ],
+  "B-22": [
+   77.1,
+   -5.25
+  ],
+  "B-23": [
+   77.1,
+   -8.75
+  ],
+  "B-24": [
+   80.9,
+   14.75
+  ],
+  "B-25": [
+   80.9,
+   11.25
+  ],
+  "B-26": [
+   80.9,
+   7.75
+  ],
+  "B-27": [
+   80.9,
+   4.25
+  ],
+  "B-28": [
+   80.9,
+   -1.75
+  ],
+  "B-29": [
+   80.9,
+   -5.25
+  ],
+  "B-30": [
+   80.9,
+   -8.75
+  ],
+  "CB2s": [
+   63.0,
+   -7.0
+  ],
+  "CB2n": [
+   63.0,
+   9.5
+  ],
+  "CB3s": [
+   71.0,
+   -7.0
+  ],
+  "CB3n": [
+   71.0,
+   9.5
+  ],
+  "CB4s": [
+   79.0,
+   -7.0
+  ],
+  "CB4n": [
+   79.0,
+   9.5
+  ],
+  "CA1": [
+   14.25,
+   1.25
+  ],
+  "CH": [
+   43.0,
+   1.25
+  ],
+  "CB1": [
+   71.75,
+   1.25
+  ],
+  "A-31": [
+   21.1,
+   -12.25
+  ],
+  "A-32": [
+   24.9,
+   -12.25
+  ],
+  "B-31": [
+   77.1,
+   -12.25
+  ],
+  "B-32": [
+   80.9,
+   -12.25
+  ],
+  "H-03": [
+   33.0,
+   3.4
+  ],
+  "H-02": [
+   33.0,
+   8.6
+  ],
+  "H-01": [
+   36.9,
+   11.5
+  ],
+  "H-04": [
+   42.0,
+   3.4
+  ],
+  "CHN": [
+   49.0,
+   9.5
+  ],
+  "H-05": [
+   50.9,
+   13.0
+  ],
+  "H-06": [
+   50.9,
+   6.0
+  ],
+  "FA": [
+   43.0,
+   -6.0
+  ],
+  "CF2": [
+   51.0,
+   -6.0
+  ],
+  "CFB": [
+   43.0,
+   -13.0
+  ],
+  "F-01": [
+   41.1,
+   -2.0
+  ],
+  "F-02": [
+   41.1,
+   -6.0
+  ],
+  "F-03": [
+   41.1,
+   -10.0
+  ],
+  "F-04": [
+   44.9,
+   -2.0
+  ],
+  "F-05": [
+   44.9,
+   -6.0
+  ],
+  "F-06": [
+   44.9,
+   -10.0
+  ],
+  "F-07": [
+   52.9,
+   -2.0
+  ],
+  "F-08": [
+   52.9,
+   -6.0
+  ],
+  "F-09": [
+   52.9,
+   -10.0
+  ]
+ },
+ "map": {
+  "resolution": 0.05,
+  "origin": [
+   -3,
+   -16
+  ],
+  "width": 1840,
+  "height": 680
+ },
+ "robot_name": "deonav_robot"
+}

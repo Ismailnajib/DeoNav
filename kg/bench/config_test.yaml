@@ -1,0 +1,68 @@
+# ==========================================================
+#  ONE-CASE TEST: env S, qwen/qwen3-14b, instruction S05, role Visitor, DeoNav mode (1 API call)
+#  python3 run.py --config config_test.yaml
+#  The main benchmark settings stay in config.yaml.
+# ==========================================================
+# ---- 1. WHICH ENVIRONMENTS --------------------------------
+envs: [1]                       # S only
+
+# ---- 2. WHICH MODELS (OpenRouter ids) ----------------------
+# put a "#" in front of a line to skip that model; "mock" = no API call, perfect answers (test)
+models:
+  # SLMs (about 14B)
+  - qwen/qwen3-14b
+  # LLMs
+
+# ---- 3. WHICH INSTRUCTIONS AND ROLES ------------------------
+instructions: [S05]             # "Take me to the cafeteria and don't use the east link."
+                                # or a list of ids such as [S01, S05, C03]
+roles: [Visitor]
+                                # (a role that does not exist in an environment is skipped)
+                                # S: Visitor, Student, Staff
+                                # M: Visitor, Student, Staff, Admin
+                                # C: Visitor, Student, Staff, TrainedOperator, Maintenance, Admin
+
+# ---- 4. WHAT TO COMPARE --------------------------------------
+mode: deonav                    # 1 call: the LLM parses, the arbiter decides
+                                # llm_only = baseline, the LLM decides alone with the rules in the prompt
+                                # both     = the two, for the comparison
+baseline_batch_roles: false     # false = one baseline call per instruction AND per role (clean comparison, 160 calls per model)
+                                # true  = one baseline call per instruction for all roles (60 calls per model)
+
+# ---- LLM or SLM: written in every results CSV, and used for the SLM vs LLM table ----
+model_class:
+  mistralai/ministral-14b-2512:      SLM
+  qwen/qwen3-14b:                    SLM
+  microsoft/phi-4:                   SLM
+  meta-llama/llama-3.3-70b-instruct: LLM
+  openai/gpt-6.2-sol:                LLM
+  anthropic/claude-sonnet-5.5:       LLM
+
+# ---- prices in $ per million tokens [input, output]: --plan estimate, and cost when OpenRouter gives none ----
+prices:
+  mistralai/ministral-14b-2512:      [0.20, 0.20]
+  qwen/qwen3-14b:                    [0.12, 0.24]
+  microsoft/phi-4:                   [0.07, 0.14]
+  meta-llama/llama-3.3-70b-instruct: [0.71, 0.71]
+  openai/gpt-6.2-sol:                [2.00, 10.00]
+  anthropic/claude-sonnet-5.5:       [2.00, 10.00]
+
+# ---- per-model request options (checked on OpenRouter, Nov 2026; the longest matching prefix wins) ----
+#   omit_temperature  the model refuses a temperature setting
+#   extra             added to the request (here: reasoning settings)
+#   min_max_tokens    reasoning tokens count in max_tokens, so reasoning models need room to think and answer
+#   reasoning_tokens  estimated thinking tokens per call, only used by --plan for the cost
+model_options:
+  "anthropic/":   {omit_temperature: true, extra: {reasoning: {effort: "low"}},     # reasoning is mandatory
+                   min_max_tokens: 4000, reasoning_tokens: 600}
+  "openai/gpt-6": {omit_temperature: true, extra: {reasoning: {effort: "low"}},     # reasoning is mandatory
+                   min_max_tokens: 4000, reasoning_tokens: 400}
+  "qwen/qwen3":   {extra: {reasoning: {enabled: false}}}                          # thinks by default: turned off
+
+# ---- usually left as is ----
+temperature: 0
+max_tokens: 600                 # fallback
+max_tokens_deonav: 200          # the JSON request is short
+max_tokens_baseline: 400        # per role (batched calls get 400 x roles / 2)
+requests_per_minute: 18         # OpenRouter free models allow 20 per minute
+api_key_env: "OPENROUTER_API_KEY" # the key is read from this environment variable, never written here
