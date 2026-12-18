@@ -33,7 +33,7 @@ OWL 2 knowledge graph (norms) ────────┴──► ASP arbiter (
                                                        ROS 2 + Nav2 execute the route (Gazebo)
 ```
 
-![DeoNav architecture](docs/DeoNav_Architecture.png)
+![DeoNav architecture](docs/ontology_flat.png)
 
 *Editable vector version: [docs/DeoNav_Architecture.svg](docs/DeoNav_Architecture.svg).*
 
