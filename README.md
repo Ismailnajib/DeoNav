@@ -57,7 +57,7 @@ and the context in which a rule applies. [kg/build_kg.py](kg/build_kg.py) fills 
 rule files, checks the result with SHACL, and exports it as clingo facts for the arbiter. The ontology, shapes, rule
 files and knowledge graphs are in [DeoNav-Data/knowledge/](DeoNav-Data/README.md).
 
-![DeoNav deontic ontology](docs/DeoNav_Ontology.png)
+![DeoNav deontic ontology](docs/ontology_flat.png)
 
 The ontology has four modules:
 
