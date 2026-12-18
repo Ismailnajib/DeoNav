@@ -1,6 +1,8 @@
-# DeoNav: the language model reads, the rules decide
+# DeoNav: Ontology-Grounded Deontic Reasoning for Rule-Compliant Mobile Robot Navigation
 
-Code and data of the paper *DeoNav* (Anonymous, under review).
+*The language model reads, the rules decide.*
+
+Code and data of the paper *DeoNav: Ontology-Grounded Deontic Reasoning for Rule-Compliant Mobile Robot Navigation* (Anonymous, under review).
 
 DeoNav lets a mobile robot with only a 2D LiDAR and odometry follow natural-language navigation instructions while
 respecting the rules of a building (who may enter where, when, and under which conditions).
@@ -33,7 +35,7 @@ OWL 2 knowledge graph (norms) ────────┴──► ASP arbiter (
                                                        ROS 2 + Nav2 execute the route (Gazebo)
 ```
 
-![DeoNav architecture](docs/ontology_flat.png)
+![DeoNav architecture](docs/DeoNav_Architecture.png)
 
 *Editable vector version: [docs/DeoNav_Architecture.svg](docs/DeoNav_Architecture.svg).*
 
@@ -47,6 +49,30 @@ OWL 2 knowledge graph (norms) ────────┴──► ASP arbiter (
 * **The planner only searches permitted spaces.** [kg/query.py](kg/query.py) runs a Dijkstra search over the door graph
   restricted to what the arbiter allows; A\* is used on the 2D occupancy grid ([env2d/build.py](env2d/build.py)) to check reachability.
 * **Execution.** In Gazebo, Nav2 follows the certified route through a keepout mask built from the arbiter's decision.
+
+### The core: a deontic ontology of the building
+
+Everything the arbiter knows comes from one OWL 2 ontology. It describes the building, who may act in it, the rules,
+and the context in which a rule applies. [kg/build_kg.py](kg/build_kg.py) fills it with each building's topology and
+rule files, checks the result with SHACL, and exports it as clingo facts for the arbiter. The ontology, shapes, rule
+files and knowledge graphs are in [DeoNav-Data/knowledge/](DeoNav-Data/README.md).
+
+![DeoNav deontic ontology](docs/DeoNav_Ontology.png)
+
+The ontology has four modules:
+
+| Module | Main classes | What it provides |
+|---|---|---|
+| **Building topology** (aligned with BOT) | `Building`, `Space` (`Room`, `CirculationSpace` › `Corridor` › `HubCorridor`, `FactoryAisle`; `Lobby`), `Zone`, `RoomType`, `AccessLevel` (Public, Normal, Restricted), `Connection` (`Door`, `Opening`, `Gate` › `FireDoor`, `BlockablePassage`), `Object` (`CorridorObstacle`) | Where the robot can go and through what: `connects`, `adjacentTo` (symmetric), `inZone`, `hasRoomType`, `accessLevel` (functional), `locatedIn`, `inBuilding`, `entrance`/`exit` |
+| **Agents** | `Role`: `Visitor`, `Student`, `Staff` › `Admin`, `Maintenance`, `TrainedOperator` | The role hierarchy (`subRoleOf`, transitive): a rule for `Staff` also applies to its sub-roles |
+| **Deontic norms** | `Norm` with disjoint subclasses `Prohibition`, `Permission`, `Obligation`; `Authority`: Safety (3), Regulation (2), Request (1); `Action`: SpeedLimit, QuietMode, Announce, YieldToAGV, Evacuate, KeepRight | Each norm is the tuple of Eq. (2) of the paper: its type, the roles it applies to (`appliesToRole`), its target (`onSpace`, `onConnection`, `onZone`, `onRoomType`, `onAccessLevel`, `onBuilding`, inferred as `covers` on every space concerned), its time windows (`during`, `exceptDuring`), its state conditions (`whenState`), its authority, the norms it overrides (`overrides`) and, for obligations, the action required |
+| **States and time** | `TimeWindow` (`time:Interval`, with `onDay` → `DayOfWeek`, OWL-Time), `StateCondition`, `StateVariable`, `StateSource` (LiDAR, Schedule, BuildingSystem) | When a norm is in force: time windows and the observed state of doors, gates and passages (`about` a topology element) |
+
+How the arbiter uses it: a norm applies when the authenticated role is covered by `appliesToRole`, the current time is
+inside `during` and outside `exceptDuring`, and every `whenState` condition holds. A prohibition is defeated only by an
+applicable permission that `overrides` it or declares it as an exception, with an authority at least as high; wishes of
+the user (authority 1) are never defeated. Obligations are returned with the decision. (`openingHours` exists in the
+ontology but is not used by the arbiter.)
 
 ### How DeoNav differs from the baselines
 
@@ -66,7 +92,7 @@ and the same cases ([kg/bench/baselines/](kg/bench/baselines/)):
 ```
 .
 ├── README.md  LICENSE  Dockerfile  requirements.txt  .env.example  run_all.sh
-├── docs/                       architecture figure (PNG + editable SVG)
+├── docs/                       architecture figure (PNG + editable SVG) and ontology figure (PNG)
 ├── env2d/                      the three simulated buildings S, M, C (rooms, doors, gates, obstacles); PyRoboSim worlds
 ├── kg/                         knowledge graph, arbiter, planner, benchmark
 │   ├── arbiter_kg.lp           the deontic arbiter (clingo)
@@ -319,7 +345,7 @@ Showing the Gazebo window from a container needs X11 forwarding (commands in the
 ## 5. Citation and licence
 
 ```
-Anonymous. DeoNav: norm-aware language-model navigation for a camera-free robot. Under review.
+Anonymous. DeoNav: Ontology-Grounded Deontic Reasoning for Rule-Compliant Mobile Robot Navigation. Under review.
 ```
 
 Released under the MIT licence ([LICENSE](LICENSE)). The Rover model in `Gazebo-jazzy_ROS2_3D-Env/src/deonav_gazebo/models/rover/`
