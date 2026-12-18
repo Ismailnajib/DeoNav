@@ -330,19 +330,9 @@ Showing the Gazebo window from a container needs X11 forwarding (commands in the
 
 ---
 
-## 4. Implemented and future work
 
-| Implemented in this repository | Not implemented / future work |
-|---|---|
-| OWL 2 ontology, SHACL shapes, rules and knowledge graphs of 3 buildings (S, M, C) | buildings other than S, M, C; a real building |
-| ASP arbiter with role hierarchy, time windows, states, exceptions, authority levels, cited norms | learning or revising the rules from data |
-| Dijkstra planner on permitted spaces; A\* reachability checks | planning among moving people |
-| 2D benchmark: 30 instructions, 130 cases, 6 models, 5 methods, human ground truth (2 annotators) | other languages than the ones in the benchmark; speech input |
-| Gazebo Harmonic + Nav2 execution of DeoNav and the 4 baselines on 60 new instructions | a physical robot |
-| A pilot of dynamic scenarios (events during the drive) with LiDAR-to-knowledge-graph state updates | the full dynamic benchmark (not started, see its README) |
-| Ablation, scaling, veto baseline, ontology checks and fault injection (`experiments/`) | |
 
-## 5. Citation and licence
+## 4. Citation and licence
 
 ```
 Anonymous. DeoNav: Ontology-Grounded Deontic Reasoning for Rule-Compliant Mobile Robot Navigation. Under review.
